@@ -16,6 +16,58 @@
   --color-alert: #e8704a;
   --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
   --font-heading: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+
+  /* ── New design system ("Varm kvalitet med pikselkrydder") ──────────────
+     Opt-in, dd- prefixed so nothing existing changes until a page moves
+     over: bg-dd-sand, text-dd-ink, font-display, font-pixel and so on.
+     Warm and photographic first; the pixel face is seasoning, used only for
+     prices, tags and the ticker — never for running text. */
+  --color-dd-sand: #f6ede2; /* page background */
+  --color-dd-paper: #fffaf3; /* cards, inputs, glass base */
+  --color-dd-ink: #231c16; /* warm black: text, dark sections */
+  --color-dd-ink-2: #4a3a2e; /* body copy on sand */
+  --color-dd-muted: #6e625a; /* secondary text */
+  --color-dd-line: #d9c7b2; /* borders, input outlines */
+  --color-dd-dune: #f1e2cf; /* quiet fills */
+  --color-dd-dune-deep: #e2be98;
+  --color-dd-flame: #f26a1b; /* the accent: logo, primary buttons */
+  --color-dd-rust: #8a3a10; /* accent as text on sand (AA) */
+  --color-dd-drop: #0f7a5c; /* price fell, on light */
+  --color-dd-drop-bright: #4fd1a8; /* price fell, on dark */
+  --color-dd-ink-raised: #3a3029; /* raised surface on ink */
+
+  --font-display: var(--font-familjen), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: var(--font-pixelify), ui-monospace, monospace;
+}
+
+/* Frosted glass for anything sitting on a photo — the header, the menu
+   button, chips on the hero. Text on it is always dark (dd-ink), whatever
+   the season: white text straight on the photo was unreadable on bright
+   skies. Falls back to a near-opaque paper where backdrop-filter is
+   unsupported, so contrast never depends on the blur. */
+@utility glass {
+  background: rgb(255 250 243 / 0.94);
+  color: var(--color-dd-ink);
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.7),
+    0 6px 20px rgb(0 0 0 / 0.12);
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    background: rgb(255 250 243 / 0.62);
+    -webkit-backdrop-filter: blur(14px) saturate(140%);
+    backdrop-filter: blur(14px) saturate(140%);
+  }
+}
+
+/* Headline straight on a photo: a soft glow behind dark text on bright
+   skies, a soft shadow behind light text on winter's. */
+@utility hero-text-on-light {
+  color: var(--color-dd-ink);
+  text-shadow: 0 1px 16px rgb(255 250 243 / 0.65);
+}
+@utility hero-text-on-dark {
+  color: var(--color-dd-paper);
+  text-shadow: 0 2px 18px rgb(16 20 40 / 0.5);
 }
 
 body {

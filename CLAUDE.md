@@ -86,17 +86,47 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   Eldre enn 2026-09-05-runden. Ingen effekt i drift, bare død vekt.
 
 ## Design System
-- Background: #F5F2EB
-- Primary green: #2D6A4F
-- Lime accent: #B8E04A
-- Hero bg: #1E3D2F
-- Font: Playfair Display (serif headlines) + DM Sans (body)
-- Navbar: logo left, links centered, pill hover effect
-- The site font (Bricolage Grotesque) is self-hosted from app/fonts/ via
-  next/font/local — one variable woff2, weights 200-800, OFL licence beside it.
-  It used to come from next/font/google, which fetches from Google at build
-  time: on 2026-11-13 that fetch failed and took the daily build down with it.
-  Don't switch back to next/font/google for a new font either.
+Redesign underway (2026-11-28): "Varm kvalitet med pikselkrydder". Mockups
+live in the Claude Design canvas "DiscDrop – ny visuell retning" (Runde 2).
+Shipped page by page; PR 1 only laid the foundation, so most pages still use
+the old look (Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
+- Mobile first. Most visitors are on a phone — design at 390 px, then widen.
+- Warm and photographic, with pixel play as seasoning: realistic photos
+  (AI-generated scenes, never a real branded disc or logo), pixel accents
+  only in the logo's trail, prices, tags and the ticker. Not cartoony, not
+  blocky, not high-contrast.
+- Tokens in app/globals.css, all `dd-` prefixed so they can't collide with
+  the old ones: dd-sand #F6EDE2 (page), dd-paper #FFFAF3 (cards), dd-ink
+  #231C16 (warm black), dd-ink-2 #4A3A2E, dd-muted #6E625A, dd-line #D9C7B2,
+  dd-dune #F1E2CF / dd-dune-deep #E2BE98, dd-flame #F26A1B (accent, buttons,
+  logo), dd-rust #8A3A10 (accent as text on sand), dd-drop #0F7A5C /
+  dd-drop-bright #4FD1A8 (price fell, on light / on dark), dd-ink-raised
+  #3A3029.
+- Fonts, self-hosted in app/fonts/ via next/font/local (OFL licence beside
+  each): Familjen Grotesk = font-display (headings, 700, tight -0.045em),
+  Instrument Sans = font-body, Pixelify Sans = font-pixel (prices, tags,
+  ticker only — never running text). Latin subset: æøå yes, but no ▼ or →
+  in Pixelify; draw arrows as SVG or use ↓/↑. They are preload: false until
+  pages use them. Bricolage stays the site font until the last page moves.
+  Never switch to next/font/google: on 2026-11-13 its build-time fetch from
+  Google failed and took the daily build down with it.
+- Logo "Spor": a disc with a three-pixel trail, components/brand/SporLogo.tsx,
+  wordmark "discdrop" in lowercase Familjen 700. Fewer, bigger pixels at
+  small sizes (two below 18 px tall, one below 11). Favicon set (app/icon.svg,
+  app/favicon.ico, app/apple-icon.png, public/icon-192/512.png) is the mark
+  on a dd-ink tile.
+- Seasons, lib/season.ts: vinter Dec-Feb, vår Mar-May, sommer Jun-Aug, høst
+  Sep-Nov, picked from the BUILD date (static export, rebuilt daily). Each
+  season has one 16:9 hero photo of the same hilltop basket
+  (public/images/hero/kolle-<season>-<768|1280|1920|2688>.webp) and its own
+  share image (public/og-<season>.jpg, which BRAND_OG_IMAGE points at).
+  Text on the photo is dark except in winter (SEASON_TEXT_TONE).
+- Anything on a photo sits on frosted glass: the `glass` utility (paper at
+  62 % + blur, near-opaque fallback without backdrop-filter), dark text.
+  White text straight on the photo was unreadable on bright skies.
+  Headlines on the photo use hero-text-on-light / hero-text-on-dark.
+- Names: "Hot Drops" and "Siste drops" are gone — users couldn't tell them
+  apart. Special editions become a badge instead.
 
 ## Reference Docs
 - docs/DiscDrop_Knowledge_Base.md — disc brands, plastic types, player sponsorships, naming conventions, regex patterns for scraper matching. Read when building or updating scraper logic.
@@ -443,9 +473,11 @@ delete this section.
 6. Homepage hero store count → derived from data, not hardcoded.
 7. Favicon set (app/favicon.ico, app/icon.svg, app/apple-icon.png,
    public/icon-192.png, public/icon-512.png, public/site.webmanifest) matches
-   current DiscDrop branding.
+   current DiscDrop branding. DONE 2026-11-28 (design-system PR: Spor mark).
 8. og:image (public/og.png, referenced from app/layout.tsx's openGraph/twitter
    metadata) matches the current 1b Pop redesign — not a pre-redesign screenshot.
+   DONE 2026-11-28: BRAND_OG_IMAGE now points at the seasonal
+   public/og-<season>.jpg in the new identity; og.png is the summer one.
 
 ## Deploy
 npx wrangler pages deploy out --project-name=discdrop --commit-dirty=true

@@ -7,12 +7,41 @@ import { BRAND_OG_IMAGE, OG_TYPE_WEBSITE } from "@/lib/seo";
 // at build time, so a Google hiccup fails the whole build (it did, 2026-11-13).
 // One variable file covers every weight we use (200-800 on the wght axis) and
 // the full Latin-1 range, æøå included. OFL-1.1 licence alongside it in
-// app/fonts/; source: @fontsource-variable/bricolage-grotesque 5.3.0.
+// app/fonts/OFL-bricolage-grotesque.txt; source: @fontsource-variable/bricolage-grotesque 5.3.0.
 const bricolage = localFont({
   src: "./fonts/bricolage-grotesque-latin-wght-normal.woff2",
   variable: "--font-bricolage",
   weight: "200 800",
   display: "swap",
+});
+
+// The new design system's three faces (see "Design System" in CLAUDE.md).
+// Same doctrine as Bricolage: self-hosted variable woff2 from @fontsource-
+// variable/* 5.3.0, latin subset (U+0000-00FF covers æøå), OFL beside them.
+// preload: false while no page uses them yet — a browser only fetches a
+// font-face something actually renders in, so they cost nothing until a page
+// switches over. Flip to preload once the header uses them on every page.
+// Pixelify has no ▼/→ glyphs in this subset: draw arrows as SVG, or use ↓/↑.
+const familjen = localFont({
+  src: "./fonts/familjen-grotesk-latin-wght-normal.woff2",
+  variable: "--font-familjen",
+  weight: "400 700",
+  display: "swap",
+  preload: false,
+});
+const instrument = localFont({
+  src: "./fonts/instrument-sans-latin-wght-normal.woff2",
+  variable: "--font-instrument",
+  weight: "400 700",
+  display: "swap",
+  preload: false,
+});
+const pixelify = localFont({
+  src: "./fonts/pixelify-sans-latin-wght-normal.woff2",
+  variable: "--font-pixelify",
+  weight: "400 700",
+  display: "swap",
+  preload: false,
 });
 
 export const metadata: Metadata = {
@@ -64,7 +93,7 @@ export default function RootLayout({
   return (
     <html
       lang="nb"
-      className={`${bricolage.variable} h-full antialiased`}
+      className={`${bricolage.variable} ${familjen.variable} ${instrument.variable} ${pixelify.variable} h-full antialiased`}
     >
       <body
         className="min-h-full flex flex-col bg-background text-foreground"
