@@ -40,7 +40,7 @@ const STORES = [
   { key: 'ugglans', base: 'https://ugglansdiscgolf.se', kind: 'shopify' },
   { key: 'frisbeebutikken', base: 'https://frisbeebutikken.no', kind: 'mystore', category: '/categories/golfdisker' },
   { key: 'starframe', base: 'https://www.starframe.no', kind: 'mystore', category: '/categories/typer' },
-  { key: 'krokhol', base: 'https://www.krokholdgs.no', kind: 'mystore', category: '/' },
+  { key: 'krokhol', base: 'https://www.krokholdgs.no', kind: 'mystore', category: '/categories/putter-disk' },
   { key: 'rocketdiscs', base: 'https://rocketdiscs.com', kind: 'html' },
 ];
 
@@ -95,6 +95,54 @@ async function probeWoo(s) {
   if (a.length) console.log(`  top: ${a.slice(0, 12).join(' | ')}`);
 }
 
+// Mystore picks the order with a number in the path (/sort-by/<n>/). The
+// scraper uses 1 (see CLAUDE.md, the Frisbeebutikken pagination fix); which
+// number is "best selling" is not documented, so try each and print the
+// first products, plus every sort link and <option> the page offers.
+function productKeys(html) {
+  const seen = new Set();
+  const out = [];
+  for (const m of html.matchAll(/href="([^"]*\/products\/[^"?#]+)/g)) {
+    const k = m[1].replace(/^https?:\/\/[^/]+/, '');
+    if (!seen.has(k)) { seen.add(k); out.push(k.replace(/^.*\/products\//, '')); }
+  }
+  return out;
+}
+
+async function probeMystore(s) {
+  const base = `${s.base}${s.category}`.replace(/\/$/, '');
+  const first = await get(base);
+  const options = new Set();
+  for (const m of first.text.matchAll(/<option[^>]*value="([^"]*)"[^>]*>([^<]{1,60})</gi)) options.add(`${m[1]} = ${m[2].trim()}`);
+  for (const m of first.text.matchAll(/href="([^"]*sort-by\/\d+[^"]*)"[^>]*>([^<]{0,60})</gi)) options.add(`${m[1]} = ${m[2].trim()}`);
+  console.log(`  ${first.status} ${first.url}`);
+  console.log(`  sort options on page: ${[...options].slice(0, 20).join(' | ') || '(none)'}`);
+  const orders = {};
+  for (let n = 1; n <= 10; n++) {
+    await sleep(800);
+    const r = await get(`${base}/sort-by/${n}/`);
+    const keys = productKeys(r.text);
+    orders[n] = keys;
+    console.log(`  sort-by/${n}: ${r.status} ${keys.length} products: ${keys.slice(0, 8).join(', ')}`);
+  }
+  const sigs = Object.entries(orders).map(([n, k]) => [n, k.slice(0, 12).join('|')]);
+  const distinct = new Map();
+  for (const [n, sig] of sigs) { if (!distinct.has(sig)) distinct.set(sig, []); distinct.get(sig).push(n); }
+  console.log(`  distinct orders: ${[...distinct.values()].map((ns) => '[' + ns.join(',') + ']').join(' ')}`);
+}
+
+async function probeRocket(s) {
+  const r = await get(`${s.base}/discs`);
+  console.log(`  ${r.status} ${r.url}`);
+  const found = new Set();
+  for (const m of r.text.matchAll(/(?:sort|order)[a-z_]*=["']?[a-z0-9_-]+/gi)) found.add(m[0]);
+  for (const m of r.text.matchAll(/<option[^>]*value="([^"]*)"[^>]*>([^<]{1,60})</gi)) found.add(`${m[1]} = ${m[2].trim()}`);
+  console.log(`  sort hints: ${[...found].slice(0, 25).join(' | ') || '(none)'}`);
+  const flat = r.text.replace(/\s+/g, ' ');
+  const at = flat.search(/Sort By/i);
+  if (at >= 0) console.log(`  around "Sort By": ${flat.slice(at, at + 700)}`);
+}
+
 async function probeHtmlSortMenu(s, path) {
   const r = await get(`${s.base}${path || '/'}`);
   console.log(`  ${r.status} ${r.url}`);
@@ -113,6 +161,8 @@ async function main() {
     console.log(`\n=== ${s.key} (${s.kind}) ${s.base}`);
     if (s.kind === 'shopify') await probeShopify(s);
     else if (s.kind === 'woo') await probeWoo(s);
+    else if (s.kind === 'mystore') await probeMystore(s);
+    else if (s.key === 'rocketdiscs') await probeRocket(s);
     else await probeHtmlSortMenu(s, s.category);
     await sleep(800);
   }
