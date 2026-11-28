@@ -1,0 +1,27 @@
+# Diagnostic only: probes discaceofsweden.com from a GitHub runner, where the
+# daily scrape runs and where the 403s since 2026-11-26 happen. See
+# scripts/probes/probe-discace.js. A handful of read-only GETs; no secrets, no
+# writes. Runs on demand, and on a PR that changes the probe itself so its
+# result is visible before merge.
+name: Probe Discace
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/probes/probe-discace.js
+      - .github/workflows/probe-discace.yml
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/probes/probe-discace.js
