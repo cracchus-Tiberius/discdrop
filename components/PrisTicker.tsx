@@ -3,19 +3,8 @@ import { capPerBrand, getPriceDropRows, hasPriceDropsData, type PriceDropRow } f
 
 const MAX_ITEMS = 12;
 
-/**
- * Still at the dropped price today. price-changes.json can carry a drop
- * whose price has since bounced back (history ends above newPrice) — an open
- * bug on /prisfall itself. A ticker that says "159" for a disc that costs
- * 234 again is worse than one item fewer, so those are left out here.
- */
-function stillDown(row: PriceDropRow): boolean {
-  const last = row.history[row.history.length - 1];
-  return last === undefined || last <= row.newPrice;
-}
-
 export function tickerRows(): PriceDropRow[] {
-  return capPerBrand(getPriceDropRows("week").filter(stillDown))
+  return capPerBrand(getPriceDropRows("week"))
     .sort((a, b) => a.pct - b.pct)
     .slice(0, MAX_ITEMS);
 }
