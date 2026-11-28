@@ -8,7 +8,12 @@
 // history/bucket are derived — in particular, every row here already
 // cleared the trailing-7-day-minimum rule (a genuine new low, not a
 // rebound to a price already seen this week) before it ever reached this
-// file.
+// file, and passed reconcileWithToday() in scripts/lib/price-changes.js: its
+// newPrice is that product's landed price in the day's scrape, and a drop
+// that has since been undone (a one-day sale, Krokhol's Black Friday
+// 2026-11-27) is not in the file at all. This module is the only reader of
+// price-changes.json, for both the homepage teaser and /prisfall — keep it so,
+// or a second reader would bypass that gate.
 import { discs } from "@/data/discs.js";
 import priceChanges from "@/data/price-changes.json";
 import { getDiscImage } from "@/lib/disc-utils";

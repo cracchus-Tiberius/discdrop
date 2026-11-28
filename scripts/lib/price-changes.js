@@ -160,7 +160,25 @@ function snapshotAuthority(todaySnapshot) {
       urlIds.get(url).add(discId);
     }
   }
-  return { urlIds, stores: (todaySnapshot && todaySnapshot.stores) || {} };
+  // Today's in-stock landed price for each (disc, product) pair — what a
+  // reader following the row's link would actually pay. Absent when the
+  // product is out of stock today or its price fails the validity bounds.
+  const stores = (todaySnapshot && todaySnapshot.stores) || {};
+  const current = new Map();
+  for (const [discId, entries] of Object.entries((todaySnapshot && todaySnapshot.prices) || {})) {
+    for (const entry of entries || []) {
+      if (!entry.url) continue;
+      const best = bestLandedEntry([entry], stores);
+      if (!best) continue;
+      const key = productKey(discId, entry.url);
+      if (!current.has(key) || best.landed < current.get(key)) current.set(key, best.landed);
+    }
+  }
+  return { urlIds, current, stores };
+}
+
+function productKey(discId, url) {
+  return `${discId}|${canonicalUrl(url)}`;
 }
 
 /** Strip query/fragment so ?variant=... and #tab don't split one product in two. */
@@ -227,6 +245,58 @@ function isPublishableDrop(drop, authority) {
 }
 
 /**
+ * The last gate before a drop is published: is it still true today?
+ *
+ * Every row on /prisfall and the homepage teaser reads as "this disc costs
+ * newPrice at this store now". A drop computed for an earlier day-pair says
+ * nothing about today, and a one-day sale makes that claim false the morning
+ * after. Black Friday 2026-11-27 at Krokhol: 438 products cut 25-60% for the
+ * day, every one back at its old price on 11-28, and 112 rows still
+ * advertising the sale price (prodigy-a1 at 137 kr landed when it was 234
+ * again). Same family as isPublishableDrop: the row was true in the snapshot
+ * and is not true in the world.
+ *
+ * Today's landed price for the row's own product (same disc, same URL) decides:
+ *
+ *   - URL gone from today's scrape: not published (isPublishableDrop).
+ *   - Product out of stock today: not published — there is no price to pay.
+ *   - Back above newPrice by more than noise: not published. The drop it
+ *     reported was undone; re-pricing it would tell a different story than
+ *     the one its date and sparkline tell.
+ *   - Within noise of newPrice (the SEK/EUR stores wobble a krone or two a
+ *     day with the exchange rate): re-priced to today's price and pct
+ *     recalculated, so the number on the page is today's real scraped price.
+ *     It then has to clear the same bars as any drop — MIN_DROP_PCT and the
+ *     trailing minimum it cleared when computed — or it is not published.
+ *   - Cheaper than newPrice by more than noise: left as it is. The product
+ *     dropped again later, and that later move is its own row if it
+ *     qualifies; folding it into this one would double-count it.
+ *
+ * Returns { drop, reason }: `drop` is the row to publish (possibly re-priced)
+ * or null, `reason` is null | 'gone' | 'soldOut' | 'rebounded' | 'repriced'.
+ */
+function reconcileWithToday(drop, authority) {
+  if (!isPublishableDrop(drop, authority)) return { drop: null, reason: 'gone' };
+  if (!drop.url) return { drop, reason: null };
+
+  const current = authority.current.get(productKey(drop.discId, drop.url));
+  if (current == null) return { drop: null, reason: 'soldOut' };
+  if (current === drop.newPrice) return { drop, reason: null };
+
+  const diff = current - drop.newPrice;
+  const isNoise =
+    Math.abs(diff) < NOISE_MIN_ABS_NOK || Math.abs(pctChange(drop.newPrice, current)) < NOISE_MIN_ABS_PCT;
+  if (!isNoise) {
+    return diff > 0 ? { drop: null, reason: 'rebounded' } : { drop, reason: null };
+  }
+
+  const pct = pctChange(drop.oldPrice, current);
+  const clearsTrailing = drop.trailingMin == null || current < drop.trailingMin;
+  if (pct > MIN_DROP_PCT || !clearsTrailing) return { drop: null, reason: 'rebounded' };
+  return { drop: { ...drop, newPrice: current, pct }, reason: 'repriced' };
+}
+
+/**
  * Compare two full scraped-prices.json snapshots (`{prices, stores}` shape)
  * for one period (day or week). Returns:
  *   - changedDiscCount: discs whose best landed price differs by more than
@@ -290,10 +360,8 @@ function computeChanges({ oldSnapshot, newSnapshot, catalog, period, trailingSna
 
       changedDiscCount++;
       if (pct <= MIN_DROP_PCT) {
-        if (trailingSnapshots) {
-          const trailingMin = trailingMinLanded(discId, trailingSnapshots);
-          if (trailingMin != null && newBest.landed >= trailingMin) continue; // not a new low — a rebound, not news
-        }
+        const trailingMin = trailingSnapshots ? trailingMinLanded(discId, trailingSnapshots) : null;
+        if (trailingMin != null && newBest.landed >= trailingMin) continue; // not a new low — a rebound, not news
         // A store that wasn't in the old snapshot didn't cut anything — it
         // joined. Onboarding Krokhol on 2026-09-04 put seventeen "drops" on
         // /prisfall in one day, none of which were price cuts. Same reasoning
@@ -316,6 +384,9 @@ function computeChanges({ oldSnapshot, newSnapshot, catalog, period, trailingSna
           // URL slug as its main clue for "does this look like the same
           // product as the catalog disc" (see README/CLAUDE.md).
           url: newBest.url,
+          // Also not shown — reconcileWithToday() needs the bar this drop
+          // cleared, so a re-priced row has to clear it as well.
+          trailingMin,
         });
       }
     }
@@ -404,6 +475,7 @@ module.exports = {
   snapshotAuthority,
   sanitizeSnapshot,
   isPublishableDrop,
+  reconcileWithToday,
   canonicalUrl,
   buildHistory,
   classifyDropBucket,
