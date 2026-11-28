@@ -1,0 +1,142 @@
+"use client";
+
+import Link from "next/link";
+import { useState, type CSSProperties } from "react";
+import { SearchInput } from "@/components/SearchInput";
+import { SiteHeader } from "@/components/SiteHeader";
+import { CheckedAtLabel } from "@/components/CheckedAtLabel";
+import { discs } from "@/data/discs.js";
+import { scrapedLastUpdated } from "@/lib/disc-utils";
+import { SEASON_LABEL, SEASON_TEXT_TONE, heroSrc, heroSrcSet, type Season } from "@/lib/season";
+import { SEASON_LOOK, trailPixels, weatherFor } from "@/lib/pikselvaer";
+import { storesLabel } from "@/lib/pluralize";
+
+const TYPE_LINKS = [
+  { type: "putter", label: "Putter" },
+  { type: "midrange", label: "Midrange" },
+  { type: "fairway", label: "Fairway" },
+  { type: "distance", label: "Driver" },
+];
+
+const TRAIL = trailPixels();
+
+/**
+ * The homepage's top: one photo of the same hilltop basket dressed for the
+ * season, a slow Ken Burns, the pixel trail behind the disc twinkling, and
+ * the season's weather drifting across. Everything animated is CSS
+ * (app/globals.css, "Seasonal hero"); prefers-reduced-motion stops it all.
+ *
+ * `season` comes from the server component (app/page.tsx) on purpose: it is
+ * decided by the build date, and computing it here would re-decide it from
+ * the visitor's clock during hydration.
+ */
+export function SeasonHero({ season, storeCount }: { season: Season; storeCount: number }) {
+  const [query, setQuery] = useState("");
+  const look = SEASON_LOOK[season];
+  const weather = weatherFor(season);
+  const onDarkSky = SEASON_TEXT_TONE[season] === "light";
+
+  return (
+    <section className="relative h-[600px] bg-dd-dune-deep md:h-[min(56.25vw,86svh)] md:min-h-[580px]">
+      <div className="dd-hero-media absolute inset-0 overflow-hidden">
+        <div className="dd-cover dd-kenburns">
+          {/* Plain <img>: static export, and the photo is pre-sized to four
+              widths in public/images/hero/. sizes under-reports the phone
+              width on purpose — the cropped layer is ~1070 css px wide on a
+              phone, and at 3x that would fetch the 2688 file (~450 kB);
+              640 lands on 1280/1920 instead, sharp enough under the zoom. */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={heroSrc(season)}
+            srcSet={heroSrcSet(season)}
+            sizes="(max-width: 767px) 640px, 100vw"
+            alt={look.alt}
+            fetchPriority="high"
+            decoding="async"
+            className="absolute inset-0 h-full w-full object-cover"
+          />
+          {TRAIL.map((p, i) => (
+            <span
+              key={i}
+              aria-hidden
+              className="dd-twinkle absolute"
+              style={
+                {
+                  left: `${p.x}%`,
+                  top: `${p.y}%`,
+                  width: p.size,
+                  height: p.size,
+                  background: look.trail,
+                  "--dd-d": `${p.duration}s`,
+                  "--dd-delay": `${p.delay}s`,
+                } as CSSProperties
+              }
+            />
+          ))}
+        </div>
+
+        <div className="dd-weather absolute inset-0" aria-hidden>
+          {weather.map((p, i) => (
+            <span
+              key={i}
+              className="dd-weather-col"
+              style={
+                {
+                  left: `${p.x}%`,
+                  "--dd-motion": p.motion === "fall" ? "ddFall" : "ddRise",
+                  "--dd-d": `${p.duration}s`,
+                  "--dd-delay": `${p.delay}s`,
+                  "--dd-sway": `${p.sway}s`,
+                } as CSSProperties
+              }
+            >
+              <span style={{ width: p.size, height: p.size, background: p.color, opacity: p.opacity }} />
+            </span>
+          ))}
+        </div>
+      </div>
+
+      <SiteHeader overPhoto />
+
+      <div className="relative z-10 mx-auto flex h-full max-w-[1600px] flex-col px-4 pb-5 pt-[84px] md:justify-center md:px-10 md:pb-10 md:pt-24">
+        <div className={`flex flex-col gap-2 md:max-w-[46%] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
+          <p className="font-pixel text-sm uppercase md:text-base">
+            {SEASON_LABEL[season]} · {storeCount} {storesLabel(storeCount)}
+            {scrapedLastUpdated && (
+              <>
+                {" · "}
+                <CheckedAtLabel iso={scrapedLastUpdated} />
+              </>
+            )}
+          </p>
+          <h1 className="font-display max-w-[250px] text-[46px] font-bold leading-[0.95] tracking-[-0.045em] md:max-w-none md:text-[clamp(56px,5.6vw,80px)] md:leading-[0.92] md:tracking-[-0.05em]">
+            <span className="block">Riktig disk.</span>
+            <span className="block">Riktig pris.</span>
+          </h1>
+        </div>
+
+        <div className="mt-auto flex flex-col gap-2.5 md:mt-7 md:max-w-[480px]">
+          <SearchInput
+            value={query}
+            onChange={setQuery}
+            placeholder={`Søk blant ${discs.length} disker`}
+            inputId="hero-search-input"
+            variant="soft"
+            submitLabel="Finn"
+          />
+          <div className="flex gap-2 overflow-x-auto [scrollbar-width:none]">
+            {TYPE_LINKS.map((t) => (
+              <Link
+                key={t.type}
+                href={`/browse?type=${t.type}`}
+                className="glass font-body flex h-9 shrink-0 items-center rounded-full px-3.5 text-sm font-semibold"
+              >
+                {t.label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

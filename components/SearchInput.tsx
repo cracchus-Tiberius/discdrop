@@ -2,6 +2,7 @@
 
 import { useRef, useState, useEffect, useMemo, Fragment } from "react";
 import Link from "next/link";
+import { useRouter } from "next/navigation";
 import { DiscImage } from "./DiscImage";
 import { discs } from "@/data/discs.js";
 import { getScrapedPrice, getDiscImage, getDiscPlastics } from "@/lib/disc-utils";
@@ -52,13 +53,20 @@ export function SearchInput({
   placeholder = "Søk etter disk, merke...",
   className,
   inputId,
+  variant = "classic",
+  submitLabel,
 }: {
   value: string;
   onChange: (v: string) => void;
   placeholder?: string;
   className?: string;
   inputId?: string;
+  /** "soft" = the redesign's paper field (no hard border/offset shadow), for photos and dark grounds. */
+  variant?: "classic" | "soft";
+  /** Adds a submit button; submitting (button or Enter) opens /browse?q=… with the query. */
+  submitLabel?: string;
 }) {
+  const router = useRouter();
   const [focused, setFocused] = useState(false);
   const [quickType, setQuickType] = useState<string | null>(null);
   const [quickBrand, setQuickBrand] = useState<string | null>(null);
@@ -181,7 +189,21 @@ export function SearchInput({
   return (
     <div ref={containerRef} className={`relative ${className ?? ""}`}>
       {/* Input box */}
-      <div className="flex items-center gap-3 rounded-2xl border-2 border-[#101C14] bg-white px-5 py-4 shadow-[3px_3px_0_#101C14] transition-all duration-150 focus-within:-translate-x-0.5 focus-within:-translate-y-0.5 focus-within:shadow-[5px_5px_0_#101C14]">
+      <form
+        role="search"
+        onSubmit={(e) => {
+          e.preventDefault();
+          const q = value.trim();
+          if (!submitLabel || q.length === 0) return;
+          setFocused(false);
+          router.push(`/browse?q=${encodeURIComponent(q)}`);
+        }}
+        className={
+          variant === "soft"
+            ? "flex h-[58px] items-center gap-3 rounded-[18px] bg-dd-paper pl-[18px] pr-2 text-dd-ink shadow-[0_12px_30px_rgba(80,40,10,0.18)] transition-shadow duration-150 focus-within:shadow-[0_0_0_3px_var(--color-dd-flame),0_12px_30px_rgba(80,40,10,0.18)]"
+            : "flex items-center gap-3 rounded-2xl border-2 border-[#101C14] bg-white px-5 py-4 shadow-[3px_3px_0_#101C14] transition-all duration-150 focus-within:-translate-x-0.5 focus-within:-translate-y-0.5 focus-within:shadow-[5px_5px_0_#101C14]"
+        }
+      >
         <svg
           className="shrink-0 text-[#101C1477]"
           width="18" height="18" viewBox="0 0 24 24"
@@ -220,7 +242,11 @@ export function SearchInput({
           onFocus={() => setFocused(true)}
           placeholder={hasActiveFilter ? "Søk innenfor valgt filter..." : placeholder}
           autoComplete="off"
-          className="min-w-0 flex-1 bg-transparent text-base text-[#101C14] outline-none placeholder:text-[#101C1477]"
+          aria-label={placeholder}
+          enterKeyHint="search"
+          className={`min-w-0 flex-1 bg-transparent text-base outline-none ${
+            variant === "soft" ? "font-body text-dd-ink placeholder:text-dd-muted" : "text-[#101C14] placeholder:text-[#101C1477]"
+          }`}
         />
         {(value || hasActiveFilter) && (
           <button
@@ -234,11 +260,25 @@ export function SearchInput({
             </svg>
           </button>
         )}
-      </div>
+        {submitLabel && (
+          <button
+            type="submit"
+            className="font-body flex h-11 shrink-0 items-center rounded-[13px] bg-dd-ink px-4 text-[15px] font-semibold text-dd-paper transition-colors hover:bg-black"
+          >
+            {submitLabel}
+          </button>
+        )}
+      </form>
 
       {/* Dropdown */}
       {showDropdown && (
-        <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-[50vh] overflow-y-auto rounded-2xl border-2 border-[#101C14] bg-white shadow-[4px_4px_0_#101C14]">
+        <div
+          className={
+            variant === "soft"
+              ? "absolute left-0 right-0 top-full z-50 mt-2 max-h-[50vh] overflow-y-auto rounded-[18px] bg-dd-paper text-dd-ink shadow-[0_16px_40px_rgba(35,28,22,0.28)]"
+              : "absolute left-0 right-0 top-full z-50 mt-2 max-h-[50vh] overflow-y-auto rounded-2xl border-2 border-[#101C14] bg-white shadow-[4px_4px_0_#101C14]"
+          }
+        >
 
           {/* Pre-search chip panel */}
           {showPanel && (

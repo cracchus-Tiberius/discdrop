@@ -88,8 +88,8 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
 ## Design System
 Redesign underway (2026-11-28): "Varm kvalitet med pikselkrydder". Mockups
 live in the Claude Design canvas "DiscDrop – ny visuell retning" (Runde 2).
-Shipped page by page; PR 1 only laid the foundation, so most pages still use
-the old look (Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
+Shipped page by page, so below the header most pages still use the old look
+(Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
 - Mobile first. Most visitors are on a phone — design at 390 px, then widen.
 - Warm and photographic, with pixel play as seasoning: realistic photos
   (AI-generated scenes, never a real branded disc or logo), pixel accents
@@ -125,6 +125,21 @@ the old look (Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
   62 % + blur, near-opaque fallback without backdrop-filter), dark text.
   White text straight on the photo was unreadable on bright skies.
   Headlines on the photo use hero-text-on-light / hero-text-on-dark.
+- Shipped so far: the header (components/SiteHeader.tsx: sticky sand bar,
+  or `overPhoto` glass pills over the hero), the phone bottom nav
+  (components/BottomNav.tsx, every page via SiteHeader; `bottomNav={false}`
+  on the disc page, whose buy bar owns that edge; the body is padded under it
+  with body:has(.dd-bottomnav)), the homepage hero (components/SeasonHero.tsx)
+  and the price ticker under it (components/PrisTicker.tsx).
+- Pikselvær (lib/pikselvaer.ts + "Seasonal hero" in globals.css): Ken Burns
+  on the photo, the trail behind the disc twinkling, the season's weather
+  drifting (pollen rises in summer/spring, leaves and snow fall). CSS only,
+  deterministic (same season = same sky, so SSR and hydration agree), and
+  prefers-reduced-motion stops all of it. The trail sits in the PHOTO's
+  coordinates on a .dd-cover layer sized with container-query units, which
+  is what keeps it on the disc at every viewport. The season is passed down
+  from app/page.tsx (server) — never computed in a client component, which
+  would re-decide it from the visitor's clock.
 - Names: "Hot Drops" and "Siste drops" are gone — users couldn't tell them
   apart. Special editions become a badge instead.
 

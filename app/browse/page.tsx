@@ -604,7 +604,7 @@ function BrowseContent() {
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
         aria-label="Scroll til toppen"
-        className={`dd-cta fixed bottom-6 right-6 flex h-12 w-12 items-center justify-center rounded-full transition-all duration-200 ${
+        className={`dd-cta fixed bottom-28 right-6 md:bottom-6 flex h-12 w-12 items-center justify-center rounded-full transition-all duration-200 ${
           showScrollTop ? "opacity-100 scale-100" : "pointer-events-none scale-90 opacity-0"
         }`}
       >
