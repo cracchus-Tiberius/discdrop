@@ -19,9 +19,10 @@
 
   /* ── New design system ("Varm kvalitet med pikselkrydder") ──────────────
      Opt-in, dd- prefixed so nothing existing changes until a page moves
-     over: bg-dd-sand, text-dd-ink, font-display, font-pixel and so on.
-     Warm and photographic first; the pixel face is seasoning, used only for
-     prices, tags and the ticker — never for running text. */
+     over: bg-dd-sand, text-dd-ink, font-display, font-body and so on.
+     Warm and photographic first. The pixel play is graphic only (the logo's
+     trail, the hero's pikselvær), never a typeface: a pixel font for labels
+     and prices was tried and dropped 2026-11-28 as too hard to read. */
   --color-dd-sand: #f6ede2; /* page background */
   --color-dd-paper: #fffaf3; /* cards, inputs, glass base */
   --color-dd-ink: #231c16; /* warm black: text, dark sections */
@@ -38,7 +39,16 @@
 
   --font-display: var(--font-familjen), ui-sans-serif, system-ui, sans-serif;
   --font-body: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
-  --font-pixel: var(--font-pixelify), ui-monospace, monospace;
+}
+
+/* Small uppercase label: "BILLIGST I DAG", "PRISFALL", the hero's status
+   line. The one text treatment that used to be the pixel font. */
+@utility label-caps {
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
 }
 
 /* Frosted glass for anything sitting on a photo — the header, the menu

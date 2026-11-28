@@ -25,7 +25,7 @@ function Item({ row, hidden }: { row: PriceDropRow; hidden?: boolean }) {
 
 /**
  * The dark band under the hero: this week's biggest price drops scrolling
- * past in the pixel face. Pauses on hover/focus and stands still under
+ * past. Pauses on hover/focus and stands still under
  * prefers-reduced-motion. Renders nothing on a day with no drops.
  */
 export function PrisTicker() {
@@ -34,10 +34,10 @@ export function PrisTicker() {
   const seconds = Math.max(24, rows.length * 5);
 
   return (
-    <div className="font-pixel flex h-11 items-center overflow-hidden bg-dd-ink text-[15px] text-dd-sand md:h-12 md:text-base">
+    <div className="font-body flex h-11 items-center overflow-hidden bg-dd-ink text-[15px] font-semibold text-dd-sand tabular-nums md:h-12 md:text-base">
       <Link
         href="/prisfall"
-        className="relative z-10 flex h-full shrink-0 items-center gap-2 bg-dd-ink pl-4 pr-4 text-dd-flame shadow-[12px_0_12px_-4px_var(--color-dd-ink)] hover:text-white md:pl-8"
+        className="label-caps relative z-10 flex h-full shrink-0 items-center gap-2 bg-dd-ink pl-4 pr-4 text-dd-flame shadow-[12px_0_12px_-4px_var(--color-dd-ink)] hover:text-white md:pl-8"
       >
         PRISFALL
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
