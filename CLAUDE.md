@@ -354,6 +354,18 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   discs and ~26 match the catalogue. The rest are Disc Replay (used) and merch.
   A constant 25-26 entries is correct for this store, not a stuck scraper —
   verified against the live API 2026-10-21.
+- Discace blocks GitHub Actions since 2026-11-26, and it is in KNOWN_BLOCKED.
+  Probed from a runner 2026-11-28 (.github/workflows/probe-discace.yml): the
+  API answers 403 "Access denied by Imunify360 bot-protection. IPs used for
+  automation should be whitelisted", and /butik/ and / answer 200 with a JS
+  challenge page titled "Ett ögonblick bara…" — which is why the Playwright
+  fallback parsed 0 products. Identical for the scraper's Chrome/124, for
+  Chrome/140 and for the identifying DiscDrop UA, so unlike Aceshop a user
+  agent override cannot help: the block is on the IP. Same doctrine as
+  Discsport — do not build around it. Its prices drop off the site by the
+  7-day rule in lib/price-freshness.ts, which needs no per-store entry. Only
+  the store can lift it (whitelisting), and GitHub runner IPs are not fixed.
+  Re-run the probe workflow to see whether it still holds.
 - Each standalone scrape-*.js tries the store's JSON API first (Shopify products.json
   or WooCommerce wp-json/wc/store/v1/products), falls back to Playwright HTML scraping
   if that's blocked or unavailable.
