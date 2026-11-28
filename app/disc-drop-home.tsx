@@ -827,7 +827,9 @@ export function DiscDropHome({ newDropsThisWeek }: { newDropsThisWeek: number })
     "url": "https://discdrop.net",
     "logo": {
       "@type": "ImageObject",
-      "url": "https://discdrop.net/og.png",
+      // Square mark, not the 1200x630 share image: Google wants an
+      // organization logo square and at least 112px.
+      "url": "https://discdrop.net/icon-512.png",
     },
     "description": "Sammenlign diskgolfpriser fra norske butikker. Oppdatert daglig.",
   };
