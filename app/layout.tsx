@@ -15,13 +15,12 @@ const bricolage = localFont({
   display: "swap",
 });
 
-// The new design system's three faces (see "Design System" in CLAUDE.md).
+// The new design system's two faces (see "Design System" in CLAUDE.md).
 // Same doctrine as Bricolage: self-hosted variable woff2 from @fontsource-
 // variable/* 5.3.0, latin subset (U+0000-00FF covers æøå), OFL beside them.
 // preload: false while no page uses them yet — a browser only fetches a
 // font-face something actually renders in, so they cost nothing until a page
 // switches over. Flip to preload once the header uses them on every page.
-// Pixelify has no ▼/→ glyphs in this subset: draw arrows as SVG, or use ↓/↑.
 const familjen = localFont({
   src: "./fonts/familjen-grotesk-latin-wght-normal.woff2",
   variable: "--font-familjen",
@@ -32,13 +31,6 @@ const familjen = localFont({
 const instrument = localFont({
   src: "./fonts/instrument-sans-latin-wght-normal.woff2",
   variable: "--font-instrument",
-  weight: "400 700",
-  display: "swap",
-  preload: false,
-});
-const pixelify = localFont({
-  src: "./fonts/pixelify-sans-latin-wght-normal.woff2",
-  variable: "--font-pixelify",
   weight: "400 700",
   display: "swap",
   preload: false,
@@ -93,7 +85,7 @@ export default function RootLayout({
   return (
     <html
       lang="nb"
-      className={`${bricolage.variable} ${familjen.variable} ${instrument.variable} ${pixelify.variable} h-full antialiased`}
+      className={`${bricolage.variable} ${familjen.variable} ${instrument.variable} h-full antialiased`}
     >
       <body
         className="min-h-full flex flex-col bg-background text-foreground"

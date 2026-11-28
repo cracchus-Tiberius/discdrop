@@ -91,10 +91,10 @@ live in the Claude Design canvas "DiscDrop – ny visuell retning" (Runde 2).
 Shipped page by page, so below the header most pages still use the old look
 (Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
 - Mobile first. Most visitors are on a phone — design at 390 px, then widen.
-- Warm and photographic, with pixel play as seasoning: realistic photos
-  (AI-generated scenes, never a real branded disc or logo), pixel accents
-  only in the logo's trail, prices, tags and the ticker. Not cartoony, not
-  blocky, not high-contrast.
+- Warm and photographic, with pixel play as seasoning — as GRAPHICS only:
+  realistic photos (AI-generated scenes, never a real branded disc or logo),
+  the logo's pixel trail and the hero's pikselvær. Not cartoony, not blocky,
+  not high-contrast.
 - Tokens in app/globals.css, all `dd-` prefixed so they can't collide with
   the old ones: dd-sand #F6EDE2 (page), dd-paper #FFFAF3 (cards), dd-ink
   #231C16 (warm black), dd-ink-2 #4A3A2E, dd-muted #6E625A, dd-line #D9C7B2,
@@ -103,13 +103,15 @@ Shipped page by page, so below the header most pages still use the old look
   dd-drop-bright #4FD1A8 (price fell, on light / on dark), dd-ink-raised
   #3A3029.
 - Fonts, self-hosted in app/fonts/ via next/font/local (OFL licence beside
-  each): Familjen Grotesk = font-display (headings, 700, tight -0.045em),
-  Instrument Sans = font-body, Pixelify Sans = font-pixel (prices, tags,
-  ticker only — never running text). Latin subset: æøå yes, but no ▼ or →
-  in Pixelify; draw arrows as SVG or use ↓/↑. They are preload: false until
-  pages use them. Bricolage stays the site font until the last page moves.
-  Never switch to next/font/google: on 2026-11-13 its build-time fetch from
-  Google failed and took the daily build down with it.
+  each): Familjen Grotesk = font-display (headings, 700, tight -0.045em) and
+  Instrument Sans = font-body (everything else). Small uppercase labels use
+  the `label-caps` utility; prices and tables use tabular-nums. No pixel
+  typeface: Pixelify Sans (and Doto, Jersey 15, Handjet, Tiny5, DotGothic16,
+  compared side by side) was dropped 2026-11-28 — Tobba: too hard to read.
+  They are preload: false until pages use them. Bricolage stays the site
+  font until the last page moves. Never switch to next/font/google: on
+  2026-11-13 its build-time fetch from Google failed and took the daily
+  build down with it.
 - Logo "Spor": a disc with a three-pixel trail, components/brand/SporLogo.tsx,
   wordmark "discdrop" in lowercase Familjen 700. Fewer, bigger pixels at
   small sizes (two below 18 px tall, one below 11). Favicon set (app/icon.svg,

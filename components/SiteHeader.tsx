@@ -150,7 +150,7 @@ export function SiteHeader({ overPhoto = false, bottomNav = true }: { overPhoto?
                 onClick={() => setMenuOpen(false)}
                 className="font-display flex items-baseline gap-3.5 border-b border-white/10 py-4 text-[32px] font-bold tracking-[-0.04em] text-dd-sand transition-colors hover:text-dd-flame"
               >
-                <span className="font-pixel text-sm font-normal tracking-normal text-dd-flame">
+                <span className="font-body text-sm font-semibold tracking-normal text-dd-flame tabular-nums">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 {link.label}
@@ -158,7 +158,7 @@ export function SiteHeader({ overPhoto = false, bottomNav = true }: { overPhoto?
             ))}
 
             {scrapedLastUpdated && (
-              <p className="font-pixel mt-7 text-sm uppercase text-dd-drop-bright">
+              <p className="label-caps mt-7 text-dd-drop-bright">
                 Oppdatert <CheckedAtLabel iso={scrapedLastUpdated} />
               </p>
             )}
