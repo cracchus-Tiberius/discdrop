@@ -171,6 +171,14 @@ Shipped page by page, so below the header most pages still use the old look
   og priceHistory-rester fra seedingen på 17 disker — ingenting leste dem, så
   de ble aldri vist, men de lå som feller i det som skal være fasit. En av
   dem, prodigy-pa3-lizotte, var en oppdiktet disk i tillegg.
+- data/delivery-times.js — when a disc reaches you, per store, as the store
+  itself publishes it (quoted, with source URL and date). Read 2026-11-28 by
+  scripts/probes/probe-delivery.js from a GitHub runner (re-run the "Probe
+  delivery times" workflow to re-check). 8 stores have a figure; a store
+  that publishes none has NO entry and the site shows nothing for it — never
+  an estimate of ours. NyDisk is left out on purpose: its front page says
+  "før kl. 12 sendes samme dag", its shipping policy says it ships Monday,
+  Wednesday and Thursday. lib/delivery.ts turns a row into the UI line.
 - Run pnpm scrape to update prices from Norwegian stores
 - top-sellers.json — drives "Populære disker" on the homepage. Refreshed every
   ~14 days by scripts/scrape-top-sellers.js (.github/workflows/refresh-top-sellers.yml,
