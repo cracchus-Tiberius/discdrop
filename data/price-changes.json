@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T04:52:13.374Z",
+  "generated": "2026-11-28T16:16:30.451Z",
   "summary": {
     "priceChanges24h": 127,
     "newDiscs24h": 1,
@@ -67,2358 +67,6 @@
         207,
         207,
         183
-      ]
-    },
-    {
-      "discId": "prodigy-a1",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "400",
-      "oldPrice": 234,
-      "newPrice": 137,
-      "pct": -41,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/400-plastic-a1",
-      "history": [
-        234,
-        234,
-        234,
-        234,
-        234,
-        137,
-        234
-      ]
-    },
-    {
-      "discId": "discmania-m-model-s",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 179,
-      "newPrice": 112,
-      "pct": -37,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/basegrip-m-model-s",
-      "history": [
-        184,
-        184,
-        179,
-        179,
-        179,
-        112,
-        178
-      ]
-    },
-    {
-      "discId": "prodigy-reverb",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "400",
-      "oldPrice": 234,
-      "newPrice": 156,
-      "pct": -33,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/400-plastic-reverb",
-      "history": [
-        234,
-        234,
-        234,
-        234,
-        234,
-        156,
-        234
-      ]
-    },
-    {
-      "discId": "prodigy-m1",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "400",
-      "oldPrice": 234,
-      "newPrice": 156,
-      "pct": -33,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/400-plastic-m1",
-      "history": [
-        234,
-        234,
-        234,
-        234,
-        234,
-        156,
-        234
-      ]
-    },
-    {
-      "discId": "prodigy-h1v2",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "400",
-      "oldPrice": 234,
-      "newPrice": 156,
-      "pct": -33,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/400-plastic-h1-v2",
-      "history": [
-        234,
-        234,
-        234,
-        234,
-        234,
-        156,
-        234
-      ]
-    },
-    {
-      "discId": "prodigy-m2",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "300",
-      "oldPrice": 194,
-      "newPrice": 132,
-      "pct": -32,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/300-plastic-m2",
-      "history": [
-        194,
-        194,
-        194,
-        194,
-        194,
-        132,
-        194
-      ]
-    },
-    {
-      "discId": "prodigy-pa1",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "500",
-      "oldPrice": 195,
-      "newPrice": 137,
-      "pct": -30,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/500-plastic-pa-1-seppo-paju",
-      "history": [
-        192,
-        194,
-        195,
-        195,
-        195,
-        137,
-        194
-      ]
-    },
-    {
-      "discId": "discmania-f-model-s",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 179,
-      "newPrice": 126,
-      "pct": -30,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/base-grip-f-model-s",
-      "history": [
-        180,
-        181,
-        179,
-        179,
-        179,
-        126,
-        178
-      ]
-    },
-    {
-      "discId": "innova-boss",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "DX",
-      "oldPrice": 168,
-      "newPrice": 122,
-      "pct": -27,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/dx-boss",
-      "history": [
-        178,
-        178,
-        168,
-        168,
-        168,
-        122,
-        168
-      ]
-    },
-    {
-      "discId": "innova-lion",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "DX",
-      "oldPrice": 165,
-      "newPrice": 122,
-      "pct": -26,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/dx-lion",
-      "history": [
-        165,
-        165,
-        165,
-        165,
-        165,
-        122,
-        165
-      ]
-    },
-    {
-      "discId": "dga-tsunami",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Confetti",
-      "oldPrice": 308,
-      "newPrice": 227,
-      "pct": -26,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/confetti-tsunami-cole-redalen-limited-edition",
-      "history": [
-        308,
-        308,
-        308,
-        308,
-        308,
-        227,
-        308
-      ]
-    },
-    {
-      "discId": "prodiscus-skyway",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/victory-line-skyway",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "climo-champ",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 208,
-      "newPrice": 157,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/trophy-line-champ",
-      "history": [
-        208,
-        208,
-        208,
-        208,
-        208,
-        157,
-        208
-      ]
-    },
-    {
-      "discId": "dga-rift",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/sparkle-rift-catrina-allen-2x-world-champion",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-aftershock",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-aftershock",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-typhoon",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ProLine",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proline-typhoon-catrina-allen-first-flight",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-banzai",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-banzai",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-sail",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-sail",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-hellfire",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ProLine",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proline-hellfire",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "climo-streak",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/climo-victory-line-streak",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "climo-osprey",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/victory-line-osprey",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-hypercane",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-hypercane",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "axiom-aspect",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 229,
-      "newPrice": 172,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/axiom-aspect-premium-factory-misprint",
-      "history": [
-        229,
-        229,
-        229,
-        229,
-        229,
-        172,
-        229
-      ]
-    },
-    {
-      "discId": "dga-tempest",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-tempest",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-tremor",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ProLine",
-      "oldPrice": 228,
-      "newPrice": 171,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proline-tremor",
-      "history": [
-        228,
-        228,
-        228,
-        228,
-        228,
-        171,
-        228
-      ]
-    },
-    {
-      "discId": "prodigy-h2v2",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "750",
-      "oldPrice": 254,
-      "newPrice": 190,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/750-plastic-h2-v2",
-      "history": [
-        254,
-        254,
-        254,
-        254,
-        254,
-        190,
-        254
-      ]
-    },
-    {
-      "discId": "dga-torrent",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ProLine",
-      "oldPrice": 228,
-      "newPrice": 171,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proline-torrent",
-      "history": [
-        228,
-        228,
-        228,
-        228,
-        228,
-        171,
-        228
-      ]
-    },
-    {
-      "discId": "dga-hurricane",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-hurricane",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "dga-avalanche",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ProLine",
-      "oldPrice": 228,
-      "newPrice": 171,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proline-avalanche",
-      "history": [
-        228,
-        228,
-        228,
-        228,
-        228,
-        171,
-        228
-      ]
-    },
-    {
-      "discId": "dga-rogue",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ProLine",
-      "oldPrice": 228,
-      "newPrice": 171,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proline-rogue",
-      "history": [
-        228,
-        228,
-        228,
-        228,
-        228,
-        171,
-        228
-      ]
-    },
-    {
-      "discId": "dga-vortex",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 238,
-      "newPrice": 178,
-      "pct": -25,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-vortex",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        178,
-        238
-      ]
-    },
-    {
-      "discId": "discraft-ringer-gt",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Putter Line Soft",
-      "oldPrice": 178,
-      "newPrice": 136,
-      "pct": -24,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/putter-line-soft-ringer-gt",
-      "history": [
-        165,
-        178,
-        178,
-        178,
-        178,
-        136,
-        178
-      ]
-    },
-    {
-      "discId": "prodiscus-belleair",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 198,
-      "newPrice": 150,
-      "pct": -24,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/trophy-line-belleair",
-      "history": [
-        198,
-        198,
-        198,
-        198,
-        198,
-        150,
-        198
-      ]
-    },
-    {
-      "discId": "climo-cliff",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 198,
-      "newPrice": 150,
-      "pct": -24,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/swirled-trophy-line-cliff-prototype",
-      "history": [
-        198,
-        198,
-        198,
-        198,
-        198,
-        150,
-        198
-      ]
-    },
-    {
-      "discId": "dga-steady",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Stone",
-      "oldPrice": 188,
-      "newPrice": 143,
-      "pct": -24,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/stone-steady",
-      "history": [
-        188,
-        188,
-        188,
-        188,
-        188,
-        143,
-        188
-      ]
-    },
-    {
-      "discId": "discraft-heat",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "X Line",
-      "oldPrice": 168,
-      "newPrice": 129,
-      "pct": -23,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/x-line-heat",
-      "history": [
-        168,
-        168,
-        168,
-        168,
-        168,
-        129,
-        168
-      ]
-    },
-    {
-      "discId": "dga-sonar",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Stone",
-      "oldPrice": 194,
-      "newPrice": 150,
-      "pct": -23,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/stone-sonar",
-      "history": [
-        194,
-        194,
-        194,
-        194,
-        194,
-        150,
-        194
-      ]
-    },
-    {
-      "discId": "dga-squall",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 231,
-      "newPrice": 178,
-      "pct": -23,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-squall",
-      "history": [
-        238,
-        238,
-        231,
-        231,
-        231,
-        178,
-        231
-      ]
-    },
-    {
-      "discId": "dga-pipeline",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Spark",
-      "oldPrice": 231,
-      "newPrice": 178,
-      "pct": -23,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/spark-pipeline",
-      "history": [
-        238,
-        238,
-        231,
-        231,
-        231,
-        178,
-        231
-      ]
-    },
-    {
-      "discId": "dga-quake",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "D-Line",
-      "oldPrice": 168,
-      "newPrice": 129,
-      "pct": -23,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-quake",
-      "history": [
-        168,
-        168,
-        168,
-        168,
-        168,
-        129,
-        168
-      ]
-    },
-    {
-      "discId": "dga-breaker",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "D-Line",
-      "oldPrice": 174,
-      "newPrice": 136,
-      "pct": -22,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-breaker",
-      "history": [
-        174,
-        174,
-        174,
-        174,
-        174,
-        136,
-        174
-      ]
-    },
-    {
-      "discId": "dga-blast",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "D-Line",
-      "oldPrice": 174,
-      "newPrice": 136,
-      "pct": -22,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-blast",
-      "history": [
-        174,
-        174,
-        174,
-        174,
-        174,
-        136,
-        174
-      ]
-    },
-    {
-      "discId": "dga-surf",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "D-Line",
-      "oldPrice": 174,
-      "newPrice": 136,
-      "pct": -22,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-surf",
-      "history": [
-        174,
-        174,
-        174,
-        174,
-        174,
-        136,
-        174
-      ]
-    },
-    {
-      "discId": "mvp-catalyst",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Proton",
-      "oldPrice": 238,
-      "newPrice": 188,
-      "pct": -21,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proton-catalyst-classic",
-      "history": [
-        238,
-        238,
-        238,
-        238,
-        238,
-        188,
-        238
-      ]
-    },
-    {
-      "discId": "discraft-stratus",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "X Line",
-      "oldPrice": 174,
-      "newPrice": 137,
-      "pct": -21,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/x-line-stratus",
-      "history": [
-        174,
-        174,
-        174,
-        174,
-        174,
-        137,
-        174
-      ]
-    },
-    {
-      "discId": "mvp-teleport",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 254,
-      "newPrice": 200,
-      "pct": -21,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-teleport-classic",
-      "history": [
-        254,
-        254,
-        254,
-        254,
-        254,
-        200,
-        254
-      ]
-    },
-    {
-      "discId": "discraft-reaper",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 239,
-      "newPrice": 189,
-      "pct": -21,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-reaper-classic-reissue",
-      "history": [
-        239,
-        239,
-        239,
-        239,
-        239,
-        189,
-        239
-      ]
-    },
-    {
-      "discId": "mvp-atom",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Cosmic Electron",
-      "oldPrice": 198,
-      "newPrice": 158,
-      "pct": -20,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/cosmic-electron-atom-classic",
-      "history": [
-        198,
-        198,
-        198,
-        198,
-        198,
-        158,
-        198
-      ]
-    },
-    {
-      "discId": "mvp-spin",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron",
-      "oldPrice": 188,
-      "newPrice": 151,
-      "pct": -20,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-spin-classic",
-      "history": [
-        188,
-        188,
-        188,
-        188,
-        188,
-        151,
-        188
-      ]
-    },
-    {
-      "discId": "axiom-tenacity",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 244,
-      "newPrice": 196,
-      "pct": -20,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-tenacity-classic",
-      "history": [
-        244,
-        244,
-        244,
-        244,
-        244,
-        196,
-        244
-      ]
-    },
-    {
-      "discId": "dga-blunt",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Signature Line",
-      "oldPrice": 223,
-      "newPrice": 178,
-      "pct": -20,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/signature-line-blunt-gumbputt",
-      "history": [
-        223,
-        223,
-        223,
-        223,
-        223,
-        178,
-        223
-      ]
-    },
-    {
-      "discId": "dga-blowfly",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Signature Line",
-      "oldPrice": 223,
-      "newPrice": 178,
-      "pct": -20,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/signature-line-blowfly-1",
-      "history": [
-        223,
-        223,
-        223,
-        223,
-        223,
-        178,
-        223
-      ]
-    },
-    {
-      "discId": "discraft-buzzz-ss",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 189,
-      "pct": -19,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-buzzz-ss-paige-shue-2018-world-champion",
-      "history": [
-        232,
-        232,
-        232,
-        232,
-        232,
-        189,
-        232
-      ]
-    },
-    {
-      "discId": "discraft-buzzz",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "X Line",
-      "oldPrice": 168,
-      "newPrice": 136,
-      "pct": -19,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/x-line-buzzz",
-      "history": [
-        174,
-        174,
-        168,
-        168,
-        168,
-        136,
-        168
-      ]
-    },
-    {
-      "discId": "mvp-servo",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 201,
-      "newPrice": 163,
-      "pct": -19,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/mvp-servo-premium-factory-misprint",
-      "history": [
-        213,
-        213,
-        201,
-        201,
-        201,
-        163,
-        201
-      ]
-    },
-    {
-      "discId": "mvp-volt",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron",
-      "oldPrice": 195,
-      "newPrice": 158,
-      "pct": -19,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-volt-classic",
-      "history": [
-        193,
-        194,
-        195,
-        195,
-        195,
-        158,
-        194
-      ]
-    },
-    {
-      "discId": "axiom-pyro",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Prism Proton",
-      "oldPrice": 236,
-      "newPrice": 193,
-      "pct": -18,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proton-prism-pyro-classic",
-      "history": [
-        244,
-        244,
-        236,
-        236,
-        236,
-        193,
-        236
-      ]
-    },
-    {
-      "discId": "discraft-force",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ESP",
-      "oldPrice": 182,
-      "newPrice": 150,
-      "pct": -18,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/esp-recycled-force",
-      "history": [
-        198,
-        198,
-        182,
-        182,
-        182,
-        150,
-        182
-      ]
-    },
-    {
-      "discId": "discraft-avenger-ss",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "X Line",
-      "oldPrice": 174,
-      "newPrice": 143,
-      "pct": -18,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/x-line-avenger-ss",
-      "history": [
-        174,
-        174,
-        174,
-        174,
-        174,
-        143,
-        174
-      ]
-    },
-    {
-      "discId": "discmania-steady",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "D-Line",
-      "oldPrice": 155,
-      "newPrice": 129,
-      "pct": -17,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-steady",
-      "history": [
-        164,
-        155,
-        155,
-        155,
-        155,
-        129,
-        155
-      ]
-    },
-    {
-      "discId": "innova-invictus",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Champion",
-      "oldPrice": 168,
-      "newPrice": 139,
-      "pct": -17,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/champion-invictus",
-      "history": [
-        223,
-        223,
-        168,
-        168,
-        168,
-        139,
-        168
-      ]
-    },
-    {
-      "discId": "discmania-majesty",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Active Premium",
-      "oldPrice": 150,
-      "newPrice": 124,
-      "pct": -17,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/active-premium-majesty",
-      "history": [
-        183,
-        183,
-        184,
-        150,
-        150,
-        124,
-        150
-      ]
-    },
-    {
-      "discId": "mvp-terra",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron",
-      "oldPrice": 187,
-      "newPrice": 158,
-      "pct": -16,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-terra-james-contrad-line-classic",
-      "history": [
-        198,
-        198,
-        187,
-        187,
-        187,
-        158,
-        187
-      ]
-    },
-    {
-      "discId": "discraft-vulture",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 171,
-      "pct": -16,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-vulture",
-      "history": [
-        228,
-        228,
-        203,
-        203,
-        203,
-        171,
-        202
-      ]
-    },
-    {
-      "discId": "innova-whale",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "KC Pro",
-      "oldPrice": 165,
-      "newPrice": 140,
-      "pct": -15,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/kc-pro-whale",
-      "history": [
-        165,
-        165,
-        165,
-        165,
-        165,
-        140,
-        165
-      ]
-    },
-    {
-      "discId": "climo-coast",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 234,
-      "newPrice": 199,
-      "pct": -15,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/signature-line-prototype-coast",
-      "history": [
-        234,
-        234,
-        234,
-        234,
-        234,
-        199,
-        234
-      ]
-    },
-    {
-      "discId": "discraft-focus",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 150,
-      "newPrice": 129,
-      "pct": -14,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-focus",
-      "history": [
-        168,
-        168,
-        168,
-        150,
-        150,
-        129,
-        150
-      ]
-    },
-    {
-      "discId": "discraft-challenger",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 150,
-      "newPrice": 129,
-      "pct": -14,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-challenger-ss",
-      "history": [
-        165,
-        168,
-        150,
-        150,
-        150,
-        129,
-        150
-      ]
-    },
-    {
-      "discId": "discraft-roach",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 150,
-      "newPrice": 129,
-      "pct": -14,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-roach",
-      "history": [
-        168,
-        168,
-        168,
-        150,
-        150,
-        129,
-        150
-      ]
-    },
-    {
-      "discId": "discraft-thrasher",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ESP",
-      "oldPrice": 175,
-      "newPrice": 150,
-      "pct": -14,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/esp-recycled-thrasher",
-      "history": [
-        198,
-        198,
-        175,
-        175,
-        175,
-        150,
-        175
-      ]
-    },
-    {
-      "discId": "innova-colossus",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Champion",
-      "oldPrice": 184,
-      "newPrice": 158,
-      "pct": -14,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/champion-colossus",
-      "history": [
-        223,
-        223,
-        184,
-        184,
-        184,
-        158,
-        183
-      ]
-    },
-    {
-      "discId": "discraft-drone",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 264,
-      "newPrice": 227,
-      "pct": -14,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-midnight-shimmer-drone-luke-taylor-victory-edition-2026",
-      "history": [
-        269,
-        264,
-        264,
-        264,
-        264,
-        227,
-        264
-      ]
-    },
-    {
-      "discId": "axiom-proxy",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron Soft",
-      "oldPrice": 174,
-      "newPrice": 151,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-soft-proxy-classic",
-      "history": [
-        173,
-        174,
-        174,
-        174,
-        174,
-        151,
-        187
-      ]
-    },
-    {
-      "discId": "axiom-envy",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron Firm",
-      "oldPrice": 174,
-      "newPrice": 152,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-firm-envy-james-conrad-team-signature-series-classic",
-      "history": [
-        173,
-        174,
-        174,
-        174,
-        174,
-        152,
-        174
-      ]
-    },
-    {
-      "discId": "discraft-kratos",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 178,
-      "newPrice": 155,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/soft-blend-kratos",
-      "history": [
-        177,
-        178,
-        178,
-        178,
-        178,
-        155,
-        178
-      ]
-    },
-    {
-      "discId": "mvp-trance",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Prism Neutron",
-      "oldPrice": 229,
-      "newPrice": 200,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/prism-neutron-trance-classic",
-      "history": [
-        229,
-        229,
-        229,
-        229,
-        229,
-        200,
-        229
-      ]
-    },
-    {
-      "discId": "mvp-inertia",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Proton",
-      "oldPrice": 217,
-      "newPrice": 188,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proton-inertia-classic",
-      "history": [
-        238,
-        238,
-        231,
-        217,
-        217,
-        188,
-        217
-      ]
-    },
-    {
-      "discId": "prodigy-m3",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ET",
-      "oldPrice": 213,
-      "newPrice": 185,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/et-m30-prototype",
-      "history": [
-        213,
-        213,
-        213,
-        213,
-        213,
-        185,
-        213
-      ]
-    },
-    {
-      "discId": "discmania-d-model-os",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 179,
-      "newPrice": 156,
-      "pct": -13,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/duraflex-d-model-os",
-      "history": [
-        194,
-        194,
-        179,
-        179,
-        179,
-        156,
-        178
-      ]
-    },
-    {
-      "discId": "discraft-luna",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 178,
-      "newPrice": 157,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/hard-blend-ultraluna",
-      "history": [
-        177,
-        178,
-        178,
-        178,
-        178,
-        157,
-        178
-      ]
-    },
-    {
-      "discId": "discraft-comet",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 178,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-comet",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        178,
-        202
-      ]
-    },
-    {
-      "discId": "discraft-sting",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 178,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-sting",
-      "history": [
-        234,
-        235,
-        203,
-        203,
-        203,
-        178,
-        202
-      ]
-    },
-    {
-      "discId": "innova-ape",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Star",
-      "oldPrice": 179,
-      "newPrice": 158,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/star-ape",
-      "history": [
-        184,
-        184,
-        184,
-        179,
-        179,
-        158,
-        178
-      ]
-    },
-    {
-      "discId": "discraft-mantis",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 178,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-mantis",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        178,
-        202
-      ]
-    },
-    {
-      "discId": "discmania-fd2",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "C-Line",
-      "oldPrice": 249,
-      "newPrice": 218,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/c-line-fd2-20th-anniversary-edition",
-      "history": [
-        280,
-        280,
-        249,
-        249,
-        249,
-        218,
-        249
-      ]
-    },
-    {
-      "discId": "discmania-maestro",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Active",
-      "oldPrice": 107,
-      "newPrice": 94,
-      "pct": -12,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/active-maestro",
-      "history": [
-        126,
-        126,
-        126,
-        107,
-        107,
-        94,
-        107
-      ]
-    },
-    {
-      "discId": "axiom-insanity",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Proton",
-      "oldPrice": 212,
-      "newPrice": 188,
-      "pct": -11,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proton-insanity-classic",
-      "history": [
-        211,
-        212,
-        212,
-        212,
-        212,
-        188,
-        212
-      ]
-    },
-    {
-      "discId": "mvp-virus",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Proton",
-      "oldPrice": 212,
-      "newPrice": 188,
-      "pct": -11,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proton-virus-classic",
-      "history": [
-        211,
-        212,
-        212,
-        212,
-        212,
-        188,
-        212
-      ]
-    },
-    {
-      "discId": "axiom-mayhem",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Proton",
-      "oldPrice": 212,
-      "newPrice": 188,
-      "pct": -11,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/proton-mayhem-classic",
-      "history": [
-        211,
-        212,
-        212,
-        212,
-        212,
-        188,
-        212
-      ]
-    },
-    {
-      "discId": "innova-alien",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "DX",
-      "oldPrice": 136,
-      "newPrice": 122,
-      "pct": -10,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/dx-alien",
-      "history": [
-        164,
-        164,
-        136,
-        136,
-        136,
-        122,
-        136
-      ]
-    },
-    {
-      "discId": "innova-jay",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "DX",
-      "oldPrice": 136,
-      "newPrice": 122,
-      "pct": -10,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/dx-jay",
-      "history": [
-        164,
-        164,
-        136,
-        136,
-        136,
-        122,
-        136
-      ]
-    },
-    {
-      "discId": "mvp-phase",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 217,
-      "newPrice": 196,
-      "pct": -10,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-phase-classic",
-      "history": [
-        244,
-        244,
-        244,
-        217,
-        217,
-        196,
-        217
-      ]
-    },
-    {
-      "discId": "mvp-ohm",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 217,
-      "newPrice": 196,
-      "pct": -10,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-ohm-classic",
-      "history": [
-        229,
-        229,
-        229,
-        217,
-        217,
-        196,
-        217
-      ]
-    },
-    {
-      "discId": "discraft-fierce",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 182,
-      "newPrice": 166,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/soft-blend-fierce",
-      "history": [
-        208,
-        208,
-        182,
-        182,
-        182,
-        166,
-        182
-      ]
-    },
-    {
-      "discId": "mvp-entropy",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron",
-      "oldPrice": 174,
-      "newPrice": 158,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-entropy-classic",
-      "history": [
-        193,
-        194,
-        174,
-        174,
-        174,
-        158,
-        174
-      ]
-    },
-    {
-      "discId": "discraft-ringer",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Putter Line Soft",
-      "oldPrice": 150,
-      "newPrice": 136,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/putter-line-soft-ringer",
-      "history": [
-        173,
-        174,
-        174,
-        150,
-        150,
-        136,
-        150
-      ]
-    },
-    {
-      "discId": "discraft-banger-gt",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 150,
-      "newPrice": 136,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/d-line-banger-gt",
-      "history": [
-        155,
-        174,
-        150,
-        150,
-        150,
-        136,
-        150
-      ]
-    },
-    {
-      "discId": "mvp-matrix",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron",
-      "oldPrice": 174,
-      "newPrice": 158,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/electron-matrix-classic",
-      "history": [
-        198,
-        198,
-        174,
-        174,
-        174,
-        158,
-        174
-      ]
-    },
-    {
-      "discId": "discraft-cyclone",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ESP Swirl",
-      "oldPrice": 255,
-      "newPrice": 233,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/esp-swirl-cyclone-2026-worlds",
-      "history": [
-        298,
-        298,
-        298,
-        255,
-        255,
-        233,
-        255
-      ]
-    },
-    {
-      "discId": "discraft-scorch",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ESP",
-      "oldPrice": 164,
-      "newPrice": 150,
-      "pct": -9,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/esp-recycled-scorch",
-      "history": [
-        192,
-        174,
-        174,
-        164,
-        164,
-        150,
-        164
-      ]
-    },
-    {
-      "discId": "axiom-hex",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": null,
-      "oldPrice": 187,
-      "newPrice": 172,
-      "pct": -8,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/axiom-hex-premium-factory-misprint",
-      "history": [
-        224,
-        227,
-        187,
-        187,
-        187,
-        172,
-        187
-      ]
-    },
-    {
-      "discId": "axiom-fireball",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Plasma",
-      "oldPrice": 212,
-      "newPrice": 196,
-      "pct": -8,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/plasma-fireball-classic",
-      "history": [
-        211,
-        212,
-        212,
-        212,
-        212,
-        196,
-        212
-      ]
-    },
-    {
-      "discId": "mvp-zenith",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 217,
-      "newPrice": 200,
-      "pct": -8,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-zenith-classic",
-      "history": [
-        244,
-        244,
-        244,
-        217,
-        217,
-        200,
-        217
-      ]
-    },
-    {
-      "discId": "mvp-wrath",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 212,
-      "newPrice": 196,
-      "pct": -8,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-wrath-classic",
-      "history": [
-        211,
-        212,
-        212,
-        212,
-        212,
-        196,
-        212
-      ]
-    },
-    {
-      "discId": "discraft-archer",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 189,
-      "pct": -7,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-archer",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        189,
-        202
-      ]
-    },
-    {
-      "discId": "innova-gator",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "DX",
-      "oldPrice": 131,
-      "newPrice": 122,
-      "pct": -7,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/dx-gator",
-      "history": [
-        164,
-        164,
-        131,
-        131,
-        131,
-        122,
-        131
-      ]
-    },
-    {
-      "discId": "latitude-brave",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Grand",
-      "oldPrice": 207,
-      "newPrice": 192,
-      "pct": -7,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/grand-brave---nordic-female-open-2025",
-      "history": [
-        258,
-        258,
-        217,
-        207,
-        207,
-        192,
-        207
-      ]
-    },
-    {
-      "discId": "discraft-cigarra",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 189,
-      "pct": -7,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-cigarra-anthony-barela",
-      "history": [
-        232,
-        232,
-        232,
-        203,
-        203,
-        189,
-        202
-      ]
-    },
-    {
-      "discId": "discraft-sled",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Z",
-      "oldPrice": 203,
-      "newPrice": 188,
-      "pct": -7,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/z-line-sled",
-      "history": [
-        232,
-        224,
-        203,
-        203,
-        203,
-        188,
-        202
-      ]
-    },
-    {
-      "discId": "axiom-crave",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 201,
-      "newPrice": 189,
-      "pct": -6,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-crave-sarah-hokom-signature-edition-classic",
-      "history": [
-        224,
-        227,
-        201,
-        201,
-        201,
-        189,
-        201
-      ]
-    },
-    {
-      "discId": "axiom-delirium",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Neutron",
-      "oldPrice": 212,
-      "newPrice": 200,
-      "pct": -6,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/neutron-delirium-classic",
-      "history": [
-        211,
-        212,
-        212,
-        212,
-        212,
-        200,
-        212
-      ]
-    },
-    {
-      "discId": "innova-invader",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "XT",
-      "oldPrice": 165,
-      "newPrice": 157,
-      "pct": -5,
-      "date": "2026-11-27",
-      "bucket": "yesterday",
-      "url": "https://www.krokholdgs.no/products/xt-invader",
-      "history": [
-        165,
-        165,
-        165,
-        165,
-        165,
-        157,
-        165
       ]
     },
     {
@@ -2503,27 +151,6 @@
         164,
         164,
         164
-      ]
-    },
-    {
-      "discId": "westside-destiny",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "VIP Air",
-      "oldPrice": 222,
-      "newPrice": 164,
-      "pct": -26,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/destiny-vip-air",
-      "history": [
-        221,
-        221,
-        222,
-        164,
-        223,
-        223,
-        223
       ]
     },
     {
@@ -2784,8 +411,8 @@
       "storeName": "Discexpress",
       "plastic": "Star",
       "oldPrice": 231,
-      "newPrice": 184,
-      "pct": -20,
+      "newPrice": 183,
+      "pct": -21,
       "date": "2026-11-25",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/arachnid-star-first-run",
@@ -2797,6 +424,27 @@
         184,
         183,
         183
+      ]
+    },
+    {
+      "discId": "innova-juggernaut",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Halo Star",
+      "oldPrice": 279,
+      "newPrice": 221,
+      "pct": -21,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/juggernaut-halo-star",
+      "history": [
+        278,
+        279,
+        279,
+        222,
+        222,
+        222,
+        221
       ]
     },
     {
@@ -2884,27 +532,6 @@
       ]
     },
     {
-      "discId": "innova-juggernaut",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Halo Star",
-      "oldPrice": 279,
-      "newPrice": 222,
-      "pct": -20,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/juggernaut-halo-star",
-      "history": [
-        278,
-        279,
-        279,
-        222,
-        222,
-        222,
-        221
-      ]
-    },
-    {
       "discId": "clash-popcorn",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -2931,11 +558,32 @@
       "storeName": "Discexpress",
       "plastic": "S-Line",
       "oldPrice": 251,
-      "newPrice": 203,
-      "pct": -19,
+      "newPrice": 202,
+      "pct": -20,
       "date": "2026-11-25",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/md4-s-line",
+      "history": [
+        249,
+        250,
+        251,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
+      "discId": "discmania-vanguard",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "S-Line Swirl",
+      "oldPrice": 251,
+      "newPrice": 202,
+      "pct": -20,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/vanguard-s-line-swirl",
       "history": [
         249,
         250,
@@ -3028,27 +676,6 @@
         193,
         193,
         193
-      ]
-    },
-    {
-      "discId": "discmania-vanguard",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "S-Line Swirl",
-      "oldPrice": 251,
-      "newPrice": 203,
-      "pct": -19,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/vanguard-s-line-swirl",
-      "history": [
-        249,
-        250,
-        251,
-        203,
-        203,
-        203,
-        202
       ]
     },
     {
@@ -3175,6 +802,27 @@
         150,
         124,
         150
+      ]
+    },
+    {
+      "discId": "innova-daedalus",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Champion",
+      "oldPrice": 223,
+      "newPrice": 183,
+      "pct": -18,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/daedalus-champion",
+      "history": [
+        223,
+        223,
+        223,
+        184,
+        184,
+        183,
+        183
       ]
     },
     {
@@ -3409,27 +1057,6 @@
       ]
     },
     {
-      "discId": "innova-daedalus",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Champion",
-      "oldPrice": 223,
-      "newPrice": 184,
-      "pct": -17,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/daedalus-champion",
-      "history": [
-        223,
-        223,
-        223,
-        184,
-        184,
-        183,
-        183
-      ]
-    },
-    {
       "discId": "innova-zephyr",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -3469,6 +1096,27 @@
         207,
         207,
         207
+      ]
+    },
+    {
+      "discId": "latitude-glory",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Grand Orbit",
+      "oldPrice": 271,
+      "newPrice": 226,
+      "pct": -17,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/glory-royal-grand-orbit-first-run",
+      "history": [
+        300,
+        271,
+        271,
+        227,
+        227,
+        226,
+        226
       ]
     },
     {
@@ -3519,7 +1167,7 @@
       "storeName": "Discexpress",
       "plastic": "Z Lite",
       "oldPrice": 241,
-      "newPrice": 203,
+      "newPrice": 202,
       "pct": -16,
       "date": "2026-11-25",
       "bucket": "earlier-this-week",
@@ -3532,27 +1180,6 @@
         203,
         199,
         202
-      ]
-    },
-    {
-      "discId": "latitude-glory",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Grand Orbit",
-      "oldPrice": 271,
-      "newPrice": 227,
-      "pct": -16,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/glory-royal-grand-orbit-first-run",
-      "history": [
-        300,
-        271,
-        271,
-        227,
-        227,
-        226,
-        226
       ]
     },
     {
@@ -3661,6 +1288,27 @@
       ]
     },
     {
+      "discId": "discraft-zone-os",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Putter Line",
+      "oldPrice": 164,
+      "newPrice": 140,
+      "pct": -15,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/zone-os-putter-plastic",
+      "history": [
+        164,
+        164,
+        164,
+        141,
+        141,
+        137,
+        140
+      ]
+    },
+    {
       "discId": "discraft-ringer",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -3679,27 +1327,6 @@
         150,
         136,
         150
-      ]
-    },
-    {
-      "discId": "discraft-zone-os",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Putter Line",
-      "oldPrice": 164,
-      "newPrice": 141,
-      "pct": -14,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/zone-os-putter-plastic",
-      "history": [
-        164,
-        164,
-        164,
-        141,
-        141,
-        137,
-        140
       ]
     },
     {
@@ -3729,7 +1356,7 @@
       "storeName": "Discexpress",
       "plastic": "Z Lite",
       "oldPrice": 235,
-      "newPrice": 203,
+      "newPrice": 202,
       "pct": -14,
       "date": "2026-11-25",
       "bucket": "earlier-this-week",
@@ -3750,7 +1377,7 @@
       "storeName": "Discexpress",
       "plastic": "Z Lite",
       "oldPrice": 235,
-      "newPrice": 203,
+      "newPrice": 202,
       "pct": -14,
       "date": "2026-11-25",
       "bucket": "earlier-this-week",
@@ -3976,6 +1603,90 @@
       ]
     },
     {
+      "discId": "discraft-cigarra",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/cigarra-z-first-run-anthony-barela",
+      "history": [
+        232,
+        232,
+        232,
+        203,
+        203,
+        189,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-zombee",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/zombee-z-line",
+      "history": [
+        232,
+        232,
+        232,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-stalker",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/stalker-z",
+      "history": [
+        232,
+        232,
+        232,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-flick",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-25",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/flick-z-line",
+      "history": [
+        232,
+        232,
+        232,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
       "discId": "innova-aviar",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -4018,69 +1729,6 @@
       ]
     },
     {
-      "discId": "discraft-cigarra",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/cigarra-z-first-run-anthony-barela",
-      "history": [
-        232,
-        232,
-        232,
-        203,
-        203,
-        189,
-        202
-      ]
-    },
-    {
-      "discId": "discraft-zombee",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/zombee-z-line",
-      "history": [
-        232,
-        232,
-        232,
-        203,
-        203,
-        203,
-        202
-      ]
-    },
-    {
-      "discId": "discraft-stalker",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/stalker-z",
-      "history": [
-        232,
-        232,
-        232,
-        203,
-        203,
-        203,
-        202
-      ]
-    },
-    {
       "discId": "latitude-bolt",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -4099,27 +1747,6 @@
         145,
         145,
         145
-      ]
-    },
-    {
-      "discId": "discraft-flick",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/flick-z-line",
-      "history": [
-        232,
-        232,
-        232,
-        203,
-        203,
-        203,
-        202
       ]
     },
     {
@@ -4582,6 +2209,27 @@
         189,
         189,
         189
+      ]
+    },
+    {
+      "discId": "westside-war-horse",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "VIP Ice",
+      "oldPrice": 250,
+      "newPrice": 183,
+      "pct": -27,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/war-horse-vip-ice",
+      "history": [
+        249,
+        250,
+        184,
+        184,
+        184,
+        183,
+        183
       ]
     },
     {
@@ -5236,24 +2884,24 @@
       ]
     },
     {
-      "discId": "westside-war-horse",
+      "discId": "dynamic-fugitive",
       "store": "discexpress",
       "storeName": "Discexpress",
-      "plastic": "VIP Ice",
-      "oldPrice": 250,
-      "newPrice": 184,
+      "plastic": "Supreme",
+      "oldPrice": 279,
+      "newPrice": 207,
       "pct": -26,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/war-horse-vip-ice",
+      "url": "https://www.discexpress.se/products/fugitive-supreme-first-run",
       "history": [
-        249,
-        250,
-        184,
-        184,
-        184,
-        183,
-        183
+        225,
+        279,
+        208,
+        207,
+        207,
+        207,
+        207
       ]
     },
     {
@@ -5388,7 +3036,7 @@
       "storeName": "Discexpress",
       "plastic": "VIP",
       "oldPrice": 212,
-      "newPrice": 160,
+      "newPrice": 159,
       "pct": -25,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
@@ -5674,27 +3322,6 @@
         168,
         168,
         168
-      ]
-    },
-    {
-      "discId": "dynamic-fugitive",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Supreme",
-      "oldPrice": 279,
-      "newPrice": 208,
-      "pct": -25,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/fugitive-supreme-first-run",
-      "history": [
-        225,
-        279,
-        208,
-        207,
-        207,
-        207,
-        207
       ]
     },
     {
@@ -6522,7 +4149,7 @@
       "storeName": "Discexpress",
       "plastic": "VIP Ice",
       "oldPrice": 221,
-      "newPrice": 179,
+      "newPrice": 178,
       "pct": -19,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
@@ -6535,6 +4162,27 @@
         164,
         164,
         164
+      ]
+    },
+    {
+      "discId": "innova-tl",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Champion",
+      "oldPrice": 225,
+      "newPrice": 183,
+      "pct": -19,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/tl-champion",
+      "history": [
+        224,
+        225,
+        184,
+        184,
+        184,
+        183,
+        183
       ]
     },
     {
@@ -6664,27 +4312,6 @@
       ]
     },
     {
-      "discId": "innova-tl",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Champion",
-      "oldPrice": 225,
-      "newPrice": 184,
-      "pct": -18,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/tl-champion",
-      "history": [
-        224,
-        225,
-        184,
-        184,
-        184,
-        183,
-        183
-      ]
-    },
-    {
       "discId": "axiom-rhythm",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -6808,6 +4435,69 @@
         187,
         187,
         187
+      ]
+    },
+    {
+      "discId": "innova-caiman",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Star",
+      "oldPrice": 223,
+      "newPrice": 183,
+      "pct": -18,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/caiman-star",
+      "history": [
+        223,
+        223,
+        184,
+        184,
+        184,
+        183,
+        183
+      ]
+    },
+    {
+      "discId": "innova-panther",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Champion",
+      "oldPrice": 223,
+      "newPrice": 183,
+      "pct": -18,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/panther-champion-1",
+      "history": [
+        223,
+        223,
+        184,
+        184,
+        184,
+        183,
+        183
+      ]
+    },
+    {
+      "discId": "innova-colossus",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Star",
+      "oldPrice": 223,
+      "newPrice": 183,
+      "pct": -18,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/colossus-star",
+      "history": [
+        223,
+        223,
+        184,
+        184,
+        184,
+        158,
+        183
       ]
     },
     {
@@ -6958,27 +4648,6 @@
       ]
     },
     {
-      "discId": "innova-caiman",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Star",
-      "oldPrice": 223,
-      "newPrice": 184,
-      "pct": -17,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/caiman-star",
-      "history": [
-        223,
-        223,
-        184,
-        184,
-        184,
-        183,
-        183
-      ]
-    },
-    {
       "discId": "innova-manta",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -6997,27 +4666,6 @@
         136,
         136,
         136
-      ]
-    },
-    {
-      "discId": "innova-panther",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Champion",
-      "oldPrice": 223,
-      "newPrice": 184,
-      "pct": -17,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/panther-champion-1",
-      "history": [
-        223,
-        223,
-        184,
-        184,
-        184,
-        183,
-        183
       ]
     },
     {
@@ -7084,27 +4732,6 @@
       ]
     },
     {
-      "discId": "innova-colossus",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Star",
-      "oldPrice": 223,
-      "newPrice": 184,
-      "pct": -17,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/colossus-star",
-      "history": [
-        223,
-        223,
-        184,
-        184,
-        184,
-        158,
-        183
-      ]
-    },
-    {
       "discId": "innova-starfire",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -7168,6 +4795,27 @@
       ]
     },
     {
+      "discId": "prodigy-fx-3",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "400",
+      "oldPrice": 248,
+      "newPrice": 207,
+      "pct": -17,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/fx-3-400",
+      "history": [
+        245,
+        248,
+        208,
+        207,
+        207,
+        207,
+        207
+      ]
+    },
+    {
       "discId": "latitude-brave",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -7228,27 +4876,6 @@
         189,
         189,
         189
-      ]
-    },
-    {
-      "discId": "prodigy-fx-3",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "400",
-      "oldPrice": 248,
-      "newPrice": 208,
-      "pct": -16,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/fx-3-400",
-      "history": [
-        245,
-        248,
-        208,
-        207,
-        207,
-        207,
-        207
       ]
     },
     {
@@ -7467,7 +5094,7 @@
       "storeName": "Discexpress",
       "plastic": "Star",
       "oldPrice": 214,
-      "newPrice": 184,
+      "newPrice": 183,
       "pct": -14,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
@@ -7488,7 +5115,7 @@
       "storeName": "Discexpress",
       "plastic": "Z",
       "oldPrice": 235,
-      "newPrice": 203,
+      "newPrice": 202,
       "pct": -14,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
@@ -7630,6 +5257,27 @@
       ]
     },
     {
+      "discId": "prodigy-mx-1",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "400",
+      "oldPrice": 240,
+      "newPrice": 207,
+      "pct": -14,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/mx-1-400",
+      "history": [
+        240,
+        240,
+        208,
+        207,
+        207,
+        207,
+        207
+      ]
+    },
+    {
       "discId": "mvp-particle",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -7735,24 +5383,129 @@
       ]
     },
     {
-      "discId": "prodigy-mx-1",
+      "discId": "discraft-archer",
       "store": "discexpress",
       "storeName": "Discexpress",
-      "plastic": "400",
-      "oldPrice": 240,
-      "newPrice": 208,
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
       "pct": -13,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/mx-1-400",
+      "url": "https://www.discexpress.se/products/archer-z-line",
       "history": [
-        240,
-        240,
-        208,
-        207,
-        207,
-        207,
-        207
+        232,
+        232,
+        203,
+        203,
+        203,
+        189,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-comet",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/comet-z-line",
+      "history": [
+        232,
+        232,
+        203,
+        203,
+        203,
+        178,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-wasp",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/wasp-z-line",
+      "history": [
+        232,
+        232,
+        203,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-nuke-os",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z Lite",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/nuke-os-z-lite",
+      "history": [
+        232,
+        232,
+        203,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-machete",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/machete-z-line",
+      "history": [
+        232,
+        232,
+        203,
+        203,
+        203,
+        203,
+        202
+      ]
+    },
+    {
+      "discId": "discraft-mantis",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 202,
+      "pct": -13,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/mantis-z-line",
+      "history": [
+        232,
+        232,
+        203,
+        203,
+        203,
+        178,
+        202
       ]
     },
     {
@@ -7798,48 +5551,6 @@
       ]
     },
     {
-      "discId": "discraft-archer",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/archer-z-line",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        189,
-        202
-      ]
-    },
-    {
-      "discId": "discraft-comet",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/comet-z-line",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        178,
-        202
-      ]
-    },
-    {
       "discId": "latitude-anchor",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -7858,27 +5569,6 @@
         164,
         164,
         164
-      ]
-    },
-    {
-      "discId": "discraft-wasp",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/wasp-z-line",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        203,
-        202
       ]
     },
     {
@@ -8008,48 +5698,6 @@
       ]
     },
     {
-      "discId": "discraft-nuke-os",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z Lite",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/nuke-os-z-lite",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        203,
-        202
-      ]
-    },
-    {
-      "discId": "discraft-machete",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/machete-z-line",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        203,
-        202
-      ]
-    },
-    {
       "discId": "mvp-echo",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -8089,48 +5737,6 @@
         188,
         188,
         188
-      ]
-    },
-    {
-      "discId": "discraft-mantis",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 203,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/mantis-z-line",
-      "history": [
-        232,
-        232,
-        203,
-        203,
-        203,
-        178,
-        202
-      ]
-    },
-    {
-      "discId": "latitude-hunter",
-      "store": "hyzershop",
-      "storeName": "HyzerShop",
-      "plastic": null,
-      "oldPrice": 318,
-      "newPrice": 281,
-      "pct": -12,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://hyzershop.no/products/fx-3-snake-hunter",
-      "history": [
-        318,
-        318,
-        281,
-        281,
-        281,
-        281,
-        318
       ]
     },
     {
@@ -8244,7 +5850,7 @@
       "storeName": "Discexpress",
       "plastic": "Z",
       "oldPrice": 228,
-      "newPrice": 203,
+      "newPrice": 202,
       "pct": -11,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
@@ -8278,48 +5884,6 @@
         249,
         218,
         249
-      ]
-    },
-    {
-      "discId": "mvp-pneuma",
-      "store": "hyzershop",
-      "storeName": "HyzerShop",
-      "plastic": null,
-      "oldPrice": 238,
-      "newPrice": 213,
-      "pct": -11,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://hyzershop.no/products/pneuma-thomas-gilbert",
-      "history": [
-        238,
-        238,
-        213,
-        213,
-        213,
-        213,
-        238
-      ]
-    },
-    {
-      "discId": "westside-voodoo",
-      "store": "hyzershop",
-      "storeName": "HyzerShop",
-      "plastic": null,
-      "oldPrice": 228,
-      "newPrice": 204,
-      "pct": -11,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://hyzershop.no/products/voodoo-1",
-      "history": [
-        228,
-        228,
-        204,
-        204,
-        204,
-        204,
-        228
       ]
     },
     {
@@ -8391,8 +5955,8 @@
       "storeName": "Discexpress",
       "plastic": "Halo Nexus",
       "oldPrice": 203,
-      "newPrice": 184,
-      "pct": -9,
+      "newPrice": 183,
+      "pct": -10,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/xd-halo-nexus-40th-anniversary",
@@ -8404,6 +5968,27 @@
         184,
         183,
         183
+      ]
+    },
+    {
+      "discId": "discraft-sled",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 224,
+      "newPrice": 202,
+      "pct": -10,
+      "date": "2026-11-24",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/sled-z",
+      "history": [
+        232,
+        224,
+        203,
+        203,
+        203,
+        188,
+        202
       ]
     },
     {
@@ -8491,27 +6076,6 @@
       ]
     },
     {
-      "discId": "discraft-sled",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 224,
-      "newPrice": 203,
-      "pct": -9,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/sled-z",
-      "history": [
-        232,
-        224,
-        203,
-        203,
-        203,
-        188,
-        202
-      ]
-    },
-    {
       "discId": "discraft-force",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -8580,7 +6144,7 @@
       "storeName": "Discexpress",
       "plastic": null,
       "oldPrice": 194,
-      "newPrice": 179,
+      "newPrice": 178,
       "pct": -8,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
@@ -8937,8 +6501,8 @@
       "storeName": "Discexpress",
       "plastic": "Star",
       "oldPrice": 194,
-      "newPrice": 184,
-      "pct": -5,
+      "newPrice": 183,
+      "pct": -6,
       "date": "2026-11-24",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/toro-star-calvin-heimburg",
@@ -9016,27 +6580,6 @@
       ]
     },
     {
-      "discId": "discmania-md3",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "C-Line",
-      "oldPrice": 240,
-      "newPrice": 140,
-      "pct": -42,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/md3-c-line-originals",
-      "history": [
-        240,
-        140,
-        155,
-        155,
-        155,
-        155,
-        155
-      ]
-    },
-    {
       "discId": "axiom-coalesce",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -9055,27 +6598,6 @@
         155,
         155,
         155
-      ]
-    },
-    {
-      "discId": "tsa-votum",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Ethos Soft",
-      "oldPrice": 268,
-      "newPrice": 155,
-      "pct": -42,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/votum-ethos-soft",
-      "history": [
-        268,
-        155,
-        184,
-        184,
-        184,
-        183,
-        183
       ]
     },
     {
@@ -9100,33 +6622,12 @@
       ]
     },
     {
-      "discId": "latitude-fury",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Opto",
-      "oldPrice": 221,
-      "newPrice": 131,
-      "pct": -41,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/fury-opto-line",
-      "history": [
-        221,
-        131,
-        164,
-        164,
-        164,
-        164,
-        164
-      ]
-    },
-    {
       "discId": "discmania-enigma",
       "store": "discexpress",
       "storeName": "Discexpress",
       "plastic": "Neo",
       "oldPrice": 230,
-      "newPrice": 135,
+      "newPrice": 136,
       "pct": -41,
       "date": "2026-11-23",
       "bucket": "earlier-this-week",
@@ -9147,8 +6648,8 @@
       "storeName": "Discexpress",
       "plastic": "Neo",
       "oldPrice": 228,
-      "newPrice": 135,
-      "pct": -41,
+      "newPrice": 136,
+      "pct": -40,
       "date": "2026-11-23",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/mutant-neo-evolution",
@@ -9625,48 +7126,6 @@
       ]
     },
     {
-      "discId": "axiom-mana",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Nebula Aura",
-      "oldPrice": 266,
-      "newPrice": 183,
-      "pct": -31,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/mana-nebula-aura",
-      "history": [
-        266,
-        183,
-        231,
-        231,
-        231,
-        231,
-        231
-      ]
-    },
-    {
-      "discId": "innova-fox",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Champion",
-      "oldPrice": 192,
-      "newPrice": 135,
-      "pct": -30,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/fox-champion",
-      "history": [
-        192,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
       "discId": "discraft-zeus",
       "store": "discexpress",
       "storeName": "Discexpress",
@@ -9706,6 +7165,27 @@
         164,
         164,
         164
+      ]
+    },
+    {
+      "discId": "innova-fox",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Champion",
+      "oldPrice": 192,
+      "newPrice": 136,
+      "pct": -29,
+      "date": "2026-11-23",
+      "bucket": "earlier-this-week",
+      "url": "https://www.discexpress.se/products/fox-champion",
+      "history": [
+        192,
+        135,
+        136,
+        136,
+        136,
+        136,
+        136
       ]
     },
     {
@@ -9798,7 +7278,7 @@
       "storeName": "Discexpress",
       "plastic": "Neo",
       "oldPrice": 188,
-      "newPrice": 135,
+      "newPrice": 136,
       "pct": -28,
       "date": "2026-11-23",
       "bucket": "earlier-this-week",
@@ -9840,8 +7320,8 @@
       "storeName": "Discexpress",
       "plastic": "Star",
       "oldPrice": 184,
-      "newPrice": 135,
-      "pct": -27,
+      "newPrice": 136,
+      "pct": -26,
       "date": "2026-11-23",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/sidewinder-star-1",
@@ -9966,8 +7446,8 @@
       "storeName": "Discexpress",
       "plastic": "Star",
       "oldPrice": 164,
-      "newPrice": 135,
-      "pct": -18,
+      "newPrice": 136,
+      "pct": -17,
       "date": "2026-11-23",
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/wombat3-star",
@@ -9975,27 +7455,6 @@
         164,
         135,
         136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "innova-mamba",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Champion",
-      "oldPrice": 164,
-      "newPrice": 135,
-      "pct": -18,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/mamba-champion",
-      "history": [
-        164,
-        135,
-        164,
         136,
         136,
         136,
@@ -10318,5 +7777,5 @@
       ]
     }
   ],
-  "totalDrops": 491
+  "totalDrops": 370
 }

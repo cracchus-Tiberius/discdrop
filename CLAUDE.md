@@ -239,6 +239,18 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   dagen forsvinner ved helt vanlig varegjennomtrekk — derfor gjelder regelen
   raden, ikke historikken (isPublishableDrop), så grunnlaget for andre disker
   står urørt.
+- Et drop må fortsatt være sant i dag (reconcileWithToday). Raden leses som
+  "koster newPrice nå", så dagens landed-pris for radens eget produkt (samme
+  disk + URL) avgjør: utsolgt i dag → ikke publisert; tilbake over newPrice
+  med mer enn støy → ikke publisert; innenfor støy (SEK/EUR-kursen) → prises
+  om til dagens pris og pct regnes på nytt, og må da klare MIN_DROP_PCT og
+  trailing-minimumet igjen. Billigere enn newPrice med mer enn støy står
+  urørt — det senere fallet er sin egen rad. 2026-11-28 lå 127 av 491 rader
+  over dagens pris, 112 av dem Krokhols Black Friday 2026-11-27: 438 produkter
+  kuttet i rene merkevise trinn (25/30/40/50 %), alle tilbake til nøyaktig
+  gammel pris 11-28. Ekte endagssalg, ikke en parserfeil — et overstreket
+  pris-lest-som-gjeldende ville gitt høyere pris, og et feil kort ville gitt
+  tilfeldige forhold, ikke rene prosenter.
 
 ## Scraper
 - scripts/scrape-all.js runs every store scraper in sequence (10-min timeout

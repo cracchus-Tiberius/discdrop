@@ -17,6 +17,7 @@ const {
   snapshotAuthority,
   sanitizeSnapshot,
   isPublishableDrop,
+  reconcileWithToday,
   canonicalUrl,
 } = require('./price-changes');
 const { getIsoWeekStart } = require('./new-in-stores');
@@ -463,4 +464,121 @@ test('sanitizeSnapshot leaves a no-longer-scraped store its own shipping cost', 
   const old = { stores: { gammel: { name: 'Gammel', shipping: 79 } }, prices: {} };
   const after = sanitizeSnapshot(old, CATALOG_IDS, snapshotAuthority(TODAY_SNAPSHOT)).snapshot;
   assert.equal(after.stores.gammel.shipping, 79);
+});
+
+// --- is the drop still true today? -----------------------------------------
+
+// Krokhol's Black Friday 2026-11-27, landed prices (shipping 39): A1 400 at
+// 195 -> 98 for the day, back to 195 on 11-28. Swedish stores (shipping 0
+// here for simple arithmetic) wobble a krone or two with the exchange rate.
+const RECONCILE_TODAY = {
+  stores: { krokhol: { name: 'Krokhol Disc Golf Shop', shipping: 39 }, discexpress: { name: 'Discexpress', shipping: 0 } },
+  prices: {
+    'prodigy-a1': [{ store: 'krokhol', price: 195, inStock: true, url: 'https://k.no/products/400-plastic-a1' }],
+    'innova-fox': [{ store: 'discexpress', price: 136, inStock: true, url: 'https://d.se/products/fox?variant=1' }],
+    'discmania-md3': [{ store: 'discexpress', price: 193, inStock: true, url: 'https://d.se/products/md3-c-line' }],
+    'westside-destiny': [{ store: 'discexpress', price: 223, inStock: false, url: 'https://d.se/products/destiny' }],
+    'innova-roc': [{ store: 'discexpress', price: 150, inStock: true, url: 'https://d.se/products/roc' }],
+    'innova-tl': [{ store: 'discexpress', price: 183, inStock: true, url: 'https://d.se/products/tl' }],
+  },
+};
+
+function dropRow(fields) {
+  return { brand: 'X', store: 'discexpress', storeName: 'Discexpress', plastic: null, trailingMin: null, ...fields };
+}
+
+test('reconcileWithToday holds back a one-day sale that is over: 234 -> 137 -> 234', () => {
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  const drop = dropRow({
+    discId: 'prodigy-a1', store: 'krokhol', oldPrice: 234, newPrice: 137, pct: -41,
+    url: 'https://k.no/products/400-plastic-a1', trailingMin: 234,
+  });
+  assert.deepEqual(reconcileWithToday(drop, authority), { drop: null, reason: 'rebounded' });
+});
+
+test('reconcileWithToday holds back a partial rebound that clears the noise bar', () => {
+  // Listed at 140, the product costs 193 today — still below 240, but the row
+  // would be advertising a price nobody can pay.
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  const drop = dropRow({ discId: 'discmania-md3', oldPrice: 240, newPrice: 140, pct: -42, url: 'https://d.se/products/md3-c-line' });
+  assert.equal(reconcileWithToday(drop, authority).reason, 'rebounded');
+});
+
+test('reconcileWithToday re-prices exchange-rate noise to today\'s price instead of dropping a real cut', () => {
+  // Discexpress Fox: 192 -> 135, then 136 every day since. The cut is real;
+  // only the krone moved. The row must show 136, today's scraped price.
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  const drop = dropRow({ discId: 'innova-fox', oldPrice: 192, newPrice: 135, pct: -30, url: 'https://d.se/products/fox', trailingMin: 184 });
+  const { drop: published, reason } = reconcileWithToday(drop, authority);
+  assert.equal(reason, 'repriced');
+  assert.equal(published.newPrice, 136);
+  assert.equal(published.pct, pctChange(192, 136));
+  assert.equal(published.oldPrice, 192);
+});
+
+test('reconcileWithToday re-prices downward noise too, and leaves an unchanged row untouched', () => {
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  const tl = dropRow({ discId: 'innova-tl', oldPrice: 225, newPrice: 184, pct: -18, url: 'https://d.se/products/tl' });
+  assert.equal(reconcileWithToday(tl, authority).drop.newPrice, 183);
+
+  const roc = dropRow({ discId: 'innova-roc', oldPrice: 200, newPrice: 150, pct: -25, url: 'https://d.se/products/roc' });
+  const same = reconcileWithToday(roc, authority);
+  assert.equal(same.reason, null);
+  assert.equal(same.drop, roc);
+});
+
+test('reconcileWithToday drops a re-priced row that no longer clears MIN_DROP_PCT or its trailing minimum', () => {
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  // 143 -> 135 is -6%; at today's 136 it is -5%, still a drop. 142 -> 135 at
+  // 136 is -4%: not one any more.
+  const stillDrop = dropRow({ discId: 'innova-fox', oldPrice: 143, newPrice: 135, pct: -6, url: 'https://d.se/products/fox' });
+  assert.equal(reconcileWithToday(stillDrop, authority).reason, 'repriced');
+  const tooSmall = dropRow({ discId: 'innova-fox', oldPrice: 142, newPrice: 135, pct: -5, url: 'https://d.se/products/fox' });
+  assert.deepEqual(reconcileWithToday(tooSmall, authority), { drop: null, reason: 'rebounded' });
+
+  // It cleared a trailing minimum of 136 at 135; at 136 it is not a new low.
+  const notNewLow = dropRow({ discId: 'innova-fox', oldPrice: 192, newPrice: 135, pct: -30, url: 'https://d.se/products/fox', trailingMin: 136 });
+  assert.deepEqual(reconcileWithToday(notNewLow, authority), { drop: null, reason: 'rebounded' });
+});
+
+test('reconcileWithToday holds back a product that is sold out today or gone from the scrape', () => {
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  const destiny = dropRow({ discId: 'westside-destiny', oldPrice: 222, newPrice: 164, pct: -26, url: 'https://d.se/products/destiny' });
+  assert.deepEqual(reconcileWithToday(destiny, authority), { drop: null, reason: 'soldOut' });
+  const gone = dropRow({ discId: 'innova-roc', oldPrice: 200, newPrice: 150, pct: -25, url: 'https://d.se/products/roc-delisted' });
+  assert.deepEqual(reconcileWithToday(gone, authority), { drop: null, reason: 'gone' });
+});
+
+test('reconcileWithToday reads the price of the row\'s own product, not the disc\'s cheapest', () => {
+  // Same disc, two products: the one on the row went back up, another one is
+  // cheap. The row names a store and plastic, so it is still false.
+  const today = {
+    stores: { krokhol: { name: 'Krokhol', shipping: 39 } },
+    prices: {
+      'prodigy-a1': [
+        { store: 'krokhol', price: 195, inStock: true, url: 'https://k.no/products/400-plastic-a1' },
+        { store: 'krokhol', price: 98, inStock: true, url: 'https://k.no/products/300-plastic-a1' },
+      ],
+    },
+  };
+  const drop = dropRow({ discId: 'prodigy-a1', store: 'krokhol', oldPrice: 234, newPrice: 137, pct: -41, url: 'https://k.no/products/400-plastic-a1' });
+  assert.equal(reconcileWithToday(drop, snapshotAuthority(today)).reason, 'rebounded');
+});
+
+test('reconcileWithToday leaves a product that got even cheaper as it is — that is a later drop of its own', () => {
+  const authority = snapshotAuthority(RECONCILE_TODAY);
+  const drop = dropRow({ discId: 'innova-roc', oldPrice: 220, newPrice: 190, pct: -14, url: 'https://d.se/products/roc' });
+  assert.deepEqual(reconcileWithToday(drop, authority), { drop, reason: null });
+});
+
+test('computeChanges carries the trailing minimum each drop cleared', () => {
+  const catalog = [{ id: 'disc-a', brand: 'Innova' }];
+  const stores = { alpha: { name: 'Alpha', shipping: 0 } };
+  const snap = (price) => ({ stores, prices: { 'disc-a': [{ store: 'alpha', price, inStock: true }] } });
+  const { dropsRaw } = computeChanges({
+    oldSnapshot: snap(300), newSnapshot: snap(200), catalog, period: 'day', trailingSnapshots: [snap(280), snap(300)],
+  });
+  assert.equal(dropsRaw[0].trailingMin, 280);
+  const untrailed = computeChanges({ oldSnapshot: snap(300), newSnapshot: snap(200), catalog, period: 'day' });
+  assert.equal(untrailed.dropsRaw[0].trailingMin, null);
 });
