@@ -61,10 +61,26 @@ const STORES = [
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-async function get(url, accept = 'text/html,*/*') {
-  const res = await fetch(url, { headers: { 'user-agent': UA, accept }, redirect: 'follow', signal: AbortSignal.timeout(25000) });
-  if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
-  return res.text();
+// Three tries, 5 s apart, 45 s each. The first preview run (2026-11-28) lost
+// two stores to exactly what scripts/scraper.js already learned about them:
+// wearediscgolf's WooCommerce takes 12-26 s for a sorted 100-item page, and
+// Aceshop's WAF now and then answers with a challenge page (HTML where JSON
+// was asked for, HTTP 200/202) that is gone on the next request.
+async function get(url, accept = 'text/html,*/*', attempts = 3) {
+  let last;
+  for (let i = 1; i <= attempts; i++) {
+    try {
+      const res = await fetch(url, { headers: { 'user-agent': UA, accept }, redirect: 'follow', signal: AbortSignal.timeout(45000) });
+      if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
+      const text = await res.text();
+      if (accept === 'application/json' && !/^\s*[[{]/.test(text)) throw new Error(`not JSON (HTTP ${res.status}, a challenge page?) ${url}`);
+      return text;
+    } catch (e) {
+      last = e;
+      if (i < attempts) await sleep(5000);
+    }
+  }
+  throw last;
 }
 
 function productHrefs(html) {
@@ -89,7 +105,7 @@ async function shopifyBestsellers(s) {
 }
 
 async function wooBestsellers(s) {
-  const json = await get(`${s.base}/wp-json/wc/store/v1/products?per_page=100&orderby=popularity&order=desc`, 'application/json');
+  const json = await get(`${s.base}/wp-json/wc/store/v1/products?per_page=${RANK_DEPTH}&orderby=popularity&order=desc`, 'application/json');
   return JSON.parse(json).map((p) => p.permalink).filter(Boolean);
 }
 
