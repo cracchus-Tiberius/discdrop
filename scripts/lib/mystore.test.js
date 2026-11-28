@@ -230,3 +230,22 @@ test('a page with both the handler form and JSON-LD keeps using the handler form
   const { products } = parseListing(html, KROKHOL);
   assert.deepStrictEqual(products.map((p) => p.rawName), ['Champion Caiman']);
 });
+
+test('addNewProducts counts repeats within a category, not across categories', () => {
+  // Frisbeebutikken's unsorted listing put products on two pages of the same
+  // category (and skipped others); Krokhol lists one product under several
+  // categories, which is normal. Only the first should count as a repeat.
+  const { addNewProducts } = require('./mystore.js');
+  const p = (u) => ({ productUrl: u });
+  const seenUrls = new Set();
+  const allProducts = [];
+
+  const cat1 = new Set();
+  assert.deepStrictEqual(addNewProducts([p('a'), p('b')], { seenUrls, categorySeen: cat1, allProducts }), { duplicates: 0 });
+  assert.deepStrictEqual(addNewProducts([p('b'), p('c')], { seenUrls, categorySeen: cat1, allProducts }), { duplicates: 1 });
+
+  const cat2 = new Set();
+  assert.deepStrictEqual(addNewProducts([p('a'), p('d')], { seenUrls, categorySeen: cat2, allProducts }), { duplicates: 0 });
+
+  assert.deepStrictEqual(allProducts.map((x) => x.productUrl), ['a', 'b', 'c', 'd']);
+});

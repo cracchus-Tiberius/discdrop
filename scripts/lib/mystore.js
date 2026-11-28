@@ -384,6 +384,26 @@ async function scrapeWithHeaders(store) {
   return allProducts;
 }
 
+/**
+ * Append the products not seen anywhere yet (seenUrls spans categories), and
+ * count the ones already seen on an earlier page of THIS category
+ * (categorySeen). The two differ on purpose: Krokhol lists the same product
+ * under several categories, which is expected, while a repeat within one
+ * category's pagination is a symptom — see the warning in
+ * scrapeCategoryWithHeaders.
+ */
+function addNewProducts(products, { seenUrls, categorySeen, allProducts }) {
+  let duplicates = 0;
+  for (const p of products) {
+    if (categorySeen.has(p.productUrl)) duplicates++;
+    categorySeen.add(p.productUrl);
+    if (seenUrls.has(p.productUrl)) continue;
+    seenUrls.add(p.productUrl);
+    allProducts.push(p);
+  }
+  return { duplicates };
+}
+
 /** Returns false to abort attempt 1 and fall back to Playwright. */
 async function scrapeCategoryWithHeaders(store, categoryUrl, allProducts, seenUrls) {
   const firstUrl = store.pageUrl(1, categoryUrl);
@@ -431,9 +451,8 @@ async function scrapeCategoryWithHeaders(store, categoryUrl, allProducts, seenUr
     }
   }
 
-  for (const p of firstProducts) {
-    if (!seenUrls.has(p.productUrl)) { seenUrls.add(p.productUrl); allProducts.push(p); }
-  }
+  const categorySeen = new Set();
+  addNewProducts(firstProducts, { seenUrls, categorySeen, allProducts });
   console.log(`    → ${firstProducts.length} products (max page: ${maxPage})`);
 
   // A mid-pagination HTTP error or an unexpectedly empty page (before we've
@@ -470,10 +489,14 @@ async function scrapeCategoryWithHeaders(store, categoryUrl, allProducts, seenUr
       return false;
     }
 
-    for (const p of products) {
-      if (!seenUrls.has(p.productUrl)) { seenUrls.add(p.productUrl); allProducts.push(p); }
-    }
+    const { duplicates } = addNewProducts(products, { seenUrls, categorySeen, allProducts });
     console.log(`    → ${products.length} products (running total: ${allProducts.length})`);
+    if (duplicates > 0) {
+      // A product on two pages means the order moved between requests, and
+      // whatever slid the other way was never seen. Frisbeebutikken lost up
+      // to 85 listings a day like this before it got an explicit sort.
+      console.warn(`    ⚠ ${duplicates} of page ${page}'s products were already on an earlier page — the listing order shifted mid-scrape, so other products were probably skipped. Give this store an explicit sort in pageUrl.`);
+    }
   }
 
   return true;
@@ -630,6 +653,7 @@ function runAsScript(store) {
 }
 
 module.exports = {
+  addNewProducts,
   parseNok,
   parseAddToCartCards,
   parseServerRenderedCards,

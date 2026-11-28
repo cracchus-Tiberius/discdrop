@@ -275,6 +275,16 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   pays whichever price the JSON-LD publishes for it. Krokhol has
   no "all discs" parent category, so it lists five type categories and de-duplicates
   by product URL.
+- A Mystore listing must be fetched with an explicit sort (/sort-by/1/ on every
+  page, page 1 included). Frisbeebutikken's bare category URL has an unstable
+  default order: paged one request at a time, products slid across page
+  boundaries, some seen twice and others never. Its matched listings swung
+  305-399 a day (2026-11-01 to 11-28) while Starframe — same platform, same
+  lib, but sorted — sat at 696-698. The missing ones were in stock, came back
+  the next day, and unmatched products fell in proportion, which is what
+  random skips look like (a failed page or category would not). The scraper
+  now warns when a page repeats products from an earlier page of the same
+  category; across categories (Krokhol) a repeat is expected and not counted.
 - Aceshop's WAF 403s the shared USER_AGENT — the Windows Chrome/124.0.0.0
   string, a very common scraper fingerprint. Confirmed 2026-09-05: that exact
   string 403s on both HTML and the JSON API, while Chrome/140, the same version
