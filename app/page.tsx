@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { DiscDropHome } from "./disc-drop-home";
-import { getLatestWeek } from "@/lib/new-in-stores";
+import { seasonFor } from "@/lib/season";
 import { BRAND_OG_IMAGE, OG_TYPE_WEBSITE } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -21,10 +21,7 @@ export const metadata: Metadata = {
 };
 
 export default function Home() {
-  // Post-suppression (mass-reset + weekly-cap) new-release count for the
-  // live current week — same number /nytt itself shows, just surfaced here
-  // as the "nye drops" chip. See lib/new-in-stores.ts / scripts/lib/
-  // new-in-stores.js for how the underlying signal is classified.
-  const newDropsThisWeek = getLatestWeek()?.newReleaseSignals.length ?? 0;
-  return <DiscDropHome newDropsThisWeek={newDropsThisWeek} />;
+  // Decided here, in the server component, from the build date: the client
+  // must not re-decide it from the visitor's clock (see lib/season.ts).
+  return <DiscDropHome season={seasonFor(new Date())} />;
 }

@@ -1,24 +1,53 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { SearchInput } from "@/components/SearchInput";
 import { CheckedAtLabel } from "@/components/CheckedAtLabel";
+import { SporLogo } from "@/components/brand/SporLogo";
+import { BottomNav } from "@/components/BottomNav";
 import { discs } from "@/data/discs.js";
 import { scrapedLastUpdated } from "@/lib/disc-utils";
 
+// "Hjem" is the logo; "Hot Drops" is gone with the redesign (nobody could
+// tell it from "Siste drops").
 const NAV_LINKS = [
-  { href: "/", label: "Hjem" },
-  { href: "/#hot-drops", label: "Hot Drops" },
-  { href: "/prisfall", label: "Prisfall" },
-  { href: "/nytt", label: "Nytt" },
   { href: "/browse", label: "Alle disker" },
+  { href: "/nytt", label: "Nytt i butikk" },
+  { href: "/prisfall", label: "Prisfall" },
   { href: "/bag/build", label: "Bygg min bag" },
 ];
 
-export function SiteHeader() {
+const SECONDARY_LINKS = [
+  { href: "/butikker", label: "Butikker" },
+  { href: "/kontakt", label: "Kontakt" },
+  { href: "/personvern", label: "Personvern" },
+];
+
+export function isActive(pathname: string, href: string): boolean {
+  return pathname === href || pathname.startsWith(`${href}/`) || (href === "/bag/build" && pathname.startsWith("/bag"));
+}
+
+function MenuIcon() {
+  return (
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
+      <path d="M4 8h16M4 16h10" />
+    </svg>
+  );
+}
+
+/**
+ * Site header.
+ *
+ * `overPhoto` — the header floats over a hero photo (homepage): no bar of its
+ * own, the logo, nav and menu button each sit on frosted glass with dark
+ * text, so they read on any sky. Otherwise a sticky sand bar.
+ *
+ * `bottomNav` — the floating tab bar on phones. Off on pages that already
+ * own the bottom edge (the disc page's buy bar).
+ */
+export function SiteHeader({ overPhoto = false, bottomNav = true }: { overPhoto?: boolean; bottomNav?: boolean }) {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState("");
@@ -31,23 +60,36 @@ export function SiteHeader() {
     };
   }, [menuOpen]);
 
+  const pill = overPhoto ? "glass" : "";
+
   return (
     <>
-      <nav className="sticky top-0 z-50 flex w-full items-center justify-between border-b-2 border-[#101C14] bg-[#FFFDF6] px-5 py-3.5 md:px-10">
-        <Link href="/" className="flex shrink-0 items-center gap-2.5" aria-label="DiscDrop – til forsiden">
-          <Image src="/discdrop-logo-clean.svg" alt="" width={34} height={34} className="h-8 w-8 md:h-9 md:w-9" />
-          <span className="text-lg font-extrabold tracking-tight text-[#101C14] md:text-xl">discdrop</span>
+      <nav
+        aria-label="Hovedmeny"
+        className={
+          overPhoto
+            ? "absolute inset-x-0 top-0 z-30 flex items-center justify-between px-4 pt-3 md:px-8 md:pt-5"
+            : "sticky top-0 z-50 flex w-full items-center justify-between border-b border-dd-line bg-dd-sand/90 px-4 py-2.5 backdrop-blur-md md:px-8"
+        }
+      >
+        <Link
+          href="/"
+          aria-label="DiscDrop – til forsiden"
+          className={`flex h-11 shrink-0 items-center rounded-[14px] text-dd-ink md:h-[52px] md:rounded-2xl ${overPhoto ? `${pill} pl-2.5 pr-3.5 md:pl-3.5 md:pr-4` : ""}`}
+        >
+          <SporLogo size={23} />
         </Link>
 
-        <div className="hidden items-center gap-1 md:flex">
+        <div className={`hidden h-[52px] items-center gap-1 rounded-2xl px-2 md:flex ${pill}`}>
           {NAV_LINKS.map((link) => {
-            const active = link.href === "/" ? pathname === "/" : pathname.startsWith(link.href.split("#")[0]) && link.href !== "/#hot-drops";
+            const active = isActive(pathname, link.href);
             return (
               <Link
                 key={link.href}
                 href={link.href}
-                className={`rounded-full px-3.5 py-2 text-sm font-semibold transition-colors duration-150 ${
-                  active ? "bg-[#101C14] text-[#FFFDF6]" : "text-[#101C14] hover:bg-[#F1EFE6]"
+                aria-current={active ? "page" : undefined}
+                className={`font-body rounded-xl px-3.5 py-2 text-[15px] font-semibold transition-colors duration-150 ${
+                  active ? "bg-dd-ink text-dd-paper" : "text-dd-ink hover:bg-dd-ink/[0.07]"
                 }`}
               >
                 {link.label}
@@ -60,40 +102,44 @@ export function SiteHeader() {
           type="button"
           onClick={() => setMenuOpen(true)}
           aria-label="Åpne meny"
-          className="flex h-11 w-11 items-center justify-center rounded-xl border-2 border-[#101C14] bg-white shadow-[2px_2px_0_#101C14] transition-transform hover:-translate-x-0.5 hover:-translate-y-0.5 hover:shadow-[3px_3px_0_#101C14] md:hidden"
+          aria-expanded={menuOpen}
+          className={`flex h-11 w-11 items-center justify-center rounded-[14px] text-dd-ink md:hidden ${overPhoto ? pill : "bg-dd-paper"}`}
         >
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#101C14" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
-            <path d="M4 7h16M4 12h10M4 17h16" />
-          </svg>
+          <MenuIcon />
         </button>
       </nav>
 
       {menuOpen && (
-        <div className="fixed inset-0 z-[60] flex flex-col bg-[#101C14] text-[#FFFDF6] md:hidden">
-          <div className="flex items-center justify-between px-5 py-3.5">
-            <Link href="/" onClick={() => setMenuOpen(false)} className="flex items-center gap-2.5" aria-label="DiscDrop – til forsiden">
-              <Image src="/discdrop-logo-clean.svg" alt="" width={32} height={32} className="h-8 w-8" />
-              <span className="text-lg font-extrabold tracking-tight text-[#FFFDF6]">discdrop</span>
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label="Meny"
+          className="font-body fixed inset-0 z-[60] flex flex-col bg-dd-ink text-dd-sand md:hidden"
+        >
+          <div className="flex items-center justify-between px-4 pt-3">
+            <Link href="/" onClick={() => setMenuOpen(false)} className="flex h-11 items-center" aria-label="DiscDrop – til forsiden">
+              <SporLogo size={22} onDark />
             </Link>
             <button
               type="button"
               onClick={() => setMenuOpen(false)}
               aria-label="Lukk meny"
-              className="flex h-11 w-11 items-center justify-center rounded-xl border-2 border-[#B8E04A] bg-[#101C14]"
+              className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-dd-ink-raised"
             >
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B8E04A" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden>
                 <path d="M6 6l12 12M18 6L6 18" />
               </svg>
             </button>
           </div>
 
-          <div className="flex flex-1 flex-col overflow-y-auto px-6 py-6">
+          <div className="flex flex-1 flex-col overflow-y-auto px-5 pb-8 pt-6">
             <div className="mb-6">
               <SearchInput
                 value={query}
                 onChange={setQuery}
                 placeholder={`Søk blant ${discs.length} disker …`}
                 inputId="mobile-menu-search"
+                variant="soft"
               />
             </div>
 
@@ -102,9 +148,9 @@ export function SiteHeader() {
                 key={link.href}
                 href={link.href}
                 onClick={() => setMenuOpen(false)}
-                className="flex items-baseline gap-3.5 border-b border-white/10 py-4 text-3xl font-extrabold tracking-tight text-[#FFFDF6] transition-colors hover:text-[#B8E04A]"
+                className="font-display flex items-baseline gap-3.5 border-b border-white/10 py-4 text-[32px] font-bold tracking-[-0.04em] text-dd-sand transition-colors hover:text-dd-flame"
               >
-                <span className="text-xs font-semibold text-[#B8E04A]">
+                <span className="font-pixel text-sm font-normal tracking-normal text-dd-flame">
                   {String(i + 1).padStart(2, "0")}
                 </span>
                 {link.label}
@@ -112,22 +158,22 @@ export function SiteHeader() {
             ))}
 
             {scrapedLastUpdated && (
-              <div className="mt-7">
-                <span className="inline-block -rotate-3 rounded-lg bg-[#B8E04A] px-2.5 py-1.5 text-xs font-extrabold text-[#101C14] shadow-[2px_2px_0_#101C14]">
-                  Oppdatert <CheckedAtLabel iso={scrapedLastUpdated} />
-                </span>
-              </div>
+              <p className="font-pixel mt-7 text-sm uppercase text-dd-drop-bright">
+                Oppdatert <CheckedAtLabel iso={scrapedLastUpdated} />
+              </p>
             )}
-            <p className="mt-6 text-xs text-white/40">
-              <Link href="/butikker" onClick={() => setMenuOpen(false)} className="hover:text-white/70">Butikker</Link>
-              {" · "}
-              <Link href="/kontakt" onClick={() => setMenuOpen(false)} className="hover:text-white/70">Kontakt</Link>
-              {" · "}
-              <Link href="/personvern" onClick={() => setMenuOpen(false)} className="hover:text-white/70">Personvern</Link>
+            <p className="mt-5 flex gap-4 text-sm text-dd-sand/60">
+              {SECONDARY_LINKS.map((link) => (
+                <Link key={link.href} href={link.href} onClick={() => setMenuOpen(false)} className="hover:text-dd-sand">
+                  {link.label}
+                </Link>
+              ))}
             </p>
           </div>
         </div>
       )}
+
+      {bottomNav && <BottomNav pathname={pathname} />}
     </>
   );
 }

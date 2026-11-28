@@ -212,3 +212,151 @@ body {
   padding: 2px 6px;
   white-space: nowrap;
 }
+
+/* ── Seasonal hero: photo framing and pikselvær ─────────────────────────────
+   .dd-hero-media is a size container; .dd-cover inside it is a 16:9 layer
+   that covers it the way object-fit: cover would — but as a real box, so the
+   trail pixels can be placed in the PHOTO's coordinates and stay on the disc
+   at every viewport. --dd-focus-x is the horizontal crop point (the basket
+   sits right of centre, so phones crop at 70 %). Without container-query
+   units the layer just fills the box: the photo still shows, the trail
+   drifts a little. */
+.dd-hero-media {
+  container-type: size;
+}
+.dd-cover {
+  --dd-focus-x: 0.7;
+  position: absolute;
+  inset: 0;
+  transform-origin: 66% 36%;
+}
+@media (min-width: 768px) {
+  .dd-cover {
+    --dd-focus-x: 0.5;
+  }
+}
+@supports (width: 1cqw) {
+  .dd-cover {
+    inset: auto;
+    width: max(100cqw, 100cqh * 16 / 9);
+    height: max(100cqh, 100cqw * 9 / 16);
+    left: calc((100cqw - max(100cqw, 100cqh * 16 / 9)) * var(--dd-focus-x));
+    top: calc((100cqh - max(100cqh, 100cqw * 9 / 16)) * 0.5);
+  }
+}
+
+/* Slow Ken Burns on the whole photo layer (trail included). */
+@keyframes ddKenBurns {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.07) translate(-1%, -0.6%);
+  }
+}
+@keyframes ddTwinkle {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+/* Weather: a full-height, zero-width column per particle, translated by its
+   own height, so the motion is transform-only (no layout per frame). */
+@keyframes ddFall {
+  0% {
+    transform: translateY(-4%);
+    opacity: 0;
+  }
+  8%,
+  92% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(104%);
+    opacity: 0;
+  }
+}
+@keyframes ddRise {
+  0% {
+    transform: translateY(98%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.95;
+  }
+  80% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(28%);
+    opacity: 0;
+  }
+}
+@keyframes ddSway {
+  0%,
+  100% {
+    transform: translateX(-10px);
+  }
+  50% {
+    transform: translateX(14px);
+  }
+}
+.dd-kenburns {
+  animation: ddKenBurns 22s ease-in-out infinite alternate;
+}
+.dd-twinkle {
+  opacity: 0.8;
+  animation: ddTwinkle var(--dd-d, 2s) ease-in-out var(--dd-delay, 0s) infinite;
+}
+.dd-weather-col {
+  position: absolute;
+  top: 0;
+  height: 100%;
+  width: 0;
+  animation: var(--dd-motion) var(--dd-d) linear var(--dd-delay) infinite;
+}
+.dd-weather-col > span {
+  display: block;
+  animation: ddSway var(--dd-sway) ease-in-out infinite;
+}
+
+/* Price ticker: two copies of the row, scrolled by half its width. */
+@keyframes ddMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+.dd-marquee {
+  animation: ddMarquee var(--dd-marquee-s, 40s) linear infinite;
+}
+.dd-marquee:hover,
+.dd-marquee:focus-within {
+  animation-play-state: paused;
+}
+
+/* Motion off on the phone = everything stands still. The weather would
+   freeze in a row along the top, so it goes entirely; the trail keeps a
+   steady glow. */
+@media (prefers-reduced-motion: reduce) {
+  .dd-kenburns,
+  .dd-twinkle,
+  .dd-marquee {
+    animation: none;
+  }
+  .dd-weather {
+    display: none;
+  }
+}
+
+/* Room under the content for the floating bottom nav on phones. */
+@media (max-width: 767px) {
+  body:has(.dd-bottomnav) {
+    padding-bottom: calc(96px + env(safe-area-inset-bottom));
+  }
+}

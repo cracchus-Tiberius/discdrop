@@ -1,10 +1,11 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import { DiscImage } from "@/components/DiscImage";
-import { SearchInput } from "@/components/SearchInput";
-import { SiteHeader } from "@/components/SiteHeader";
+import { SeasonHero } from "@/components/SeasonHero";
+import { PrisTicker } from "@/components/PrisTicker";
+import type { Season } from "@/lib/season";
 import { discs } from "@/data/discs.js";
 import scrapedPrices from "@/data/scraped-prices.json";
 import topSellers from "@/data/top-sellers.json";
@@ -25,13 +26,12 @@ import {
   ALL_EDITION_KEYWORDS,
 } from "@/scripts/lib/edition-keywords.js";
 import { SiteFooter } from "@/components/SiteFooter";
-import { priceChangesLabel, dropsLabel, storesLabel } from "@/lib/pluralize";
+import { storesLabel } from "@/lib/pluralize";
 import { RelativeTime } from "@/components/RelativeTime";
 import { PriceSparkline } from "@/components/PriceSparkline";
 import {
   getPriceDropRows,
   capPerBrand,
-  priceChangesSummary,
   hasPriceDropsData,
 } from "@/lib/price-drops";
 
@@ -291,195 +291,6 @@ function buildLatestDropRows(): LatestDropRow[] {
   }
 
   return selected;
-}
-
-// ── Pulse ticker ─────────────────────────────────────────────────────────────
-// Dark band between SiteHeader and Hero — daily scrape activity, links to
-// /prisfall. "I DAG" not "LIVE": the site scrapes once a day, not in real
-// time, and a pulsing/live-looking indicator would misrepresent that.
-function TickerArrow({ size }: { size: number }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="#B8E04A" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
-      <path d="M5 12h14M13 6l6 6-6 6" />
-    </svg>
-  );
-}
-
-function PulseTicker({ newDropsThisWeek }: { newDropsThisWeek: number }) {
-  if (!hasPriceDropsData) return null;
-  const { priceChanges24h, storesChecked } = priceChangesSummary;
-
-  const chips = [
-    { value: priceChanges24h, label: priceChangesLabel(priceChanges24h), highlight: true },
-    { value: newDropsThisWeek, label: dropsLabel(newDropsThisWeek), highlight: false },
-    // "sjekket" dropped — it's implied, and every character counts in the
-    // mobile row (confirmed in production 2026-09-02: "18 butikker sjekket"
-    // was wide enough to force a horizontal scrollbar at 360-375px).
-    { value: storesChecked, label: storesLabel(storesChecked), highlight: false },
-  ].filter((c) => c.value > 0);
-
-  // No longer a single <Link> wrapping the whole band — it now needs two
-  // distinct destinations (Prisfall, /nytt), and links can't nest. Hover
-  // feedback stays on the outer <div> (CSS :hover works on any element,
-  // not just interactive ones); the chips are informational only now, the
-  // two CTAs at the end are the actual click targets.
-  return (
-    <div className="w-full border-b-2 border-[#101C14] bg-[#1E3D2F] text-[#FFFDF6] transition-colors duration-150 hover:bg-[#24483a]">
-      {/* Desktop — compact, left-aligned: on a quiet day (few/no chips) this
-          still reads as a deliberately trim status line, not a big empty
-          banner. Height and type scale are intentionally smaller than the
-          original 76px/26px draft for the same reason. */}
-      <div className="mx-auto hidden h-[52px] max-w-6xl items-center justify-between gap-8 px-10 md:flex">
-        <span className="flex shrink-0 items-center gap-6">
-          <span className="flex items-center gap-2">
-            <span className="h-2 w-2 shrink-0 rounded-full bg-[#B8E04A]" aria-hidden />
-            <span className="text-xs font-extrabold tracking-[0.14em] text-[#B8E04A]">I DAG</span>
-          </span>
-
-          <span className="flex items-center">
-            {chips.map((chip, i) => (
-              <span
-                key={chip.label}
-                className={`flex items-baseline gap-1.5 px-4 first:pl-0 ${i < chips.length - 1 ? "border-r border-[#FFFDF6]/[0.16]" : ""}`}
-              >
-                <span
-                  className="text-lg font-extrabold tracking-[-0.02em]"
-                  style={{ color: chip.highlight ? "#B8E04A" : "#FFFDF6" }}
-                >
-                  {chip.value}
-                </span>
-                <span className="text-sm font-semibold text-[#FFFDF6]/80">{chip.label}</span>
-              </span>
-            ))}
-          </span>
-        </span>
-
-        <span className="flex shrink-0 items-center gap-4">
-          <Link
-            href="/prisfall"
-            aria-label={`Se alle prisfall — ${priceChanges24h} ${priceChangesLabel(priceChanges24h)} siste døgn`}
-            className="flex items-center gap-1.5 text-sm font-extrabold hover:underline"
-          >
-            Se alle prisfall
-            <TickerArrow size={16} />
-          </Link>
-          <Link href="/nytt" className="flex items-center gap-1.5 text-sm font-extrabold hover:underline">
-            Se ukas drops
-            <TickerArrow size={16} />
-          </Link>
-        </span>
-      </div>
-
-      {/* Mobile — kept as two compact rows (unlike desktop) since "I DAG" +
-          every chip + both CTAs genuinely don't fit one line at 375px
-          without truncating something. Stats always come first, links
-          always second — the band's whole job is a status readout, and a
-          link row above unread numbers reads backwards. No overflow-x here
-          on purpose (confirmed in production 2026-09-02: it was masking a
-          real overflow — "18 butikker sjekket" forcing a horizontal
-          scrollbar — instead of forcing the content to actually fit).
-          Verified fitting with no scroll at 360px, not just 375px. */}
-      <div className="overflow-hidden px-4 py-2.5 md:hidden">
-        <div className="mb-1 flex items-center overflow-hidden">
-          <span className="mr-2 flex shrink-0 items-center gap-1">
-            <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-[#B8E04A]" aria-hidden />
-            <span className="text-[10px] font-extrabold tracking-[0.1em] text-[#B8E04A]">I DAG</span>
-          </span>
-          <span className="flex min-w-0 flex-1 items-center overflow-hidden">
-            {chips.map((chip) => (
-              <span
-                key={chip.label}
-                className="flex min-w-0 shrink items-center gap-1 border-l border-[#FFFDF6]/[0.16] pl-2 pr-2"
-              >
-                <span className="shrink-0 text-sm font-extrabold" style={{ color: chip.highlight ? "#B8E04A" : "#FFFDF6" }}>
-                  {chip.value}
-                </span>
-                <span className="truncate text-[10px] font-semibold text-[#FFFDF699]">{chip.label}</span>
-              </span>
-            ))}
-          </span>
-        </div>
-        <span className="flex items-center gap-3">
-          <Link href="/prisfall" className="flex items-center gap-1 text-xs font-extrabold">
-            Se alle prisfall
-            <TickerArrow size={13} />
-          </Link>
-          <Link href="/nytt" className="flex items-center gap-1 text-xs font-extrabold">
-            Se ukas drops
-            <TickerArrow size={13} />
-          </Link>
-        </span>
-      </div>
-    </div>
-  );
-}
-
-// ── Hero ───────────────────────────────────────────────────────────────────
-const HERO_DISC_IDS = topSellers.discs
-  .filter((d) => d.catalogId !== null)
-  .slice(0, 2)
-  .map((d) => d.catalogId as string);
-
-function Hero() {
-  const [query, setQuery] = useState("");
-  const storeCount = Object.keys(scrapedPrices.stores).length;
-  const heroDiscs = HERO_DISC_IDS.map((id) => discs.find((d) => d.id === id)).filter(Boolean) as Disc[];
-
-  return (
-    <section className="w-full bg-[#FFFDF6] px-5 pb-16 pt-10 md:px-10 md:pb-20 md:pt-16">
-      <div className="mx-auto grid max-w-6xl items-center gap-10 md:grid-cols-[1.15fr_0.85fr]">
-        <div>
-          <h1 className="text-[44px] font-extrabold leading-[0.98] tracking-tight text-[#101C14] md:text-[72px]">
-            Riktig disk.
-            <br />
-            <span
-              style={{ backgroundImage: "linear-gradient(transparent 62%, #B8E04A 62%)" }}
-            >
-              Riktig pris.
-            </span>
-          </h1>
-          <p className="mb-8 mt-4 max-w-[46ch] text-base leading-relaxed text-[#101C14]/70 md:text-lg">
-            Norges prissammenligning for diskgolf — {storeCount} {storesLabel(storeCount)}, oppdatert daglig.
-          </p>
-
-          <div className="flex flex-col gap-3 sm:flex-row sm:max-w-xl">
-            <SearchInput
-              value={query}
-              onChange={setQuery}
-              placeholder="Søk etter disker, merker, spillere …"
-              className="flex-1 text-left"
-              inputId="hero-search-input"
-            />
-          </div>
-        </div>
-
-        <div className="relative hidden h-72 md:block">
-          {heroDiscs[0] && (
-            <div className="absolute right-16 top-2 h-52 w-52 overflow-hidden rounded-full border-2 border-[#101C14] bg-[#F1EFE6] shadow-[6px_6px_0_#B8E04A]">
-              <DiscImage
-                src={getDiscImage(heroDiscs[0])}
-                name={heroDiscs[0].name}
-                brand={heroDiscs[0].brand}
-                type={heroDiscs[0].type}
-                fit="cover"
-              />
-            </div>
-          )}
-          {heroDiscs[1] && (
-            <div className="absolute right-0 top-32 h-40 w-40 overflow-hidden rounded-full border-2 border-[#101C14] bg-[#F6F8EA] shadow-[5px_5px_0_#101C14]">
-              <DiscImage
-                src={getDiscImage(heroDiscs[1])}
-                name={heroDiscs[1].name}
-                brand={heroDiscs[1].brand}
-                type={heroDiscs[1].type}
-                fit="cover"
-              />
-            </div>
-          )}
-        </div>
-      </div>
-    </section>
-  );
 }
 
 // ── Hot Drops ──────────────────────────────────────────────────────────────
@@ -819,7 +630,7 @@ function PopularDiscs() {
 }
 
 // ── Page ───────────────────────────────────────────────────────────────────
-export function DiscDropHome({ newDropsThisWeek }: { newDropsThisWeek: number }) {
+export function DiscDropHome({ season }: { season: Season }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
@@ -840,10 +651,9 @@ export function DiscDropHome({ newDropsThisWeek }: { newDropsThisWeek: number })
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <SiteHeader />
-      <PulseTicker newDropsThisWeek={newDropsThisWeek} />
       <main>
-        <Hero />
+        <SeasonHero season={season} storeCount={Object.keys(scrapedPrices.stores).length} />
+        <PrisTicker />
         <PopularDiscs />
         <HotDrops />
         <LatestDrops />

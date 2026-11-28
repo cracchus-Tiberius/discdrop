@@ -98,7 +98,8 @@ export default async function DiscDetailPage({
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <SiteHeader />
+      {/* The disc page owns the bottom edge on phones (its buy bar). */}
+      <SiteHeader bottomNav={false} />
       <div className="mx-auto max-w-6xl px-5 py-4 md:px-10">
         <span className="text-sm font-semibold text-[#101C1488]">
           <Link href="/" className="hover:text-[#101C14]">Hjem</Link>
