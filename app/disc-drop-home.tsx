@@ -5,10 +5,10 @@ import { useMemo } from "react";
 import { DiscImage } from "@/components/DiscImage";
 import { SeasonHero } from "@/components/SeasonHero";
 import { PrisTicker } from "@/components/PrisTicker";
+import { popularDiscIds, popularSource, popularStoreCount } from "@/lib/popular";
 import type { Season } from "@/lib/season";
 import { discs } from "@/data/discs.js";
 import scrapedPrices from "@/data/scraped-prices.json";
-import topSellers from "@/data/top-sellers.json";
 import {
   getScrapedPrice,
   getDiscImage,
@@ -565,10 +565,7 @@ function WhyDiscDrop() {
 
 
 // ── Popular discs ───────────────────────────────────────────────────────────
-const POPULAR_IDS = topSellers.discs
-  .filter((d) => d.catalogId !== null)
-  .slice(0, 12)
-  .map((d) => d.catalogId as string);
+const POPULAR_IDS = popularDiscIds(12);
 
 function PopularDiscs() {
   const popularDiscs = POPULAR_IDS.map((id) =>
@@ -582,7 +579,9 @@ function PopularDiscs() {
           Populære disker
         </h2>
         <p className="mb-8 text-[#101C1499]">
-          Velkjente klassikere å starte søket med.
+          {popularSource === "norsk"
+            ? `Mest solgt akkurat nå, ut fra bestselgerlistene til ${popularStoreCount} av butikkene vi sammenligner.`
+            : "Velkjente klassikere å starte søket med."}
         </p>
 
         {/* Horizontal scroll on mobile, grid on desktop */}

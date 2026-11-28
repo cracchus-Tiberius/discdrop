@@ -9,6 +9,8 @@ on:
   pull_request:
     paths:
       - scripts/probes/probe-bestsellers.js
+      - scripts/build-norsk-topp.js
+      - scripts/lib/norsk-topp.js
       - .github/workflows/probe-bestsellers.yml
 
 permissions:
@@ -24,3 +26,6 @@ jobs:
         with:
           node-version: '22'
       - run: node scripts/probes/probe-bestsellers.js
+      # Preview of the real list on this PR, against the committed
+      # scraped-prices.json. Writes nothing.
+      - run: node scripts/build-norsk-topp.js --dry-run

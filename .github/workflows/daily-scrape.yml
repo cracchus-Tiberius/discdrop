@@ -154,6 +154,16 @@ jobs:
         # build:price-changes for locality, not because of a shared ordering
         # requirement.
 
+      - name: Build norsk-topp.json
+        run: pnpm build:norsk-topp
+        timeout-minutes: 10
+        continue-on-error: true
+        # "Mest solgt": reads each store's own bestseller order and ties it to
+        # the catalogue through today's scraped product URLs (so it must run
+        # after scrape:all). A store that fails is skipped; fewer than 8
+        # answering keeps yesterday's file. Never blocks the pipeline — the
+        # homepage falls back to data/top-sellers.json while it is empty.
+
       - name: Audit price caps
         run: pnpm audit:price-caps
         continue-on-error: true

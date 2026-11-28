@@ -172,7 +172,21 @@ Shipped page by page, so below the header most pages still use the old look
   de ble aldri vist, men de lå som feller i det som skal være fasit. En av
   dem, prodigy-pa3-lizotte, var en oppdiktet disk i tillegg.
 - Run pnpm scrape to update prices from Norwegian stores
-- top-sellers.json — drives "Populære disker" on the homepage. Refreshed every
+- norsk-topp.json — "Mest solgt", drives "Populære disker" on the homepage
+  once it holds 10+ discs (lib/popular.ts; top-sellers.json is the fallback).
+  Built daily by scripts/build-norsk-topp.js (after scrape:all) from the
+  bestseller orders the stores publish themselves: Shopify sort_by=
+  best-selling, WooCommerce Store API orderby=popularity, Mystore
+  /sort-by/2/ (Starframe, Krokhol). 15 of the 17 stores with live prices;
+  Frisbeebutikken has no sales order (sort-by 1, 2 and 7 are identical) and
+  Rocketdiscs only sorts by age, weight and price — probed from a runner
+  2026-11-28, scripts/probes/probe-bestsellers.js. Products are tied to discs
+  through today's scraped URLs, never by title, so gift cards and towels drop
+  out on their own. Equal weight per store, on at least 2 stores' lists;
+  fewer than 8 stores answering keeps yesterday's file. Platform bestseller
+  orders count lifetime sales, so `prevRank` is what shows movement. Why it
+  exists: DiscDrop's own traffic is too thin to say what Norwegians buy.
+- top-sellers.json — the older "Populære disker" source, now the fallback. Refreshed every
   ~14 days by scripts/scrape-top-sellers.js (.github/workflows/refresh-top-sellers.yml,
   cron on the 1st/15th) from Infinite Discs' rolling "top selling last month" page,
   matched to our catalog and filtered to discs with real store coverage. Kastaplast
