@@ -90,6 +90,12 @@ Redesign underway (2026-11-28): "Varm kvalitet med pikselkrydder". Mockups
 live in the Claude Design canvas "DiscDrop – ny visuell retning" (Runde 2).
 Shipped page by page, so below the header most pages still use the old look
 (Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
+- The compass (Tobba, 2026-11-28): the visitor is someone looking for a
+  disc. They want three answers, in this order: which disc, where is it
+  cheapest (landed, with shipping), and when can I have it. Everything else
+  (prisfall, nytt i butikk, the bag builder, the photos, the pixel play) is
+  supporting information, feel and quality. Every layout decision is judged
+  by how fast it gets a visitor to those three answers.
 - Mobile first. Most visitors are on a phone — design at 390 px, then widen.
 - Warm and photographic, with pixel play as seasoning: realistic photos
   (AI-generated scenes, never a real branded disc or logo), pixel accents
