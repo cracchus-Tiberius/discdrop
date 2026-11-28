@@ -1,0 +1,27 @@
+# Diagnostic only: reads what each store says about dispatch and delivery
+# time, from a GitHub runner (the stores are not reachable from every dev
+# environment). See scripts/probes/probe-delivery.js. Read-only GETs; no
+# secrets, no writes. Runs on demand, and on a PR that changes the probe so
+# its output is visible before merge.
+name: Probe delivery times
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/probes/probe-delivery.js
+      - .github/workflows/probe-delivery.yml
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/probes/probe-delivery.js
