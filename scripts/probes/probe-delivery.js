@@ -24,7 +24,7 @@ const COMMON_PATHS = [
   '/frakt', '/levering', '/frakt-og-levering', '/kjopsvilkar', '/kjøpsvilkår', '/salgsbetingelser',
   '/kopvillkor', '/köpvillkor', '/leveransvillkor', '/frakt-och-leverans',
 ];
-const SENTENCE_RE = /(sende[rs]?\b|sendes|levert|levering|leveringstid|virkedag|hverdag|arbeidsdag|samme dag|neste dag|innen \d|\d\s*[-–]\s*\d\s*(virke|hver|arbeids)?dag|skickas|leverans|leveranstid|vardag|arbetsdag|samma dag|lagerstatus|ikke p[aå] lager|forh[aå]ndsbestill|f[oø]r kl|innen kl|klokken \d|kl\.? ?\d{1,2})/i;
+const SENTENCE_RE = /(sende[rs]?\b|sendes|levert|levering|leveringstid|virkedag|hverdag|arbeidsdag|samme dag|neste dag|innen \d|\d\s*[-–]\s*\d\s*(virke|hver|arbeids)?dag|skickas|leverans|leveranstid|vardag|arbetsdag|samma dag|ship(s|ped|ping)? (within|the same|next)|business days?|working days?|deliver(y|ed) (time|within)|lagerstatus|ikke p[aå] lager|forh[aå]ndsbestill|f[oø]r kl|innen kl|klokken \d|kl\.? ?\d{1,2})/i;
 const MAX_PAGES = 8;
 const MAX_SENTENCES = 30;
 
@@ -52,7 +52,8 @@ function toText(html) {
 
 function sentences(text) {
   const out = [];
-  for (const line of text.split(/\n|(?<=[.!?])\s+/)) {
+  // Split on sentence ends, but not after "kl." / "ca." / "ev." — "innen kl. 14" was cut in half.
+  for (const line of text.split(/\n|(?<![Kk]l\.|[Cc]a\.|[Ee]v\.|[Nn]r\.)(?<=[.!?])\s+/)) {
     const s = line.trim();
     if (s.length < 12 || s.length > 300) continue;
     if (SENTENCE_RE.test(s)) out.push(s);
@@ -96,7 +97,14 @@ async function probeStore(key, meta, productUrl) {
     }
     console.log(`  200 ${r.url}`);
     if (url === base) for (const l of links(r.text, base).slice(0, MAX_PAGES)) queue.push(l);
-    for (const s of sentences(toText(r.text))) if (!said.has(s)) said.set(s, r.url);
+    const text = toText(r.text);
+    const found = sentences(text);
+    for (const s of found) if (!said.has(s)) said.set(s, r.url);
+    if (found.length === 0 && url !== base && url !== productUrl) {
+      const flat = text.replace(/\s+/g, ' ');
+      const at = flat.search(/(levering|leverans|sendes|skickas|virkedag|vardag|deliver|dispatch)/i);
+      if (at >= 0) console.log(`  ~ ${flat.slice(Math.max(0, at - 200), at + 600)}\n      (${r.url})`);
+    }
   }
   let n = 0;
   for (const [s, url] of said) {
