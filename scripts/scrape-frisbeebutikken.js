@@ -21,6 +21,7 @@
 const { runAsScript } = require('./lib/mystore.js');
 
 const CATEGORY_URL = 'https://frisbeebutikken.no/categories/golfdisker';
+const SORTED_URL = `${CATEGORY_URL}/sort-by/1/`;
 
 runAsScript({
   key: 'frisbeebutikken',
@@ -29,7 +30,15 @@ runAsScript({
   categoryUrl: CATEGORY_URL,
   shipping: 45,
   freeShippingOver: 699,
-  // ~100 products per page. This part of the site was NOT changed by the 2026
-  // rebuild — still plain <a href="?&page=N"> links.
-  pageUrl: (page) => (page <= 1 ? CATEGORY_URL : `${CATEGORY_URL}?&page=${page}`),
+  // ~100 products per page, and every page — page 1 included — asks for an
+  // explicit sort (/sort-by/1/, the same one Starframe's pagination uses).
+  // The bare category URL's default order is not stable between requests:
+  // fetched one page at a time, products slid across page boundaries, some
+  // were seen twice and others never. From 2026-11-01 to 11-28 the store's
+  // matched listings swung between 305 and 399 (Starframe, same platform
+  // and same lib but sorted, sat at 696-698 every day); the ones that went
+  // missing were in stock and came back the next day, and unmatched products
+  // dropped in proportion, so whole stretches of the catalogue were skipped
+  // at random rather than one category or one page failing.
+  pageUrl: (page) => (page <= 1 ? SORTED_URL : `${SORTED_URL}?page=${page}`),
 });
