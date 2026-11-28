@@ -1,0 +1,26 @@
+# Diagnostic only: which stores publish a bestseller order we could read for a
+# Norwegian "most popular discs" list. See scripts/probes/probe-bestsellers.js.
+# Read-only GETs; no secrets, no writes. Runs on demand, and on a PR that
+# changes the probe so its output is visible before merge.
+name: Probe bestsellers
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/probes/probe-bestsellers.js
+      - .github/workflows/probe-bestsellers.yml
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/probes/probe-bestsellers.js
