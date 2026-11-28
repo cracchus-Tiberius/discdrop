@@ -17,6 +17,7 @@ const {
   snapshotAuthority,
   sanitizeSnapshot,
   isPublishableDrop,
+  dropBlocker,
   canonicalUrl,
 } = require('./price-changes');
 const { getIsoWeekStart } = require('./new-in-stores');
@@ -415,6 +416,33 @@ test('isPublishableDrop rejects a drop whose product is gone from the current sc
   assert.equal(isPublishableDrop({ url: 'https://s.no/cd1-the-crush-boys' }, authority), false);
   assert.equal(isPublishableDrop({ url: 'https://s.no/roc?variant=7' }, authority), true);
   assert.equal(isPublishableDrop({ url: null }, authority), true);
+});
+
+test('dropBlocker holds back a drop whose price no longer holds today', () => {
+  const authority = snapshotAuthority({
+    stores: { krokhol: { name: 'Krokhol', shipping: 39 } },
+    prices: {
+      // Black Friday 2026-11-27: 234 -> 137 for a day, back to 195 + 39 = 234.
+      'prodigy-a1': [{ store: 'krokhol', price: 195, inStock: true, url: 'https://k.no/a1' }],
+      // Still on sale: same landed price as the drop.
+      'innova-roc': [{ store: 'krokhol', price: 98, inStock: true, url: 'https://k.no/roc' }],
+      // Cheaper still today: the drop understated it, but it holds.
+      'innova-rancho': [{ store: 'krokhol', price: 90, inStock: true, url: 'https://k.no/rancho' }],
+      // Listed, but sold out: nobody can buy it at any price.
+      'discmania-md3': [{ store: 'krokhol', price: 98, inStock: false, url: 'https://k.no/md3' }],
+      // A krone of drift up: noise, not a sale ending.
+      'discraft-buzzz': [{ store: 'krokhol', price: 99, inStock: true, url: 'https://k.no/buzzz?variant=2' }],
+    },
+  });
+  const drop = (discId, url, newPrice) => ({ discId, url, newPrice });
+  assert.equal(dropBlocker(drop('prodigy-a1', 'https://k.no/a1', 137), authority), 'ended');
+  assert.equal(dropBlocker(drop('innova-roc', 'https://k.no/roc', 137), authority), null);
+  assert.equal(dropBlocker(drop('innova-rancho', 'https://k.no/rancho', 137), authority), null);
+  assert.equal(dropBlocker(drop('discmania-md3', 'https://k.no/md3', 137), authority), 'ended');
+  assert.equal(dropBlocker(drop('discraft-buzzz', 'https://k.no/buzzz', 137), authority), null);
+  assert.equal(dropBlocker(drop('prodigy-a1', 'https://k.no/gone', 137), authority), 'gone');
+  assert.equal(isPublishableDrop(drop('prodigy-a1', 'https://k.no/a1', 137), authority), false);
+  assert.equal(isPublishableDrop(drop('innova-roc', 'https://k.no/roc', 137), authority), true);
 });
 
 test('computeChanges does not report a drop won by a store that just joined', () => {

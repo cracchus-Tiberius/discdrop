@@ -291,6 +291,17 @@ Shipped page by page, so below the header most pages still use the old look
   raden, ikke historikken (isPublishableDrop), så grunnlaget for andre disker
   står urørt.
 
+- Et prisfall vises bare så lenge prisen gjelder. dropBlocker() i
+  scripts/lib/price-changes.js holder tilbake en rad når produktet fortsatt
+  er listet, men ikke lenger kan kjøpes til den prisen: utsolgt, eller
+  prisen er opp igjen med mer enn støygrensene. Black Friday 2026-11-27:
+  Krokhol satte ned 442 av 1059 oppføringer med 25-30 % i én dag og tilbake
+  neste dag. Kuttene var ekte, men ble liggende en uke som 112 rader à la
+  "Prodigy A1, 137 kr" for en disk som kostet 234 igjen (127 av 491 rader
+  totalt). Det var ikke en skraperfeil; feilen var at en rad levde lenger
+  enn prisen den siterer. Samme kompass som resten av siden: vi oppgir aldri
+  en pris man ikke får.
+
 ## Scraper
 - scripts/scrape-all.js runs every store scraper in sequence (10-min timeout
   each). One failure doesn't block the rest.

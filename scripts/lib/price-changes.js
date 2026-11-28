@@ -152,15 +152,26 @@ function pctChange(oldPrice, newPrice) {
 
 function snapshotAuthority(todaySnapshot) {
   const urlIds = new Map();
+  // What each product costs TODAY, landed, keyed on (disc, product URL) —
+  // only for entries a reader could actually buy right now (in stock, inside
+  // the valid price band). Read by isPublishableDrop() to drop rows whose
+  // offer has ended.
+  const offers = new Map();
+  const stores = (todaySnapshot && todaySnapshot.stores) || {};
   for (const [discId, entries] of Object.entries((todaySnapshot && todaySnapshot.prices) || {})) {
     for (const entry of entries || []) {
       if (!entry.url) continue;
       const url = canonicalUrl(entry.url);
       if (!urlIds.has(url)) urlIds.set(url, new Set());
       urlIds.get(url).add(discId);
+      if (!entry.inStock || !entry.price || entry.price < MIN_VALID_PRICE_NOK || entry.price > MAX_VALID_PRICE_NOK) continue;
+      const key = `${discId}|${url}`;
+      const landed = entryLandedNOK(entry, stores[entry.store]);
+      // Several entries per product (variants): the cheapest one is the offer.
+      if (!offers.has(key) || landed < offers.get(key)) offers.set(key, landed);
     }
   }
-  return { urlIds, stores: (todaySnapshot && todaySnapshot.stores) || {} };
+  return { urlIds, offers, stores };
 }
 
 /** Strip query/fragment so ?variant=... and #tab don't split one product in two. */
@@ -208,7 +219,38 @@ function sanitizeSnapshot(snapshot, catalogIds, authority) {
 }
 
 /**
- * Whether a computed drop is fit to publish on /prisfall.
+ * Why a computed drop may not be published, or null if it may:
+ *   'gone'   — the product URL is no longer in today's scrape at all.
+ *   'ended'  — the product is still listed, but the dropped price no longer
+ *              holds: it is out of stock, or its price has gone back up by
+ *              more than noise (NOISE_MIN_ABS_PCT and NOISE_MIN_ABS_NOK).
+ *
+ * 'ended' is the Black Friday case. Krokhol cut 442 of its 1059 listings by
+ * 25-30 % on 2026-11-27 and put them back the next day. Each of those cuts
+ * was real, and each became a /prisfall row that stayed for a week — 112
+ * rows saying "Prodigy A1, 137 kr" for a disc that cost 234 again, which is
+ * the one thing this site must not do: quote a price you cannot get. A
+ * prisfall row is a claim about what something costs now, so it lives only
+ * as long as the price does.
+ */
+function dropBlocker(drop, authority) {
+  if (!drop.url) return null;
+  const url = canonicalUrl(drop.url);
+  if (!authority.urlIds.has(url)) return 'gone';
+  if (!authority.offers || drop.discId == null || drop.newPrice == null) return null;
+  const now = authority.offers.get(`${drop.discId}|${url}`);
+  if (now == null) return 'ended'; // listed, but not buyable today
+  if (now > drop.newPrice) {
+    const up = now - drop.newPrice;
+    const pct = pctChange(drop.newPrice, now);
+    if (up >= NOISE_MIN_ABS_NOK && pct >= NOISE_MIN_ABS_PCT) return 'ended';
+  }
+  return null;
+}
+
+/**
+ * Whether a computed drop is fit to publish on /prisfall (see dropBlocker()
+ * for the 'ended' half; the 'gone' half follows).
  *
  * The row exists to send a reader to a cheaper disc, so its link has to lead
  * somewhere. A winning entry whose product URL is gone from the current scrape
@@ -222,8 +264,7 @@ function sanitizeSnapshot(snapshot, catalogIds, authority) {
  * that.
  */
 function isPublishableDrop(drop, authority) {
-  if (!drop.url) return true;
-  return authority.urlIds.has(canonicalUrl(drop.url));
+  return dropBlocker(drop, authority) === null;
 }
 
 /**
@@ -404,6 +445,7 @@ module.exports = {
   snapshotAuthority,
   sanitizeSnapshot,
   isPublishableDrop,
+  dropBlocker,
   canonicalUrl,
   buildHistory,
   classifyDropBucket,

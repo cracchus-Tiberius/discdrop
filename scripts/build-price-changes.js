@@ -31,7 +31,7 @@ const {
   classifyDropBucket,
   snapshotAuthority,
   sanitizeSnapshot,
-  isPublishableDrop,
+  dropBlocker,
 } = require('./lib/price-changes');
 const { getIsoWeekStart } = require('./lib/new-in-stores');
 const { discs: SOURCE_DISCS } = require('../data/discs.js');
@@ -175,7 +175,7 @@ function main() {
   let todayChangedCount = 0;
   let todayNewDiscCount = 0;
   const timelineRaw = [];
-  let unpublishable = 0;
+  const held = { gone: 0, ended: 0 };
   for (let i = 1; i < snapshots.length; i++) {
     const result = computeChanges({
       oldSnapshot: snapshots[i - 1],
@@ -193,7 +193,8 @@ function main() {
     const date = dates[i];
     const bucket = classifyDropBucket(date, todayDate, mondayOfThisWeekMs);
     for (const drop of result.dropsRaw) {
-      if (!isPublishableDrop(drop, authority)) { unpublishable++; continue; }
+      const blocker = dropBlocker(drop, authority);
+      if (blocker) { held[blocker]++; continue; }
       timelineRaw.push({ ...drop, date, bucket });
     }
   }
@@ -216,7 +217,12 @@ function main() {
     });
   }
   const weekCatchUp = weekResult.dropsRaw
-    .filter((d) => !timelineDiscIds.has(d.discId) && isPublishableDrop(d, authority))
+    .filter((d) => {
+      if (timelineDiscIds.has(d.discId)) return false;
+      const blocker = dropBlocker(d, authority);
+      if (blocker) { held[blocker]++; return false; }
+      return true;
+    })
     .map((d) => ({ ...d, date: todayDate, bucket: 'last-week' }));
 
   const timeline = attachHistory([...timelineRaw, ...weekCatchUp], snapshots).sort(
@@ -241,7 +247,8 @@ function main() {
   console.log(
     `  history re-read against today's data: dropped ${dropped.deadId} entries under renamed/removed ` +
       `disc ids and ${dropped.staleMatch} products since matched to a different disc, ` +
-      `and held back ${unpublishable} drop(s) whose product is no longer in the current scrape.`
+      `and held back ${held.gone} drop(s) whose product is no longer in the current scrape ` +
+      `and ${held.ended} whose price no longer holds today (back up, or out of stock).`
   );
   console.log(
     `price-changes.json: ${todayChangedCount} price changes today, ${todayNewDiscCount} new discs, ` +
