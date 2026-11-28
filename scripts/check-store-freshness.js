@@ -48,6 +48,10 @@ const KNOWN_BLOCKED = {
     since: '2026-09-08',
     reason: 'discsport.se serves datacenter IPs a reCAPTCHA page; see CLAUDE.md (Scraper -> Discsport)',
   },
+  discace: {
+    since: '2026-11-26',
+    reason: "discaceofsweden.com's Imunify360 bot-protection refuses GitHub runner IPs (API 403, HTML gets a JS challenge), whatever the user agent; see CLAUDE.md (Scraper -> Discace)",
+  },
 };
 
 function parseMaxAgeHours(argv) {
