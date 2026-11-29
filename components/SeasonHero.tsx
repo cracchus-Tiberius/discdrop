@@ -105,7 +105,7 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
       <div className="relative z-10 flex h-full flex-col px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
         <div className={`flex flex-col gap-2 md:max-w-[min(46%,820px)] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
           <p className="label-caps md:text-sm">
-            {storeCount} {storesLabel(storeCount)}
+            Priser fra {storeCount} {storesLabel(storeCount)}
             {scrapedLastUpdated && (
               <>
                 {" · "}
