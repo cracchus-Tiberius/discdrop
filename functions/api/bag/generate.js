@@ -212,7 +212,12 @@ export async function onRequestPost({ request, env }) {
         "anthropic-version": "2023-06-01",
       },
       body: JSON.stringify({
-        model: "claude-sonnet-5",
+        // Haiku 5.5 (Tobba, 2026-11-29): ~20x cheaper than Sonnet 5, and
+        // enough for what the model still decides here — which discs, and a
+        // sentence on each. Everything that has to be right (the catalogue
+        // match, flight numbers, landed price, link) is resolved from our own
+        // data below, never taken from the model.
+        model: "claude-haiku-5-5",
         // 2048 was silently truncating "10+" (tournament bag) requests
         // mid-response — confirmed in production 2026-08-17: the model ran
         // out of budget before emitting a text block at all for a 10+/any-
@@ -222,7 +227,10 @@ export async function onRequestPost({ request, env }) {
         // 4096 still wasn't enough headroom in testing — 14 discs x
         // (~10 fields incl. a sentence-long "reason" each) plus the
         // summary/bagTips prose needs real margin, not a tight fit.
-        max_tokens: 6000,
+        // Haiku 5.5 thinks by default (adaptive, effort medium) and that
+        // thinking counts toward this cap too, hence 8000 rather than 6000 —
+        // billed only for what is used.
+        max_tokens: 8000,
         system: SYSTEM_PROMPT,
         messages: [{ role: "user", content: buildUserPrompt(answers) }],
       }),
