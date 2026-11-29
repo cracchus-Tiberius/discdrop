@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { BagLoader } from "@/components/BagLoader";
+import { BagLoader, BAG_LOADER_FRAMES } from "@/components/BagLoader";
 import type { StoredBag, GeneratedDisc, WizardAnswers } from "@/app/bag/[id]/BagPageClient";
 
 // ── API types ──────────────────────────────────────────────────────────────
@@ -207,6 +207,15 @@ export default function BuildBagPage() {
   const [discCount, setDiscCount] = useState<string | null>(null);
 
   const [isLoading, setIsLoading] = useState(false);
+
+  // The loader is a photo series (~400 kB in all): fetch it while the visitor
+  // answers the questions, so the first frame is there the moment they submit.
+  useEffect(() => {
+    for (const src of BAG_LOADER_FRAMES) {
+      const img = new Image();
+      img.src = src;
+    }
+  }, []);
   const [buildError, setBuildError] = useState<string | null>(null);
 
   function next() { setStep((s) => s + 1); }
