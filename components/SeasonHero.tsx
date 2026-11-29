@@ -121,7 +121,11 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
           text, search and logo share one line on wide screens. */}
       {/* On a phone the text stacks at the bottom, over the search: the crop
           puts the disc right where a top-aligned headline would be. */}
-      <div className="relative z-10 flex h-full flex-col justify-end px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
+      {/* z-20, not z-10: the search's suggestion list opens downward over
+          the price ticker below the hero, whose "Prisfall" label is z-10 and
+          comes later in the page, so at an equal z it painted over the list.
+          Still under the header (z-30). */}
+      <div className="relative z-20 flex h-full flex-col justify-end px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
         <div className={`flex flex-col gap-2 md:max-w-[min(46%,820px)] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
           <p className="label-caps md:text-sm">
             Priser fra {storeCount} {storesLabel(storeCount)}
