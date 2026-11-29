@@ -9,7 +9,7 @@ export function SiteFooter({
   hideLink?: "personvern" | "kontakt" | "butikker";
 }) {
   return (
-    <footer className={`border-t-2 border-dd-line bg-dd-ink px-5 py-6 text-dd-paper md:px-10 ${className}`}>
+    <footer className={`border-t border-dd-line bg-dd-ink px-5 py-6 text-dd-paper md:px-10 ${className}`}>
       <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-3 text-[12px] text-[#FFFAF399]">
         <span>
           © 2026 discdrop · Laget av{" "}

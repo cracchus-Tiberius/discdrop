@@ -53,7 +53,7 @@ function PriceDropListRow({ row, rank }: { row: PriceDropRow; rank: number }) {
   const alertDiscs = [{ discId: row.discId, name: row.name, brand: row.brand, newPrice: row.newPrice }];
 
   return (
-    <li className="border-b-2 border-dd-line last:border-b-0">
+    <li className="border-b border-dd-line last:border-b-0">
       {/* Mobile compact row */}
       <Link href={`/disc/${row.discId}`} className="flex items-center gap-2.5 py-2.5 sm:hidden">
         <div className="relative h-14 w-14 shrink-0">
@@ -133,7 +133,7 @@ function PriceDropListRow({ row, rank }: { row: PriceDropRow; rank: number }) {
 /** Older groups — compact row: no sparkline, no alert bell, smaller image. Optional weekday label for "Tidligere denne uka", which can span several distinct days. */
 function CompactPriceDropRow({ row, showWeekday }: { row: PriceDropRow; showWeekday: boolean }) {
   return (
-    <li className="border-b-2 border-dd-line last:border-b-0">
+    <li className="border-b border-dd-line last:border-b-0">
       <Link href={`/disc/${row.discId}`} className="flex items-center gap-3 py-3 hover:bg-dd-dune/40">
         {showWeekday && (
           <span className="w-16 shrink-0 text-xs font-bold uppercase tracking-[0.06em] text-[#231C1677]">
@@ -170,10 +170,10 @@ export default function PrisfallPage() {
   const weekStats = getWeekStats();
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
       <main>
-        <section className="w-full border-b-2 border-dd-line bg-dd-paper px-5 py-10 md:px-10 md:py-14">
+        <section className="w-full border-b border-dd-line bg-dd-sand px-5 py-10 md:px-10 md:py-14">
           <div className="mx-auto max-w-4xl">
             <h1 className="text-3xl font-bold tracking-tight text-dd-ink md:text-4xl">Prisfall</h1>
             <p className="mt-3 max-w-[60ch] text-base text-[#231C1699]">
@@ -187,7 +187,7 @@ export default function PrisfallPage() {
           </div>
         </section>
 
-        <section className="w-full bg-dd-paper px-5 py-10 md:px-10 md:py-14">
+        <section className="w-full bg-dd-sand px-5 py-10 md:px-10 md:py-14">
           <div className="mx-auto max-w-4xl">
             {!hasPriceDropsData || groups.length === 0 ? (
               <p className="py-10 text-center text-sm text-[#231C1699]">

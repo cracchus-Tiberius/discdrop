@@ -107,11 +107,11 @@ export default function BrandPageClient({
   }, [typeFilter]);
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       {/* Hero */}
-      <section className="w-full border-b-2 border-dd-line bg-dd-ink px-4 pb-8 pt-6 sm:px-8 sm:pt-10">
+      <section className="w-full border-b border-dd-line bg-dd-ink px-4 pb-8 pt-6 sm:px-8 sm:pt-10">
         <div className="mx-auto max-w-6xl">
           <div className="mb-1 text-xs font-semibold text-dd-paper/70">
             <Link href="/browse" className="transition-colors hover:text-dd-paper">Alle disker</Link>
@@ -223,7 +223,7 @@ export default function BrandPageClient({
                   </span>
                 </div>
                 <FlightBoxes flight={d.flight} />
-                <div className="mt-3 border-t-2 border-dd-dune pt-3">
+                <div className="mt-3 border-t border-dd-dune pt-3">
                   {unavailable ? (
                     <span className="inline-flex items-center rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-[#231C1677]">
                       Ikke i butikk

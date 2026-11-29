@@ -25,7 +25,7 @@ function NewDiscCard({ signal, compact }: { signal: SignalRow; compact: boolean 
       }`}
     >
       <div
-        className={`flex shrink-0 items-center justify-center border-b-2 border-dd-line bg-dd-dune p-5 md:border-b-0 md:border-r-2 ${
+        className={`flex shrink-0 items-center justify-center border-b border-dd-line bg-dd-dune p-5 md:border-b-0 md:border-r-2 ${
           compact ? "h-[120px] md:h-auto" : "h-[150px] md:h-auto"
         }`}
       >
@@ -67,7 +67,7 @@ function NewDiscCard({ signal, compact }: { signal: SignalRow; compact: boolean 
           </p>
         )}
 
-        <div className="mt-auto flex flex-col gap-3 border-t-2 border-dd-dune pt-3.5 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
+        <div className="mt-auto flex flex-col gap-3 border-t border-dd-dune pt-3.5 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
           <div>
             <p className="text-xs text-[#231C1677]">Dukket opp hos</p>
             <p className="text-[15px] font-bold text-dd-ink">{signal.stores.map((s) => s.storeName).join(", ")}</p>
@@ -104,7 +104,7 @@ export function NewDiscTier({ signals }: { signals: SignalRow[] }) {
   const compact = signals.length > 1;
 
   return (
-    <section className="border-b-2 border-dd-line px-5 py-9 md:px-10 md:py-14">
+    <section className="border-b border-dd-line px-5 py-9 md:px-10 md:py-14">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
           <h2 className="text-[22px] font-bold text-dd-ink md:text-[26px]">Ny disk</h2>

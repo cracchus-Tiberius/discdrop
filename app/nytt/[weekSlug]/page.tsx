@@ -45,7 +45,7 @@ export default async function NyttWeekPage({
   if (!week) notFound();
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
       <main>
         <WeekHero week={week} isArchive />

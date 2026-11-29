@@ -36,7 +36,7 @@ export default function ButikkerPage() {
   );
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       <main className="mx-auto max-w-5xl px-6 py-14 sm:px-8">

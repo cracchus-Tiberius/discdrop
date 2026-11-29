@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function PersonvernPage() {
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       <main className="mx-auto max-w-2xl px-6 py-14 sm:px-8">

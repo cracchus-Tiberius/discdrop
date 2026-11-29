@@ -22,7 +22,7 @@ export function WeekHero({
   const showCheckedAt = !isArchive && scrapedLastUpdated != null;
 
   return (
-    <section className="w-full border-b-2 border-dd-line bg-dd-paper px-5 pt-7 md:px-10 md:pt-12">
+    <section className="w-full border-b border-dd-line bg-dd-sand px-5 pt-7 md:px-10 md:pt-12">
       <div className="mx-auto max-w-6xl">
         <div className="flex items-end gap-3.5 md:grid md:grid-cols-[auto_1fr] md:items-end md:gap-9">
           <div className="shrink-0 rounded-3xl bg-dd-flame px-4 pb-3 pt-2.5 text-center md:rounded-[20px] md:px-[26px] md:pb-[18px] md:pt-4">

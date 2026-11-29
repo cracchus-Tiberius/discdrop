@@ -298,7 +298,7 @@ function HotDrops() {
   const rows = useMemo(() => buildHotDropRows(), []);
 
   return (
-    <section id="hot-drops" className="w-full border-y-2 border-dd-line bg-dd-paper px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
+    <section id="hot-drops" className="w-full border-y border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 flex items-baseline justify-between">
           <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
@@ -333,7 +333,7 @@ function HotDrops() {
 
               <FlightBoxes flight={row.flight} labels="full" size="lg" />
 
-              <div className="mt-auto flex items-center justify-between gap-3 border-t-2 border-dd-dune pt-3">
+              <div className="mt-auto flex items-center justify-between gap-3 border-t border-dd-dune pt-3">
                 <div>
                   <p className="text-xl font-bold text-dd-ink">
                     {row.price != null ? `${row.price},-` : "—"}
@@ -355,7 +355,7 @@ function LatestDrops() {
   if (rows.length === 0) return null;
 
   return (
-    <section id="latest-drops" className="w-full border-b-2 border-dd-line bg-dd-paper px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
+    <section id="latest-drops" className="w-full border-b border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 flex items-baseline justify-between">
           <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
@@ -392,7 +392,7 @@ function LatestDrops() {
 
               <FlightBoxes flight={row.flight} labels="full" size="lg" />
 
-              <div className="mt-auto flex items-center justify-between gap-3 border-t-2 border-dd-dune pt-3">
+              <div className="mt-auto flex items-center justify-between gap-3 border-t border-dd-dune pt-3">
                 <div>
                   <p className="text-xl font-bold text-dd-ink">
                     {row.price},-
@@ -445,7 +445,7 @@ function PriceDropCard({ row }: { row: ReturnType<typeof getPriceDropRows>[numbe
 
       <PriceSparkline history={row.history} />
 
-      <div className="mt-auto flex items-center justify-between gap-3 border-t-2 border-dd-dune pt-3">
+      <div className="mt-auto flex items-center justify-between gap-3 border-t border-dd-dune pt-3">
         <div>
           <div className="flex items-baseline gap-2">
             <span className="text-sm text-[#231C1677] line-through">{row.oldPrice} kr</span>
@@ -474,7 +474,7 @@ function PriceDrops() {
   if (!hasPriceDropsData || rows.length === 0) return null;
 
   return (
-    <section id="prisfall" className="w-full border-b-2 border-dd-line bg-dd-paper px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
+    <section id="prisfall" className="w-full border-b border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-8">
           <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">Prisfall</h2>
@@ -573,7 +573,7 @@ function PopularDiscs() {
   ).filter(Boolean) as Disc[];
 
   return (
-    <section className="w-full border-t-2 border-dd-line bg-dd-paper px-5 py-14 md:px-10 md:py-16">
+    <section className="w-full border-t border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16">
       <div className="mx-auto max-w-6xl">
         <h2 className="mb-2 text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
           Populære disker
@@ -648,7 +648,7 @@ export function DiscDropHome({ season }: { season: Season }) {
   };
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

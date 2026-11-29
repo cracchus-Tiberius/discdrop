@@ -332,7 +332,7 @@ export function SearchInput({
           {(showResults || (focused && hasActiveFilter && results.length > 0)) && (
             <>
               {hasActiveFilter && (
-                <div className="border-t-2 border-dd-dune px-4 py-2 text-[11px] font-semibold text-[#231C1677]">
+                <div className="border-t border-dd-dune px-4 py-2 text-[11px] font-semibold text-[#231C1677]">
                   {results.length} disk{results.length !== 1 ? "er" : ""} funnet
                   {quickType && ` · ${TYPE_CHIPS.find((t) => t.id === quickType)?.label}`}
                   {quickBrand && ` · ${quickBrand}`}
@@ -345,7 +345,7 @@ export function SearchInput({
                     key={d.id}
                     href={`/disc/${d.id}`}
                     onClick={handleSelect}
-                    className="flex cursor-pointer items-center justify-between border-b-2 border-dd-dune px-5 py-3 transition-colors last:border-0 hover:bg-dd-dune"
+                    className="flex cursor-pointer items-center justify-between border-b border-dd-dune px-5 py-3 transition-colors last:border-0 hover:bg-dd-dune"
                   >
                     <div className="flex min-w-0 items-center gap-3">
                       <div

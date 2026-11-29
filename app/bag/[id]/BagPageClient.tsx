@@ -357,7 +357,7 @@ function FlightCoverageChart({ discs }: { discs: GeneratedDisc[] }) {
 
 function BagNotFound() {
   return (
-    <div className="flex min-h-screen flex-col bg-dd-paper">
+    <div className="flex min-h-screen flex-col bg-dd-sand">
       <SiteHeader />
       <div className="flex flex-1 flex-col items-center justify-center px-4 text-center">
         <h1 className="text-3xl font-bold text-dd-ink">Bag ikke funnet</h1>
@@ -418,7 +418,7 @@ export function BagPageClient() {
 
   if (bagData === "loading") {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-dd-paper">
+      <div className="flex min-h-screen flex-col items-center justify-center bg-dd-sand">
         <div className="h-10 w-10 animate-spin rounded-full border-4 border-dd-dune border-t-dd-line" />
       </div>
     );
@@ -461,7 +461,7 @@ export function BagPageClient() {
   };
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       <main>
@@ -605,7 +605,7 @@ export function BagPageClient() {
 
         {/* ── Bag tip ── */}
         {bagTips && (
-          <section className="w-full bg-dd-paper px-4 py-8 sm:px-8">
+          <section className="w-full bg-dd-sand px-4 py-8 sm:px-8">
             <div className="mx-auto max-w-6xl">
               <div className="flex items-start gap-4 rounded-3xl bg-white px-6 py-5">
                 <div className="mt-0.5 shrink-0 rounded-xl bg-[#E3F3EC] p-2">

@@ -18,7 +18,7 @@ function ReleaseCard({ signal }: { signal: SignalRow }) {
       href={`/disc/${signal.discId}/`}
       className="group flex flex-col overflow-hidden rounded-[20px] bg-white transition-transform duration-150 ease-out"
     >
-      <div className="relative flex h-[150px] items-center justify-center border-b-2 border-dd-line bg-dd-dune md:h-[200px]">
+      <div className="relative flex h-[150px] items-center justify-center border-b border-dd-line bg-dd-dune md:h-[200px]">
         <div className="flex h-full max-w-[82%] items-center justify-center">
           <DiscImage src={signal.image} name={signal.name} brand={signal.brand} containerStyle={{ height: 130 }} />
         </div>
@@ -56,7 +56,7 @@ function ReleaseCard({ signal }: { signal: SignalRow }) {
           </div>
         )}
 
-        <div className="mt-auto flex items-end justify-between gap-3 border-t-2 border-dd-dune pt-3.5">
+        <div className="mt-auto flex items-end justify-between gap-3 border-t border-dd-dune pt-3.5">
           <div>
             <p className="text-[11px] text-[#231C1677]">{signal.hasShippingData ? "fra, inkl. frakt" : "fra"}</p>
             <p className="text-2xl font-bold text-dd-ink">kr {signal.price}</p>
@@ -78,7 +78,7 @@ export function NewReleases({ signals }: { signals: SignalRow[] }) {
   if (signals.length === 0) return null;
 
   return (
-    <section className="border-b-2 border-dd-line px-5 py-9 md:px-10 md:py-14">
+    <section className="border-b border-dd-line px-5 py-9 md:px-10 md:py-14">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">

@@ -354,11 +354,11 @@ function BrowseContent() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       {/* Hero banner */}
-      <section className="w-full border-b-2 border-dd-line bg-dd-paper px-4 py-6 sm:px-8 sm:py-10">
+      <section className="w-full border-b border-dd-line bg-dd-sand px-4 py-6 sm:px-8 sm:py-10">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
             <h1 className="text-3xl font-bold tracking-tight text-dd-ink sm:text-5xl">
@@ -560,7 +560,7 @@ function BrowseContent() {
                     </span>
                   </div>
                   <FlightBoxes flight={d.flight} />
-                  <div className="mt-3 border-t-2 border-dd-dune pt-3">
+                  <div className="mt-3 border-t border-dd-dune pt-3">
                     {unavailable ? (
                       <span className="inline-flex items-center rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-[#231C1677]">
                         Ikke i butikk

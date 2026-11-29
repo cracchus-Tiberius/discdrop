@@ -86,7 +86,7 @@ export function PriceTable({
   if (stores.length === 0) {
     if (hideHeader || inline) return null;
     return (
-      <section className="w-full bg-dd-paper px-4 py-10 sm:px-8">
+      <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="mb-1 text-2xl font-bold tracking-tight text-dd-ink">
             Hvor kan du kjøpe
@@ -135,7 +135,7 @@ export function PriceTable({
             <div className="hidden overflow-hidden rounded-3xl bg-white md:block">
               <table className="w-full text-sm">
                 <thead>
-                  <tr className="border-b-2 border-dd-line bg-dd-dune text-left text-xs uppercase tracking-wider text-[#231C1699]">
+                  <tr className="border-b border-dd-line bg-dd-dune text-left text-xs uppercase tracking-wider text-[#231C1699]">
                     <th className={inline ? "px-3 py-2" : "px-5 py-3"}>Butikk</th>
                     {!inline && <th className="px-4 py-3">Lager</th>}
                     <th className={inline ? "px-3 py-2" : "px-4 py-3"}>Diskpris</th>
@@ -664,7 +664,7 @@ export function DiscHeroSection({
   return (
     <>
       {/* ── Main info section (cream bg) ──────────────────────────────────── */}
-      <section className="w-full bg-dd-paper px-4 pb-10 pt-2 sm:px-8">
+      <section className="w-full bg-dd-sand px-4 pb-10 pt-2 sm:px-8">
         <div className="mx-auto max-w-5xl">
 
           {/* Two-column grid on desktop — each column is a single flex-col div */}
@@ -890,7 +890,7 @@ export function DiscHeroSection({
 
       {/* Sticky mobile buy bar */}
       {bestEntry && (
-        <div className="fixed bottom-0 left-0 right-0 z-50 border-t-2 border-dd-line bg-dd-paper/97 px-4 py-3 backdrop-blur-sm md:hidden">
+        <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-dd-line bg-dd-paper/97 px-4 py-3 backdrop-blur-sm md:hidden">
           <a
             href={bestEntry.url}
             target="_blank"
@@ -1023,7 +1023,7 @@ export function PriceAlertSignup({ discId, discName, inline }: { discId: string;
   if (inline) return card;
 
   return (
-    <section className="w-full bg-dd-paper px-4 py-8 sm:px-8">
+    <section className="w-full bg-dd-sand px-4 py-8 sm:px-8">
       <div className="mx-auto max-w-5xl">
         {card}
       </div>

@@ -74,7 +74,7 @@ export function WeekArchive({ currentSlug }: { currentSlug: string }) {
             <Link
               key={w.slug}
               href={`/nytt/${w.slug}/`}
-              className="flex min-h-[56px] items-center justify-between gap-3 border-b-2 border-dd-dune py-3 last:border-b-0"
+              className="flex min-h-[56px] items-center justify-between gap-3 border-b border-dd-dune py-3 last:border-b-0"
             >
               <div className="min-w-0">
                 <p className="text-[20px] font-bold text-dd-ink">Uke {w.weekNumber}</p>

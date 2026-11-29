@@ -26,7 +26,7 @@ export default function KontaktPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-dd-paper">
+    <div className="min-h-screen flex flex-col bg-dd-sand">
       <SiteHeader />
 
       {/* Main */}

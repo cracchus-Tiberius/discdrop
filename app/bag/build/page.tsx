@@ -297,7 +297,7 @@ export default function BuildBagPage() {
 
   if (isLoading) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-dd-paper">
+      <div className="flex min-h-screen flex-col items-center justify-center bg-dd-sand">
         <div className="flex flex-col items-center gap-6">
           <DiscFlyLoader />
           <p className="text-2xl font-bold text-dd-ink">Bygger din bag...</p>
@@ -308,7 +308,7 @@ export default function BuildBagPage() {
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-dd-paper">
+    <div className="flex min-h-screen flex-col bg-dd-sand">
       <SiteHeader />
       <main className="flex flex-1 items-start justify-center px-4 py-12">
         <div className="w-full max-w-xl rounded-3xl bg-white p-8">

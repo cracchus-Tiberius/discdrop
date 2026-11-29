@@ -27,7 +27,7 @@ export default function NyttPage() {
   const week = getLatestWeek();
 
   return (
-    <div className="min-h-screen bg-dd-paper">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
       <main>
         {!hasNewInStoresData || !week ? (

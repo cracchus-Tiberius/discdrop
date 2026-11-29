@@ -106,7 +106,7 @@ function Cluster({ group, defaultOpen }: { group: StoreArrivalGroup; defaultOpen
       </button>
 
       {open && (
-        <div id={panelId} className="border-t-2 border-dd-dune">
+        <div id={panelId} className="border-t border-dd-dune">
           {group.discs.map((d) => (
             <Link
               key={d.discId}
@@ -147,7 +147,7 @@ export function StoreClusters({ groups }: { groups: StoreArrivalGroup[] }) {
   const totalDiscs = groups.reduce((sum, g) => sum + g.discs.length, 0);
 
   return (
-    <section className="border-b-2 border-dd-line px-5 py-9 md:px-10 md:py-14">
+    <section className="border-b border-dd-line px-5 py-9 md:px-10 md:py-14">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
           <div>
