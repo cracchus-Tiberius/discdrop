@@ -231,6 +231,7 @@ h3 {
 }
 .dd-cover {
   --dd-focus-x: 0.7;
+  --dd-focus-y: 0.5;
   position: absolute;
   inset: 0;
   transform-origin: 66% 36%;
@@ -238,6 +239,9 @@ h3 {
 @media (min-width: 768px) {
   .dd-cover {
     --dd-focus-x: 0.5;
+    /* A short, wide hero crops mostly from the bottom (rock), so the
+       basket's rim at the top of the photo stays in frame. */
+    --dd-focus-y: 0.12;
   }
 }
 @supports (width: 1cqw) {
@@ -246,7 +250,7 @@ h3 {
     width: max(100cqw, 100cqh * 16 / 9);
     height: max(100cqh, 100cqw * 9 / 16);
     left: calc((100cqw - max(100cqw, 100cqh * 16 / 9)) * var(--dd-focus-x));
-    top: calc((100cqh - max(100cqh, 100cqw * 9 / 16)) * 0.5);
+    top: calc((100cqh - max(100cqh, 100cqw * 9 / 16)) * var(--dd-focus-y));
   }
 }
 
@@ -259,13 +263,25 @@ h3 {
     transform: scale(1.07) translate(-1%, -0.6%);
   }
 }
-@keyframes ddTwinkle {
-  0%,
-  100% {
-    opacity: 0.15;
+/* The trail: each pixel lights at its spot, then drifts back along the
+   flight line and fades. Staggered from the disc outwards (lib/pikselvaer.ts),
+   so a pulse runs off the disc's trailing edge once per cycle. */
+@keyframes ddTrail {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.5);
   }
-  50% {
-    opacity: 1;
+  9% {
+    opacity: var(--dd-o, 1);
+    transform: translate(0, 0) scale(1);
+  }
+  48% {
+    opacity: 0;
+    transform: translate(-14px, -5px) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-14px, -5px) scale(0.7);
   }
 }
 /* Weather: a full-height, zero-width column per particle, translated by its
@@ -312,9 +328,9 @@ h3 {
 .dd-kenburns {
   animation: ddKenBurns 22s ease-in-out infinite alternate;
 }
-.dd-twinkle {
-  opacity: 0.8;
-  animation: ddTwinkle var(--dd-d, 2s) ease-in-out var(--dd-delay, 0s) infinite;
+.dd-trail {
+  opacity: 0;
+  animation: ddTrail var(--dd-d, 2.6s) ease-out var(--dd-delay, 0s) infinite;
 }
 .dd-weather-col {
   position: absolute;
@@ -350,9 +366,12 @@ h3 {
    steady glow. */
 @media (prefers-reduced-motion: reduce) {
   .dd-kenburns,
-  .dd-twinkle,
+  .dd-trail,
   .dd-marquee {
     animation: none;
+  }
+  .dd-trail {
+    opacity: var(--dd-o, 1);
   }
   .dd-weather {
     display: none;

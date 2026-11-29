@@ -14,6 +14,7 @@ import {
   getDiscImage,
   entryLandedNOK,
   scrapedLastUpdated,
+  liveStoreCount,
   MIN_VALID_PRICE_NOK,
   MAX_VALID_PRICE_NOK,
 } from "@/lib/disc-utils";
@@ -654,7 +655,7 @@ export function DiscDropHome({ season }: { season: Season }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
       <main>
-        <SeasonHero season={season} storeCount={Object.keys(scrapedPrices.stores).length} />
+        <SeasonHero season={season} storeCount={liveStoreCount} />
         <PrisTicker />
         <PopularDiscs />
         <HotDrops />
