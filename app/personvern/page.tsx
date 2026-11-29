@@ -10,14 +10,14 @@ export const metadata: Metadata = {
 
 export default function PersonvernPage() {
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       <main className="mx-auto max-w-2xl px-6 py-14 sm:px-8">
-        <h1 className="mb-2 text-4xl font-extrabold tracking-tight text-[#101C14]">
+        <h1 className="mb-2 text-4xl font-bold tracking-tight text-dd-ink">
           Personvern&shy;erklæring
         </h1>
-        <p className="mb-12 text-sm text-[#101C1477]">Sist oppdatert: Mars 2026</p>
+        <p className="mb-12 text-sm text-[#231C1677]">Sist oppdatert: Mars 2026</p>
 
         <div className="space-y-10">
           <Section heading="Hvem vi er">
@@ -30,7 +30,7 @@ export default function PersonvernPage() {
               Kontakt:{" "}
               <a
                 href="mailto:kontakt@discdrop.net"
-                className="text-[#101C14] underline underline-offset-2 hover:opacity-80"
+                className="text-dd-ink underline underline-offset-2 hover:opacity-80"
               >
                 kontakt@discdrop.net
               </a>
@@ -82,7 +82,7 @@ export default function PersonvernPage() {
             <p>
               I henhold til personopplysningsloven og GDPR har du rett til:
             </p>
-            <ul className="mt-3 space-y-1.5 pl-5 list-disc text-[#101C14CC]">
+            <ul className="mt-3 space-y-1.5 pl-5 list-disc text-[#231C16CC]">
               <li>Innsyn i hvilke opplysninger vi har om deg</li>
               <li>Retting av uriktige opplysninger</li>
               <li>Sletting av opplysningene dine</li>
@@ -92,7 +92,7 @@ export default function PersonvernPage() {
               Ta kontakt på{" "}
               <a
                 href="mailto:kontakt@discdrop.net"
-                className="text-[#101C14] underline underline-offset-2 hover:opacity-80"
+                className="text-dd-ink underline underline-offset-2 hover:opacity-80"
               >
                 kontakt@discdrop.net
               </a>{" "}
@@ -116,10 +116,10 @@ function Section({
 }) {
   return (
     <section>
-      <h2 className="mb-3 text-xl font-extrabold text-[#101C14]">
+      <h2 className="mb-3 text-xl font-bold text-dd-ink">
         {heading}
       </h2>
-      <div className="text-[15px] leading-relaxed text-[#101C14CC]">{children}</div>
+      <div className="text-[15px] leading-relaxed text-[#231C16CC]">{children}</div>
     </section>
   );
 }

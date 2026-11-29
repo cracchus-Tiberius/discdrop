@@ -16,7 +16,7 @@ export function DiscFlyLoader() {
       {STREAKS.map((s, i) => (
         <span
           key={i}
-          className="absolute left-1/2 h-[2px] rounded-full bg-[#101C14]/20"
+          className="absolute left-1/2 h-[2px] rounded-full bg-dd-ink/20"
           style={{
             top: s.top,
             width: s.width,
@@ -40,9 +40,9 @@ export function DiscFlyLoader() {
           fill="none"
           style={{ animation: "discBobY 0.9s ease-in-out infinite" }}
         >
-          <ellipse cx="12" cy="14" rx="10" ry="4.5" fill="#101C14" />
-          <ellipse cx="12" cy="12" rx="5" ry="2.5" fill="#B8E04A" />
-          <ellipse cx="12" cy="10.5" rx="2" ry="1.2" fill="#FFFDF6" opacity="0.7" />
+          <ellipse cx="12" cy="14" rx="10" ry="4.5" fill="#231C16" />
+          <ellipse cx="12" cy="12" rx="5" ry="2.5" fill="#F26A1B" />
+          <ellipse cx="12" cy="10.5" rx="2" ry="1.2" fill="#FFFAF3" opacity="0.7" />
         </svg>
       </div>
     </div>

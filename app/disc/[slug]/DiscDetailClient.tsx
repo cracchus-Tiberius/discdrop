@@ -86,12 +86,12 @@ export function PriceTable({
   if (stores.length === 0) {
     if (hideHeader || inline) return null;
     return (
-      <section className="w-full bg-[#FFFDF6] px-4 py-10 sm:px-8">
+      <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">
         <div className="mx-auto max-w-4xl">
-          <h2 className="mb-1 text-2xl font-extrabold tracking-tight text-[#101C14]">
+          <h2 className="mb-1 text-2xl font-bold tracking-tight text-dd-ink">
             Hvor kan du kjøpe
           </h2>
-          <p className="mt-6 rounded-2xl border-2 border-[#101C14] bg-white px-6 py-8 text-center text-sm text-[#101C1499]">
+          <p className="mt-6 rounded-3xl bg-white px-6 py-8 text-center text-sm text-[#231C1699]">
             Ingen priser funnet ennå. Vi oppdaterer prisene daglig.
           </p>
         </div>
@@ -116,14 +116,14 @@ export function PriceTable({
   const bestTotal = rows.find((r) => r.inStock)?.total ?? rows[0]?.total;
 
   return (
-    <div className={inline ? undefined : "w-full bg-[#FFFDF6] px-4 pb-10 pt-4 sm:px-8"}>
+    <div className={inline ? undefined : "w-full bg-dd-paper px-4 pb-10 pt-4 sm:px-8"}>
       <div className={inline ? undefined : "mx-auto max-w-4xl"}>
         {!hideHeader && (
           <>
-            <h2 className="mb-1 text-2xl font-extrabold tracking-tight text-[#101C14]">
+            <h2 className="mb-1 text-2xl font-bold tracking-tight text-dd-ink">
               Hvor kan du kjøpe
             </h2>
-            <p className="mb-3 text-sm text-[#101C1499]">
+            <p className="mb-3 text-sm text-[#231C1699]">
               Sortert etter totalpris inkl. frakt.
             </p>
           </>
@@ -132,15 +132,15 @@ export function PriceTable({
         {rows.length > 0 && (
           <>
             {/* Desktop */}
-            <div className="hidden overflow-hidden rounded-2xl border-2 border-[#101C14] bg-white md:block">
+            <div className="hidden overflow-hidden rounded-3xl bg-white md:block">
               <table className="w-full text-sm">
                 <thead>
-                  <tr className="border-b-2 border-[#101C14] bg-[#F1EFE6] text-left text-xs uppercase tracking-wider text-[#101C1499]">
+                  <tr className="border-b border-dd-line bg-dd-dune text-left text-xs uppercase tracking-wider text-[#231C1699]">
                     <th className={inline ? "px-3 py-2" : "px-5 py-3"}>Butikk</th>
                     {!inline && <th className="px-4 py-3">Lager</th>}
                     <th className={inline ? "px-3 py-2" : "px-4 py-3"}>Diskpris</th>
                     <th className={inline ? "px-3 py-2" : "px-4 py-3"}>Frakt</th>
-                    <th className={`font-extrabold text-[#101C14] ${inline ? "px-3 py-2" : "px-4 py-3"}`}>Total</th>
+                    <th className={`font-bold text-dd-ink ${inline ? "px-3 py-2" : "px-4 py-3"}`}>Total</th>
                     <th className={inline ? "px-2 py-2" : "px-4 py-3"}></th>
                   </tr>
                 </thead>
@@ -150,33 +150,33 @@ export function PriceTable({
                     return (
                       <tr
                         key={i}
-                        className={`border-b border-[#F1EFE6] last:border-0 transition-colors ${
-                          isBest ? "bg-[#EEF7D4]" : "hover:bg-[#F1EFE6]"
+                        className={`border-b border-dd-dune last:border-0 transition-colors ${
+                          isBest ? "bg-[#E3F3EC]" : "hover:bg-dd-dune"
                         } ${!row.inStock && inline ? "opacity-60" : ""}`}
                       >
                         <td className={`${inline ? "px-3 py-2" : "px-5 py-4"} min-w-0`}>
                           <div className="flex flex-wrap items-center gap-1.5">
-                            <span className="font-semibold text-[#101C14]">{row.name}</span>
-                            {row.country === "SE" && <span className="rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]" title="Svensk butikk">SE</span>}
+                            <span className="font-semibold text-dd-ink">{row.name}</span>
+                            {row.country === "SE" && <span className="rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]" title="Svensk butikk">SE</span>}
                             {isBest && (
                               <span className="dd-sticker text-[10px]">
                                 Beste pris
                               </span>
                             )}
                             {inline && !row.inStock && (
-                              <span className="text-[11px] text-[#E8704A]">Utsolgt</span>
+                              <span className="text-[11px] text-dd-flame">Utsolgt</span>
                             )}
                             {/* Plastic first: it is what makes the row
                                 comparable at all. Pickup is a nice-to-know. */}
                             {showPlastic && row.plasticLabel && (
-                              <span className="rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]">
+                              <span className="rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]">
                                 {row.plasticLabel}
                               </span>
                             )}
                             <PickupBadge storeKey={row.storeKey} />
                           </div>
                           {row.country === "SE" && row.voec && !inline && (
-                            <div className="mt-0.5 text-[11px] text-[#101C1499]">inkl. frakt og MVA</div>
+                            <div className="mt-0.5 text-[11px] text-[#231C1699]">inkl. frakt og MVA</div>
                           )}
                         </td>
                         {!inline && (
@@ -188,16 +188,16 @@ export function PriceTable({
                             two lines is worse than a truncated store name, so
                             any width shortfall is taken from the store column,
                             which has text that can shorten gracefully. */}
-                        <td className={`${inline ? "px-3 py-2" : "px-4 py-4"} whitespace-nowrap text-[#101C14]`}>kr {row.price}</td>
-                        <td className={`${inline ? "px-3 py-2" : "px-4 py-4"} whitespace-nowrap text-[#101C14]`}>
+                        <td className={`${inline ? "px-3 py-2" : "px-4 py-4"} whitespace-nowrap text-dd-ink`}>kr {row.price}</td>
+                        <td className={`${inline ? "px-3 py-2" : "px-4 py-4"} whitespace-nowrap text-dd-ink`}>
                           {row.shippingNOK > 0 ? (
                             `kr ${row.shippingNOK}`
                           ) : (
-                            <span className="font-semibold text-[#101C14]">Gratis</span>
+                            <span className="font-semibold text-dd-ink">Gratis</span>
                           )}
                         </td>
                         <td className={`${inline ? "px-3 py-2" : "px-4 py-4"} whitespace-nowrap`}>
-                          <span className="font-extrabold text-[#101C14]">kr {row.total}</span>
+                          <span className="font-bold text-dd-ink">kr {row.total}</span>
                         </td>
                         <td className={inline ? "px-2 py-2" : "px-4 py-4"}>
                           <a
@@ -223,17 +223,17 @@ export function PriceTable({
                 return (
                   <div
                     key={i}
-                    className={`rounded-2xl border-2 p-4 ${
-                      isBest ? "border-[#101C14] bg-[#EEF7D4] shadow-[3px_3px_0_#101C14]" : "border-[#101C14] bg-white"
+                    className={`rounded-3xl p-4 ${
+                      isBest ? " bg-[#E3F3EC]" : " bg-white"
                     }`}
                   >
                     <div className="mb-3 flex items-start justify-between gap-2">
                       <div>
                         <div className="flex flex-wrap items-center gap-1.5">
-                          <span className="font-extrabold text-[#101C14]">{row.name}</span>
-                          {row.country === "SE" && <span className="rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]" title="Svensk butikk">SE</span>}
+                          <span className="font-bold text-dd-ink">{row.name}</span>
+                          {row.country === "SE" && <span className="rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]" title="Svensk butikk">SE</span>}
                           {showPlastic && row.plasticLabel && (
-                            <span className="rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]">
+                            <span className="rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]">
                               {row.plasticLabel}
                             </span>
                           )}
@@ -245,25 +245,25 @@ export function PriceTable({
                           )}
                         </div>
                         {row.country === "SE" && row.voec && (
-                          <div className="mt-0.5 text-[11px] text-[#101C1499]">inkl. frakt og MVA</div>
+                          <div className="mt-0.5 text-[11px] text-[#231C1699]">inkl. frakt og MVA</div>
                         )}
                       </div>
                       <StockDot inStock={row.inStock} />
                     </div>
-                    <div className="mb-3 grid grid-cols-3 gap-2 text-xs text-[#101C1499]">
+                    <div className="mb-3 grid grid-cols-3 gap-2 text-xs text-[#231C1699]">
                       <div>
                         <div className="uppercase tracking-wider">Diskpris</div>
-                        <div className="font-semibold text-[#101C14]">kr {row.price}</div>
+                        <div className="font-semibold text-dd-ink">kr {row.price}</div>
                       </div>
                       <div>
                         <div className="uppercase tracking-wider">Frakt</div>
-                        <div className="font-semibold text-[#101C14]">
+                        <div className="font-semibold text-dd-ink">
                           {row.shippingNOK > 0 ? `kr ${row.shippingNOK}` : "Gratis"}
                         </div>
                       </div>
                       <div>
                         <div className="uppercase tracking-wider">Total</div>
-                        <div className="font-extrabold text-[#101C14]">kr {row.total}</div>
+                        <div className="font-bold text-dd-ink">kr {row.total}</div>
                       </div>
                     </div>
                     <a
@@ -281,7 +281,7 @@ export function PriceTable({
           </>
         )}
 
-        <p className="mt-4 text-xs text-[#101C1499]">
+        <p className="mt-4 text-xs text-[#231C1699]">
           Prisene inkluderer 25% MVA. Fraktgrenser varierer per butikk.
         </p>
       </div>
@@ -294,10 +294,10 @@ function StockDot({ inStock }: { inStock: boolean }) {
     <div className="flex items-center gap-1.5">
       <span
         className={`inline-block h-2 w-2 rounded-full ${
-          inStock ? "bg-[#4CAF82]" : "bg-[#E8704A]"
+          inStock ? "bg-dd-drop-bright" : "bg-dd-flame"
         }`}
       />
-      <span className="text-xs text-[#101C1499]">{inStock ? "På lager" : "Utsolgt"}</span>
+      <span className="text-xs text-[#231C1699]">{inStock ? "På lager" : "Utsolgt"}</span>
     </div>
   );
 }
@@ -321,9 +321,9 @@ function FlightPathSVG({ flight }: { flight: FlightNumbers }) {
   const baseM = 25 + flight.speed * 6 + flight.glide * 8;
 
   const arms = [
-    { id: "slow",   label: "Sakte",   sub: "< 60 km/h",  color: "#4CAF82", distF: 0.78, turnF: 0.15, fadeF: 0.75 },
+    { id: "slow",   label: "Sakte",   sub: "< 60 km/h",  color: "#4FD1A8", distF: 0.78, turnF: 0.15, fadeF: 0.75 },
     { id: "medium", label: "Medium",  sub: "60–80 km/h", color: "#E8A838", distF: 0.92, turnF: 0.60, fadeF: 0.90 },
-    { id: "fast",   label: "Rask",    sub: "80+ km/h",   color: "#E8704A", distF: 1.00, turnF: 1.00, fadeF: 1.00 },
+    { id: "fast",   label: "Rask",    sub: "80+ km/h",   color: "#F26A1B", distF: 1.00, turnF: 1.00, fadeF: 1.00 },
   ] as const;
 
   function calcCurve(arm: (typeof arms)[number]) {
@@ -351,49 +351,49 @@ function FlightPathSVG({ flight }: { flight: FlightNumbers }) {
   return (
     <div className="flex flex-col items-center gap-2">
       {/* Toggle */}
-      <div className="flex rounded-full bg-[#F1EFE6] p-0.5 text-xs font-bold">
+      <div className="flex rounded-full bg-dd-dune p-0.5 text-xs font-bold">
         <button
           type="button"
           onClick={() => setIsForehand(false)}
-          className={`rounded-full px-3 py-1 transition-colors ${!isForehand ? "bg-[#101C14] text-[#B8E04A]" : "text-[#101C1499] hover:text-[#101C14]"}`}
+          className={`rounded-full px-3 py-1 transition-colors ${!isForehand ? "bg-dd-ink text-dd-flame" : "text-[#231C1699] hover:text-dd-ink"}`}
         >
           BH
         </button>
         <button
           type="button"
           onClick={() => setIsForehand(true)}
-          className={`rounded-full px-3 py-1 transition-colors ${isForehand ? "bg-[#101C14] text-[#B8E04A]" : "text-[#101C1499] hover:text-[#101C14]"}`}
+          className={`rounded-full px-3 py-1 transition-colors ${isForehand ? "bg-dd-ink text-dd-flame" : "text-[#231C1699] hover:text-dd-ink"}`}
         >
           FH
         </button>
       </div>
 
       <svg viewBox={`0 0 ${W} ${H}`} style={{ maxWidth: 340, width: "100%" }} aria-label="Disc flight path chart">
-        <rect width={W} height={H} fill="#FFFDF6" rx="12" stroke="#101C14" strokeWidth="2" />
-        <rect x={padL} y={padT} width={chartW} height={chartH} fill="white" rx="6" stroke="#101C14" strokeWidth="1.5" />
+        <rect width={W} height={H} fill="#FFFAF3" rx="12" stroke="#231C16" strokeWidth="2" />
+        <rect x={padL} y={padT} width={chartW} height={chartH} fill="white" rx="6" stroke="#231C16" strokeWidth="1.5" />
         {yTicks.map((m) => {
           const y = baseY - m * scale;
           return (
             <g key={`y-${m}`}>
-              <line x1={padL} y1={y} x2={padL + chartW} y2={y} stroke="#101C14" strokeWidth="0.5" strokeOpacity="0.15" />
-              <text x={padL - 5} y={y + 4} textAnchor="end" fontSize="9" fill="#101C14" fontFamily="system-ui,sans-serif" opacity="0.6">{m}m</text>
+              <line x1={padL} y1={y} x2={padL + chartW} y2={y} stroke="#231C16" strokeWidth="0.5" strokeOpacity="0.15" />
+              <text x={padL - 5} y={y + 4} textAnchor="end" fontSize="9" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.6">{m}m</text>
             </g>
           );
         })}
-        <text x={padL - 5} y={baseY + 4} textAnchor="end" fontSize="9" fill="#101C14" fontFamily="system-ui,sans-serif" opacity="0.6">0m</text>
+        <text x={padL - 5} y={baseY + 4} textAnchor="end" fontSize="9" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.6">0m</text>
         {xTicks.map((m) => {
           const x = cx + m * scale;
           const isCenter = m === 0;
           return (
             <g key={`x-${m}`}>
-              <line x1={x} y1={padT} x2={x} y2={baseY} stroke="#101C14"
+              <line x1={x} y1={padT} x2={x} y2={baseY} stroke="#231C16"
                 strokeWidth={isCenter ? 1.0 : 0.5} strokeOpacity={isCenter ? 0.3 : 0.1}
                 strokeDasharray={isCenter ? undefined : "3 3"} />
             </g>
           );
         })}
-        <text x={padL + 5} y={padT + 15} fontSize="8" fill="#101C14" fontFamily="system-ui,sans-serif" opacity="0.5">{leftLabel}</text>
-        <text x={padL + chartW - 5} y={padT + 15} fontSize="8" fill="#101C14" fontFamily="system-ui,sans-serif" opacity="0.5" textAnchor="end">{rightLabel}</text>
+        <text x={padL + 5} y={padT + 15} fontSize="8" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.5">{leftLabel}</text>
+        <text x={padL + chartW - 5} y={padT + 15} fontSize="8" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.5" textAnchor="end">{rightLabel}</text>
         {arms.map((arm) => {
           const { d, endX, endY } = calcCurve(arm);
           return (
@@ -403,9 +403,9 @@ function FlightPathSVG({ flight }: { flight: FlightNumbers }) {
             </g>
           );
         })}
-        <circle cx={cx} cy={baseY} r="5" fill="#101C14" opacity="0.15" />
-        <circle cx={cx} cy={baseY} r="3" fill="#101C14" />
-        <circle cx={cx} cy={baseY} r="1.5" fill="#FFFDF6" />
+        <circle cx={cx} cy={baseY} r="5" fill="#231C16" opacity="0.15" />
+        <circle cx={cx} cy={baseY} r="3" fill="#231C16" />
+        <circle cx={cx} cy={baseY} r="1.5" fill="#FFFAF3" />
         {arms.map((arm, i) => {
           const lx = padL + i * legendItemW + 6;
           const ly = legendY;
@@ -413,8 +413,8 @@ function FlightPathSVG({ flight }: { flight: FlightNumbers }) {
             <g key={`legend-${arm.id}`}>
               <line x1={lx} y1={ly + 5} x2={lx + 18} y2={ly + 5} stroke={arm.color} strokeWidth="2.5" strokeLinecap="round" />
               <circle cx={lx + 18} cy={ly + 5} r="3" fill={arm.color} />
-              <text x={lx + 25} y={ly + 9} fontSize="9" fill="#101C14" fontFamily="system-ui,sans-serif" fontWeight="700">{arm.label}</text>
-              <text x={lx + 25} y={ly + 21} fontSize="8" fill="#101C1499" fontFamily="system-ui,sans-serif">{arm.sub}</text>
+              <text x={lx + 25} y={ly + 9} fontSize="9" fill="#231C16" fontFamily="system-ui,sans-serif" fontWeight="700">{arm.label}</text>
+              <text x={lx + 25} y={ly + 21} fontSize="8" fill="#231C1699" fontFamily="system-ui,sans-serif">{arm.sub}</text>
             </g>
           );
         })}
@@ -438,7 +438,7 @@ function Chip({
     <button
       type="button"
       onClick={onClick}
-      className={`dd-selectable shrink-0 rounded-full bg-[#F1EFE6] px-4 py-2.5 text-sm font-semibold text-[#101C14] min-h-[44px] ${
+      className={`dd-selectable shrink-0 rounded-full bg-dd-dune px-4 py-2.5 text-sm font-semibold text-dd-ink min-h-[44px] ${
         active ? "dd-active" : ""
       }`}
     >
@@ -664,7 +664,7 @@ export function DiscHeroSection({
   return (
     <>
       {/* ── Main info section (cream bg) ──────────────────────────────────── */}
-      <section className="w-full bg-[#FFFDF6] px-4 pb-10 pt-2 sm:px-8">
+      <section className="w-full bg-dd-sand px-4 pb-10 pt-2 sm:px-8">
         <div className="mx-auto max-w-5xl">
 
           {/* Two-column grid on desktop — each column is a single flex-col div */}
@@ -674,7 +674,7 @@ export function DiscHeroSection({
             <div className="flex flex-col gap-4">
 
               {/* Disc image */}
-              <div className="overflow-hidden rounded-2xl border-2 border-[#101C14] bg-white shadow-[5px_5px_0_#B8E04A]">
+              <div className="overflow-hidden rounded-3xl bg-white">
                 <div className="flex items-center justify-center p-6" style={{ minHeight: 260 }}>
                   <DiscImage src={disc.image} name={disc.name} brand={disc.brand} type={disc.type} containerStyle={{ height: 260 }} />
                 </div>
@@ -685,16 +685,16 @@ export function DiscHeroSection({
                   under the image instead of relying on the one further down
                   the (desktop-only-adjacent) right column. */}
               <div className="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 md:hidden">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Beste pris</span>
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Beste pris</span>
                 {bestEntry != null ? (
                   <>
-                    <span className="text-lg font-extrabold text-[#101C14]">kr {bestEntry.total}</span>
+                    <span className="text-lg font-bold text-dd-ink">kr {bestEntry.total}</span>
                     {/* Counts the selected plastic, and names the total
                         alongside it. "19 butikker" that compared five different
                         products was the broken promise; this keeps coverage
                         visible without making that claim. */}
                     {inStockCount > 0 && (
-                      <span className="text-sm text-[#101C1499]">
+                      <span className="text-sm text-[#231C1699]">
                         · {inStockCount} butikk{inStockCount !== 1 ? "er" : ""}
                         {selectedPlastic !== null && totalStoreCount > inStockCount
                           ? ` · ${totalStoreCount} totalt`
@@ -703,14 +703,14 @@ export function DiscHeroSection({
                     )}
                   </>
                 ) : (
-                  <span className="text-sm text-[#101C1499]">· ikke tilgjengelig</span>
+                  <span className="text-sm text-[#231C1699]">· ikke tilgjengelig</span>
                 )}
               </div>
 
               {/* Flight path card */}
-              <div className="rounded-2xl border-2 border-[#101C14] bg-white p-4 shadow-[4px_4px_0_#B8E04A]">
-                <div className="mb-1 text-sm font-extrabold text-[#101C14]">Flyvebane</div>
-                <p className="mb-2 text-[11px] text-[#101C1499]">RHBH-flybaner sett ovenfra etter armhastighet.</p>
+              <div className="rounded-3xl bg-white p-4">
+                <div className="mb-1 text-sm font-bold text-dd-ink">Flyvebane</div>
+                <p className="mb-2 text-[11px] text-[#231C1699]">RHBH-flybaner sett ovenfra etter armhastighet.</p>
                 <FlightPathSVG flight={disc.flight} />
               </div>
 
@@ -723,12 +723,12 @@ export function DiscHeroSection({
               <div className="flex flex-wrap items-center gap-2">
                 <Link
                   href={`/brand/${BRAND_SLUG[disc.brand]}/`}
-                  className="text-sm font-semibold text-[#101C1499] transition-colors hover:text-[#101C14]"
+                  className="text-sm font-semibold text-[#231C1699] transition-colors hover:text-dd-ink"
                 >
                   {disc.brand}
                 </Link>
-                <span className="text-[#101C1499]">·</span>
-                <span className="rounded-md bg-[#F1EFE6] px-2.5 py-1 text-xs font-semibold text-[#101C14]">
+                <span className="text-[#231C1699]">·</span>
+                <span className="rounded-md bg-dd-dune px-2.5 py-1 text-xs font-semibold text-dd-ink">
                   {TYPE_LABELS_CLIENT[disc.type] ?? disc.type}
                 </span>
                 {disc.tags.map((tag) => {
@@ -737,35 +737,35 @@ export function DiscHeroSection({
                     <span
                       key={tag}
                       className="dd-sticker text-[10px]"
-                      style={style ? { background: style.bg, color: style.text, boxShadow: "2px 2px 0 #101C14" } : undefined}
+                      style={style ? { background: style.bg, color: style.text, boxShadow: "2px 2px 0 #231C16" } : undefined}
                     >
                       {style?.label ?? tag.toUpperCase()}
                     </span>
                   );
                 })}
-                {disc.player && <span className="text-sm text-[#101C1499]">{disc.player}</span>}
+                {disc.player && <span className="text-sm text-[#231C1699]">{disc.player}</span>}
               </div>
 
               {/* Disc name */}
               <div className="flex items-center gap-2.5">
                 <BrandLogo brand={disc.brand} />
-                <h1 className="text-[clamp(1.75rem,4vw,3rem)] font-extrabold leading-tight tracking-tight text-[#101C14]">
+                <h1 className="text-[clamp(1.75rem,4vw,3rem)] font-bold leading-tight tracking-tight text-dd-ink">
                   {disc.name}
                 </h1>
               </div>
 
               {/* Beste pris — desktop only (mobile has its own copy right under the image) */}
               <div className="hidden flex-wrap items-baseline gap-x-2 gap-y-0.5 md:flex">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Beste pris</span>
+                <span className="text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Beste pris</span>
                 {bestEntry != null ? (
                   <>
-                    <span className="text-lg font-extrabold text-[#101C14]">kr {bestEntry.total}</span>
+                    <span className="text-lg font-bold text-dd-ink">kr {bestEntry.total}</span>
                     {/* Counts the selected plastic, and names the total
                         alongside it. "19 butikker" that compared five different
                         products was the broken promise; this keeps coverage
                         visible without making that claim. */}
                     {inStockCount > 0 && (
-                      <span className="text-sm text-[#101C1499]">
+                      <span className="text-sm text-[#231C1699]">
                         · {inStockCount} butikk{inStockCount !== 1 ? "er" : ""}
                         {selectedPlastic !== null && totalStoreCount > inStockCount
                           ? ` · ${totalStoreCount} totalt`
@@ -774,10 +774,10 @@ export function DiscHeroSection({
                     )}
                   </>
                 ) : (
-                  <span className="text-sm text-[#101C1499]">· ikke tilgjengelig</span>
+                  <span className="text-sm text-[#231C1699]">· ikke tilgjengelig</span>
                 )}
                 {lastUpdated && (
-                  <span className="text-xs text-[#101C1499]">
+                  <span className="text-xs text-[#231C1699]">
                     <RelativeTime iso={lastUpdated} prefix="· Oppdatert " />
                   </span>
                 )}
@@ -785,13 +785,13 @@ export function DiscHeroSection({
 
               {/* Description */}
               {description && (
-                <p className="mt-1 text-sm leading-relaxed text-[#101C1499]">{description}</p>
+                <p className="mt-1 text-sm leading-relaxed text-[#231C1699]">{description}</p>
               )}
 
               {/* Plastic chips */}
               {showPlasticChips && (
                 <div>
-                  <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Plastikk</div>
+                  <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Plastikk</div>
                   <div className="flex flex-wrap gap-2">
                     {/* The counts are the point: "Alle (19)" keeps the full
                         coverage visible while each plastic shows how many
@@ -815,7 +815,7 @@ export function DiscHeroSection({
                     <button
                       type="button"
                       onClick={() => { setSelectedPlastic(cheaperAlternative.key); setSelectedEdition(null); }}
-                      className="mt-2 text-left text-[11px] text-[#101C1499] underline decoration-dotted underline-offset-2 hover:text-[#2D6A4F]"
+                      className="mt-2 text-left text-[11px] text-[#231C1699] underline decoration-dotted underline-offset-2 hover:text-dd-drop"
                     >
                       Billigst uansett plast: kr {cheaperAlternative.minPrice} med {cheaperAlternative.label}
                     </button>
@@ -826,7 +826,7 @@ export function DiscHeroSection({
               {/* Edition chips */}
               {showEditionChips && (
                 <div>
-                  <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Utgave</div>
+                  <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Utgave</div>
                   <div className="flex flex-wrap gap-2">
                     <Chip label="Alle" active={selectedEdition === null} onClick={() => setSelectedEdition(null)} />
                     {editions.map((e) => (
@@ -838,15 +838,15 @@ export function DiscHeroSection({
 
               {/* Flight numbers */}
               <div>
-                <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Flyvetall</div>
+                <div className="mb-2 text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Flyvetall</div>
                 <div className="grid grid-cols-4 gap-2">
                   {flightCells.map(({ label, value }) => (
                     <div
                       key={label}
-                      className="rounded-xl bg-[#F1EFE6] px-2 py-3 text-center"
+                      className="rounded-xl bg-dd-dune px-2 py-3 text-center"
                     >
-                      <div className="mt-0.5 text-3xl font-extrabold text-[#101C14]">{value}</div>
-                      <div className="text-[10px] font-semibold uppercase tracking-widest text-[#101C1488]">{label}</div>
+                      <div className="mt-0.5 text-3xl font-bold text-dd-ink">{value}</div>
+                      <div className="text-[10px] font-semibold uppercase tracking-widest text-[#231C1688]">{label}</div>
                     </div>
                   ))}
                 </div>
@@ -859,8 +859,8 @@ export function DiscHeroSection({
                   {groupedRows.map((sec) => (
                     <div key={sec.key}>
                       <div className="mb-1.5 flex items-baseline gap-2">
-                        <span className="text-sm font-extrabold text-[#101C14]">{sec.label}</span>
-                        <span className="text-[11px] text-[#101C1499]">
+                        <span className="text-sm font-bold text-dd-ink">{sec.label}</span>
+                        <span className="text-[11px] text-[#231C1699]">
                           {sec.rows.filter((r) => r.inStock).length} butikker på lager
                         </span>
                       </div>
@@ -890,7 +890,7 @@ export function DiscHeroSection({
 
       {/* Sticky mobile buy bar */}
       {bestEntry && (
-        <div className="fixed bottom-0 left-0 right-0 z-50 border-t-2 border-[#101C14] bg-[#FFFDF6]/97 px-4 py-3 backdrop-blur-sm md:hidden">
+        <div className="fixed bottom-0 left-0 right-0 z-50 border-t border-dd-line bg-dd-paper/97 px-4 py-3 backdrop-blur-sm md:hidden">
           <a
             href={bestEntry.url}
             target="_blank"
@@ -898,10 +898,10 @@ export function DiscHeroSection({
             className="dd-cta flex w-full items-center gap-3 px-5 py-3.5"
           >
             <span className="min-w-0 flex-1 truncate text-sm font-semibold opacity-90">
-              Beste pris: <span className="font-extrabold">kr {bestEntry.total}</span> hos {bestEntry.storeName}
+              Beste pris: <span className="font-bold">kr {bestEntry.total}</span> hos {bestEntry.storeName}
               {bestEntry.plastic ? ` (${plasticLabelByKey.get(plasticKey(bestEntry.plastic)) ?? bestEntry.plastic})` : ""}
             </span>
-            <span className="flex shrink-0 items-center gap-1 text-sm font-extrabold">
+            <span className="flex shrink-0 items-center gap-1 text-sm font-bold">
               Kjøp
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden>
                 <path d="M5 12h14M12 5l7 7-7 7" />
@@ -953,13 +953,13 @@ export function PriceAlertSignup({ discId, discName, inline }: { discId: string;
   }
 
   const card = (
-    <div className="rounded-2xl border-2 border-[#101C14] bg-[#101C14] px-6 py-5 shadow-[4px_4px_0_#B8E04A]">
+    <div className="rounded-3xl bg-dd-ink px-6 py-5">
           {submitted ? (
             <div className="flex items-center gap-4">
-              <span className="text-3xl text-[#B8E04A]">✓</span>
+              <span className="text-3xl text-dd-flame">✓</span>
               <div>
-                <p className="font-extrabold text-[#FFFDF6]">Varsel opprettet!</p>
-                <p className="text-sm text-[#FFFDF6]/70">
+                <p className="font-bold text-dd-paper">Varsel opprettet!</p>
+                <p className="text-sm text-dd-paper/70">
                   {targetPrice
                     ? `Vi sender deg en e-post når ${discName} går under ønsket pris.`
                     : `Vi sender deg en e-post så snart ${discName} er tilgjengelig i en butikk.`}
@@ -968,14 +968,14 @@ export function PriceAlertSignup({ discId, discName, inline }: { discId: string;
             </div>
           ) : (
             <>
-              <h2 className="mb-1 text-xl font-extrabold text-[#FFFDF6]">Bli varslet</h2>
-              <p className="mb-4 text-xs text-[#FFFDF6]/60">
+              <h2 className="mb-1 text-xl font-bold text-dd-paper">Bli varslet</h2>
+              <p className="mb-4 text-xs text-dd-paper/60">
                 La prisfeltet stå tomt for å bli varslet så snart disken er tilgjengelig, uansett pris.
               </p>
               <form onSubmit={handleSubmit}>
                 <div className="flex flex-wrap items-start gap-3 md:flex-nowrap">
                   <div className="min-w-0 flex-1">
-                    <label htmlFor="alert-email" className="mb-1 block text-xs font-semibold text-[#FFFDF6]/70">
+                    <label htmlFor="alert-email" className="mb-1 block text-xs font-semibold text-dd-paper/70">
                       E-post
                     </label>
                     <input
@@ -985,7 +985,7 @@ export function PriceAlertSignup({ discId, discName, inline }: { discId: string;
                       placeholder="din@epost.no"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="min-h-[44px] w-full rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-[#FFFDF6] placeholder:text-[#FFFDF6]/50 outline-none focus:border-[#B8E04A]/60"
+                      className="min-h-[44px] w-full rounded-xl border border-white/10 bg-white/10 px-4 py-3 text-sm text-dd-paper placeholder:text-dd-paper/50 outline-none focus:border-dd-flame/60"
                     />
                   </div>
                   <PriceThresholdInput value={targetPrice} onChange={setTargetPrice} variant="dark" className="w-48 shrink-0" />
@@ -1004,11 +1004,11 @@ export function PriceAlertSignup({ discId, discName, inline }: { discId: string;
                     required
                     checked={consent}
                     onChange={(e) => setConsent(e.target.checked)}
-                    className="mt-0.5 h-4 w-4 shrink-0 accent-[#B8E04A]"
+                    className="mt-0.5 h-4 w-4 shrink-0 accent-dd-flame"
                   />
-                  <span className="text-xs leading-relaxed text-[#FFFDF6]/70">
+                  <span className="text-xs leading-relaxed text-dd-paper/70">
                     Jeg godtar at discdrop lagrer e-postadressen min for å sende prisvarsler. Se vår{" "}
-                    <a href="/personvern" className="underline underline-offset-2 transition-colors hover:text-[#B8E04A]">
+                    <a href="/personvern" className="underline underline-offset-2 transition-colors hover:text-dd-flame">
                       personvernserklæring
                     </a>
                     .
@@ -1023,7 +1023,7 @@ export function PriceAlertSignup({ discId, discName, inline }: { discId: string;
   if (inline) return card;
 
   return (
-    <section className="w-full bg-[#FFFDF6] px-4 py-8 sm:px-8">
+    <section className="w-full bg-dd-sand px-4 py-8 sm:px-8">
       <div className="mx-auto max-w-5xl">
         {card}
       </div>

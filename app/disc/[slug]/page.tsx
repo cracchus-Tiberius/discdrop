@@ -93,7 +93,7 @@ export default async function DiscDetailPage({
   };
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-sand">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -101,12 +101,12 @@ export default async function DiscDetailPage({
       {/* The disc page owns the bottom edge on phones (its buy bar). */}
       <SiteHeader bottomNav={false} />
       <div className="mx-auto max-w-6xl px-5 py-4 md:px-10">
-        <span className="text-sm font-semibold text-[#101C1488]">
-          <Link href="/" className="hover:text-[#101C14]">Hjem</Link>
+        <span className="text-sm font-semibold text-[#231C1688]">
+          <Link href="/" className="hover:text-dd-ink">Hjem</Link>
           {" / "}
-          <Link href="/browse" className="hover:text-[#101C14]">Alle disker</Link>
+          <Link href="/browse" className="hover:text-dd-ink">Alle disker</Link>
           {" / "}
-          <span className="text-[#101C14]">{disc.name}</span>
+          <span className="text-dd-ink">{disc.name}</span>
         </span>
       </div>
       <main>

@@ -9,7 +9,7 @@ function brandInitials(brand: string): string {
 }
 
 const BRAND_COLORS: Record<string, string> = {
-  Innova: "#2D6A4F",
+  Innova: "#0F7A5C",
   Discraft: "#1a3a5c",
   "Dynamic Discs": "#4a1f6e",
   "Latitude 64": "#8B0000",
@@ -39,7 +39,7 @@ function DiscPlaceholder({
   brand: string;
   type?: string;
 }) {
-  const color = BRAND_COLORS[brand] ?? "#2D6A4F";
+  const color = BRAND_COLORS[brand] ?? "#0F7A5C";
   const abbr = brandInitials(brand);
   const [rx, ry, plateRx, plateRy] =
     DISC_SHAPES[type ?? "driver"] ?? DISC_SHAPES.driver;
