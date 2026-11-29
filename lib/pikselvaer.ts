@@ -82,7 +82,7 @@ export type TrailPixel = {
 
 /** One shimmer cycle of the trail, and how many pixels it has. */
 export const TRAIL_CYCLE = 2.4;
-const TRAIL_COUNT = 110;
+const TRAIL_COUNT = 130;
 
 /** Small LCG — deterministic, so SSR and hydration produce the same sky. */
 function rng(seed: number) {
@@ -129,16 +129,16 @@ export function trailPixels(): TrailPixel[] {
   return Array.from({ length: TRAIL_COUNT }, () => {
     // More pixels near the disc than out in the tail.
     const t = Math.pow(rnd(), 1.15);
-    const spread = lerp(2.8, 0.5, t);
-    const big = lerp(7, 13, rnd());
-    const small = lerp(3.5, 6.5, rnd());
+    const spread = lerp(2.4, 0.5, t);
+    const big = lerp(4.5, 8.5, rnd());
+    const small = lerp(2.5, 4.5, rnd());
     return {
       x: r1(lerp(60, 30, t) + (rnd() - 0.5) * 1.2),
       // A slight sag: the band rises faster near the disc than in the tail.
       y: r1(lerp(34.5, 22.5, Math.pow(t, 0.85)) + (rnd() - 0.5) * 2 * spread),
       size: Math.round(lerp(big, small, t)),
       opacity: Math.round(lerp(1, 0.55, t) * lerp(0.75, 1, rnd()) * 100) / 100,
-      hot: t < 0.35 && rnd() < 0.45,
+      hot: t < 0.3 && rnd() < 0.3,
       duration: TRAIL_CYCLE,
       delay: -Math.round((t * 1.6 + rnd() * 0.5) * 100) / 100,
     };

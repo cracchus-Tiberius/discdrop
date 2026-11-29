@@ -229,7 +229,7 @@ export function DiscDropHome({ season }: { season: Season }) {
     <div className="min-h-screen bg-dd-sand">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <main className="font-body">
-        <SeasonHero season={season} storeCount={liveStoreCount} />
+        <SeasonHero season={season} />
         <PrisTicker />
         <PopularDiscs />
         <PriceDrops />
