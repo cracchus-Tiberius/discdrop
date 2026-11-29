@@ -40,7 +40,7 @@ function NewDiscCard({ signal, compact }: { signal: SignalRow; compact: boolean 
 
       <div className={`flex flex-col gap-[11px] ${compact ? "px-5 py-4" : "px-6 py-5"}`}>
         <div className="flex flex-wrap items-center justify-between gap-2.5">
-          <span className="inline-flex w-fit -rotate-2 items-center rounded-[9px] bg-dd-flame px-[11px] py-[5px] text-xs font-bold tracking-[0.1em] text-dd-ink">
+          <span className="inline-flex w-fit items-center rounded-full bg-dd-flame px-[11px] py-[5px] text-xs font-bold tracking-[0.1em] text-dd-ink">
             NY DISK
           </span>
           {!compact && signal.flight && <FlightBoxes flight={signal.flight} labels="full" size="lg" />}

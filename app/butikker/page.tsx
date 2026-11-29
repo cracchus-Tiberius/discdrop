@@ -69,7 +69,7 @@ export default function ButikkerPage() {
                 </div>
 
                 {profile && (
-                  <p className="mb-3 -rotate-1 self-start rounded-lg bg-dd-flame px-2.5 py-1 text-xs font-bold text-dd-ink">
+                  <p className="mb-3 self-start rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-dd-ink-2">
                     {profile.tagline}
                   </p>
                 )}

@@ -57,7 +57,7 @@ function Badge({ tag }: { tag: string }) {
   const s = BADGE_STYLES[tag];
   return (
     <span
-      className="inline-flex w-fit -rotate-2 items-center rounded-lg px-2.5 py-1 text-[11px] font-bold tracking-wide"
+      className="inline-flex w-fit items-center rounded-full px-2.5 py-1 text-[11px] font-bold tracking-wide"
       style={{ background: s?.bg ?? "#E5E7EB", color: s?.text ?? "#374151" }}
     >
       {s?.label ?? tag.toUpperCase()}
@@ -304,7 +304,7 @@ function HotDrops() {
           <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
             Hot Drops
           </h2>
-          <Link href="/nytt" className="text-sm font-bold text-dd-ink underline decoration-dd-flame decoration-2 underline-offset-4">
+          <Link href="/nytt" className="text-sm font-bold text-dd-rust hover:underline underline-offset-4">
             Se alle drops →
           </Link>
         </div>
@@ -361,7 +361,7 @@ function LatestDrops() {
           <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
             Siste drops
           </h2>
-          <Link href="/browse" className="text-sm font-bold text-dd-ink underline decoration-dd-flame decoration-2 underline-offset-4">
+          <Link href="/browse" className="text-sm font-bold text-dd-rust hover:underline underline-offset-4">
             Se alle disker →
           </Link>
         </div>
@@ -373,7 +373,7 @@ function LatestDrops() {
               className="flex flex-col gap-3 rounded-3xl bg-white p-4 transition-transform duration-150 ease-out"
             >
               <div className="flex items-start justify-between gap-2">
-                <span className="dd-sticker -rotate-2 text-[11px]" style={{ background: "#F26A1B", color: "#231C16" }}>
+                <span className="dd-sticker text-[11px]" style={{ background: "#F26A1B", color: "#231C16" }}>
                   NYTT
                 </span>
                 <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-dd-dune">
@@ -422,7 +422,7 @@ function PriceDropCard({ row }: { row: ReturnType<typeof getPriceDropRows>[numbe
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="inline-flex w-fit -rotate-2 items-center rounded-[10px] bg-dd-flame px-[11px] py-[5px] text-[15px] font-bold text-dd-ink">
+          <span className="inline-flex w-fit items-center rounded-full bg-dd-flame px-[11px] py-[5px] text-[15px] font-bold text-dd-ink">
             −{Math.abs(row.pct)} %
           </span>
           {row.bucket === "today" && (
@@ -487,7 +487,7 @@ function PriceDrops() {
           ))}
         </div>
 
-        <Link href="/prisfall" className="mt-6 flex min-h-[44px] items-center justify-center text-sm font-bold text-dd-ink underline decoration-dd-flame decoration-2 underline-offset-4">
+        <Link href="/prisfall" className="mt-6 flex min-h-[44px] items-center justify-center text-sm font-bold text-dd-rust hover:underline underline-offset-4">
           Se alle prisfall →
         </Link>
       </div>

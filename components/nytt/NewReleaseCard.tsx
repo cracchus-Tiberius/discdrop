@@ -22,7 +22,7 @@ function ReleaseCard({ signal }: { signal: SignalRow }) {
         <div className="flex h-full max-w-[82%] items-center justify-center">
           <DiscImage src={signal.image} name={signal.name} brand={signal.brand} containerStyle={{ height: 130 }} />
         </div>
-        <span className="absolute left-3.5 top-3.5 -rotate-2 rounded-lg bg-dd-ink px-2.5 py-[5px] text-[11px] font-bold tracking-[0.1em] text-dd-flame">
+        <span className="absolute left-3.5 top-3.5 rounded-full bg-dd-ink px-2.5 py-[5px] text-[11px] font-bold tracking-[0.1em] text-dd-flame">
           NY DROP
         </span>
         <span className="absolute right-3.5 top-3.5 text-[11px] font-bold tracking-[0.1em] text-[#231C1677]">

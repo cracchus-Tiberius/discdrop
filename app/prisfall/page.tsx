@@ -60,7 +60,7 @@ function PriceDropListRow({ row, rank }: { row: PriceDropRow; rank: number }) {
           <div className="h-full w-full overflow-hidden rounded-xl bg-dd-dune">
             <DiscImage src={row.image ?? ""} name={row.name} brand={row.brand} type={row.type} fit="cover" />
           </div>
-          <span className="absolute -left-1.5 -top-1.5 z-10 inline-flex w-fit -rotate-[8deg] items-center rounded-md bg-dd-flame px-[6px] py-[2px] text-[10px] font-bold text-dd-ink">
+          <span className="absolute -left-1.5 -top-1.5 z-10 inline-flex w-fit items-center rounded-full bg-dd-flame px-[6px] py-[2px] text-[10px] font-bold text-dd-ink">
             −{Math.abs(row.pct)} %
           </span>
           <span className="absolute -bottom-1 -left-1 flex h-[16px] w-[16px] items-center justify-center rounded-full border border-dd-paper bg-dd-ink text-[8px] font-bold text-dd-paper">
@@ -101,7 +101,7 @@ function PriceDropListRow({ row, rank }: { row: PriceDropRow; rank: number }) {
           </Link>
         </div>
 
-        <span className="inline-flex w-fit shrink-0 -rotate-2 items-center rounded-[10px] bg-dd-flame px-[11px] py-[5px] text-[15px] font-bold text-dd-ink">
+        <span className="inline-flex w-fit shrink-0 items-center rounded-full bg-dd-flame px-[11px] py-[5px] text-[15px] font-bold text-dd-ink">
           −{Math.abs(row.pct)} %
         </span>
 

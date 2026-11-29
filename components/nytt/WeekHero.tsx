@@ -37,7 +37,7 @@ export function WeekHero({
             <p className="text-[13px] font-bold tracking-[0.14em] text-[#231C1699] md:text-sm">{kicker}</p>
             <h1 className="mt-1 text-[40px] font-bold leading-[0.96] tracking-[-0.035em] text-dd-ink md:mt-2 md:text-[64px]">
               {firstLine} {rest.join(" ")}{" "}
-              <span style={{ backgroundImage: "linear-gradient(transparent 62%, #F26A1B 62%)" }}>{lastWord}</span>
+              {lastWord}
             </h1>
           </div>
         </div>

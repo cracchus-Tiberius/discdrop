@@ -32,7 +32,7 @@ export function WeekArchive({ currentSlug }: { currentSlug: string }) {
           {hasMore && (
             <Link
               href={`/nytt/${otherWeeks[otherWeeks.length - 1].slug}/`}
-              className="text-sm font-bold text-dd-ink underline decoration-dd-flame decoration-2 underline-offset-4"
+              className="text-sm font-bold text-dd-rust hover:underline underline-offset-4"
             >
               Hele arkivet →
             </Link>
@@ -93,7 +93,7 @@ export function WeekArchive({ currentSlug }: { currentSlug: string }) {
           {hasMore && (
             <Link
               href={`/nytt/${otherWeeks[otherWeeks.length - 1].slug}/`}
-              className="flex min-h-[56px] items-center text-sm font-bold text-dd-ink underline decoration-dd-flame decoration-2 underline-offset-4"
+              className="flex min-h-[56px] items-center text-sm font-bold text-dd-rust hover:underline underline-offset-4"
             >
               Hele arkivet →
             </Link>
