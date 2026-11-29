@@ -1,5 +1,5 @@
-3 cut, 34 without a usable photo (they keep the original), of 37 processed.
-2 needed a photo other than the first one.
+0 cut, 34 without a usable photo (they keep the original), of 34 processed.
+0 needed a photo other than the first one.
 
 ## No usable photo
 discmania-shogun
@@ -74,7 +74,3 @@ dga-tsunami
   - no photo at all
 
 ## Cut from a later photo
-dynamic-guard <- https://cdn.shopify.com/s/files/1/0677/7887/1609/files/media_6a8d869a-2186-49ee-a684-1c9bf2ee044d.webp?v=1791042911
-  - not round (something outside the circle): https://cdn.shopify.com/s/files/1/2643/6710/products/Discgolf-Discexpress-Dynamic-Discs-Guard-Classic.png?v=1604079331
-dynamic-heist <- https://cdn.shopify.com/s/files/1/0677/7887/1609/files/media_c2e83ba4-be10-4202-b5c0-58368b5152d3.webp?v=1791220037
-  - cut off by the frame: https://wearediscgolf.no/content/uploads/2025/12/Fuzion-Heist.jpg
