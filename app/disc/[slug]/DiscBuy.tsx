@@ -6,11 +6,13 @@
 // sits above the fold on a phone; flight numbers, the description and the
 // price alert are support and come after.
 //
-// The plastic logic is the old page's, kept on purpose (lib/plastic.ts,
-// dedupeByStore): plastics are never ranked against each other, the page
-// opens on the most widely stocked plastic, and a cheaper plastic is offered
-// in one line rather than hidden. What changed is that each plastic now shows
-// its LANDED "fra"-price, since that is the number the best-price card uses.
+// Plastic is chosen in two steps (option A, Tobba 2026-11-29): first the
+// family (K3, K1), then, if the family has more than one, the variant (Glow,
+// Soft, Grind …) — two choices instead of eleven. The page opens on
+// "Billigst", the cheapest in-stock listing whatever its plastic, as the
+// compass asks; the best-price card and every row then NAME the plastic, so
+// a DX at 125 kr is never read as the same purchase as a Star. Every price
+// on a chip is LANDED (with shipping), the number the best-price card uses.
 
 import { useCallback, useMemo, useState } from "react";
 import Link from "next/link";
@@ -20,7 +22,7 @@ import { SHIPPING_RATES } from "@/data/shipping-rates.js";
 import { BRAND_TO_SLUG as BRAND_SLUG } from "@/lib/brands";
 import { entryLandedNOK, type RichStoreEntry } from "@/lib/disc-utils";
 import { cutoffLabel, deliveryLabel } from "@/lib/delivery";
-import { defaultPlasticKey, groupPlastics, plasticKey } from "@/lib/plastic";
+import { groupFamilies, groupPlastics, plasticKey } from "@/lib/plastic";
 import { dedupeByStore, FlightPathSVG, PriceAlertSignup, TYPE_LABELS_CLIENT, type DiscInfo } from "./DiscDetailClient";
 
 type Pickup = { available: boolean; location?: string; byArrangement?: boolean };
@@ -87,7 +89,7 @@ function BestCard({ best, plasticName, storeCount, lastUpdated, pickupFallback }
   return (
     <section aria-label="Beste pris" className="flex flex-col gap-3 rounded-3xl bg-dd-ink p-[18px] text-dd-sand">
       <div className="flex items-baseline justify-between gap-3">
-        <span className="label-caps text-dd-flame">Billigst i dag · {plasticName}</span>
+        <span className="label-caps text-dd-flame">Billigst i dag{plasticName ? ` · ${plasticName}` : ""}</span>
         <span className="text-xs text-[#BFB2A6]">med frakt</span>
       </div>
       <div className="flex items-end justify-between gap-3">
@@ -190,6 +192,23 @@ function Chip({ active, onClick, title, sub }: { active: boolean; onClick: () =>
   );
 }
 
+/** The second step: one variant of the chosen family, name and landed price on one line. */
+function VariantChip({ active, onClick, title, price }: { active: boolean; onClick: () => void; title: string; price?: string }) {
+  return (
+    <button
+      type="button"
+      onClick={onClick}
+      aria-pressed={active}
+      className={`flex h-9 shrink-0 items-center gap-1.5 rounded-full px-3 text-sm ${
+        active ? "bg-dd-ink text-dd-paper" : "bg-dd-dune text-dd-ink hover:bg-dd-dune-deep"
+      }`}
+    >
+      <span className="font-semibold">{title}</span>
+      {price && <span className="tabular-nums opacity-75">{price}</span>}
+    </button>
+  );
+}
+
 export function DiscBuy({
   disc,
   discId,
@@ -225,12 +244,46 @@ export function DiscBuy({
     return totals.length ? Math.min(...totals) : null;
   }, [allEntries]);
 
-  const [plastic, setPlastic] = useState<string | null>(() => (showPlasticChips ? defaultPlasticKey(groups) : null));
+  // Families, cheapest first (sold-out ones last), and within the chosen
+  // family its variants the same way.
+  const priceOf = useCallback((key: string) => landedFrom.get(key) ?? Infinity, [landedFrom]);
+  const families = useMemo(
+    () =>
+      groupFamilies(groups)
+        .map((f) => ({
+          ...f,
+          from: Math.min(...f.members.map((m) => priceOf(m.key))),
+          members: [...f.members].sort((a, b) => priceOf(a.key) - priceOf(b.key)),
+        }))
+        .sort((a, b) => a.from - b.from),
+    [groups, priceOf],
+  );
+  const familyOf = useMemo(() => {
+    const m = new Map<string, string>();
+    for (const f of families) for (const g of f.members) m.set(g.key, f.key);
+    return m;
+  }, [families]);
+
+  // null family = "Billigst": every plastic, cheapest first.
+  const [family, setFamily] = useState<string | null>(null);
+  const [plastic, setPlastic] = useState<string | null>(null);
   const [edition, setEdition] = useState<string | null>(null);
+  const chosenFamily = families.find((f) => f.key === family) ?? null;
+  const pick = (f: string | null, p: string | null) => {
+    setFamily(f);
+    setPlastic(p);
+    setEdition(null);
+  };
 
   const plasticEntries = useMemo(
-    () => (plastic === null ? allEntries : allEntries.filter((e) => e.plastic && plasticKey(e.plastic) === plastic)),
-    [allEntries, plastic],
+    () =>
+      allEntries.filter((e) => {
+        if (family === null) return true;
+        if (!e.plastic) return false;
+        const k = plasticKey(e.plastic);
+        return plastic !== null ? k === plastic : familyOf.get(k) === family;
+      }),
+    [allEntries, family, plastic, familyOf],
   );
   const editions = useMemo(() => [...new Set(plasticEntries.map((e) => e.edition).filter(Boolean) as string[])], [plasticEntries]);
   const entries = useMemo(
@@ -244,23 +297,18 @@ export function DiscBuy({
   const best = rows.find((r) => r.inStock) ?? null;
   const inStockStores = rows.filter((r) => r.inStock).length;
   const pickupFallback = best && !pickupLabel(best.storeKey) ? rows.find((r) => r.inStock && pickupLabel(r.storeKey)) ?? null : null;
-  const showPlasticOnRows = plastic === null && showPlasticChips;
+  // Rows name their plastic whenever more than one plastic is in view.
+  const showPlasticOnRows = plastic === null && (chosenFamily ? chosenFamily.members.length > 1 : showPlasticChips);
 
-  const sortedGroups = useMemo(
-    () => [...groups].sort((a, b) => b.storeCount - a.storeCount || (landedFrom.get(a.key) ?? 1e9) - (landedFrom.get(b.key) ?? 1e9)),
-    [groups, landedFrom],
-  );
+  // In a family, one line offers a cheaper family rather than hiding it.
   const cheaper = useMemo(() => {
-    if (plastic === null) return null;
-    const here = landedFrom.get(plastic);
-    if (here == null) return null;
-    const alt = groups
-      .filter((g) => (landedFrom.get(g.key) ?? Infinity) < here)
-      .sort((a, b) => landedFrom.get(a.key)! - landedFrom.get(b.key)!)[0];
-    return alt ? { key: alt.key, label: alt.label, total: landedFrom.get(alt.key)! } : null;
-  }, [groups, landedFrom, plastic]);
+    if (!chosenFamily || !Number.isFinite(chosenFamily.from)) return null;
+    const alt = families.find((f) => f.from < chosenFamily.from);
+    return alt ? { key: alt.key, label: alt.label, total: alt.from } : null;
+  }, [families, chosenFamily]);
 
-  const plasticName = plastic === null ? "alle plaster" : labelByKey.get(plastic) ?? plastic;
+  // The card names the plastic it is actually showing, never "alle plaster".
+  const plasticName = (best && labelOf(best.plastic)) ?? (plastic ? labelByKey.get(plastic) ?? plastic : chosenFamily?.label ?? "");
   const typeLabel = TYPE_LABELS_CLIENT[disc.type] ?? disc.type;
   const { speed, glide, turn, fade } = disc.flight;
 
@@ -298,35 +346,51 @@ export function DiscBuy({
               <span className="text-[13px] font-semibold text-dd-muted">Hvilken plast?</span>
               <div role="group" aria-label="Velg plast" className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
                 <Chip
-                  active={plastic === null}
-                  onClick={() => { setPlastic(null); setEdition(null); }}
-                  title="Alle"
-                  sub={landedAll != null ? `fra ${landedAll} kr` : undefined}
+                  active={family === null}
+                  onClick={() => pick(null, null)}
+                  title="Billigst"
+                  sub={landedAll != null ? `${landedAll} kr` : undefined}
                 />
-                {sortedGroups.map((g) => (
+                {families.map((f) => (
                   <Chip
-                    key={g.key}
-                    active={plastic === g.key}
-                    onClick={() => { setPlastic(g.key); setEdition(null); }}
-                    title={g.label}
-                    sub={landedFrom.has(g.key) ? `fra ${landedFrom.get(g.key)} kr` : "utsolgt"}
+                    key={f.key}
+                    active={family === f.key}
+                    onClick={() => pick(f.key, null)}
+                    title={f.label}
+                    sub={Number.isFinite(f.from) ? `fra ${f.from} kr` : "utsolgt"}
                   />
                 ))}
               </div>
+              {chosenFamily && chosenFamily.members.length > 1 && (
+                <div role="group" aria-label={`Velg variant av ${chosenFamily.label}`} className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
+                  <VariantChip active={plastic === null} onClick={() => pick(chosenFamily.key, null)} title={`Alle ${chosenFamily.label}`} />
+                  {chosenFamily.members.map((m) => (
+                    <VariantChip
+                      key={m.key}
+                      active={plastic === m.key}
+                      onClick={() => pick(chosenFamily.key, m.key)}
+                      title={m.variantLabel}
+                      price={landedFrom.has(m.key) ? `${landedFrom.get(m.key)}` : "utsolgt"}
+                    />
+                  ))}
+                </div>
+              )}
               {cheaper && (
                 <button
                   type="button"
-                  onClick={() => { setPlastic(cheaper.key); setEdition(null); }}
+                  onClick={() => pick(cheaper.key, null)}
                   className="self-start text-left text-sm text-dd-rust underline decoration-dotted underline-offset-2"
                 >
                   Billigere i {cheaper.label}: fra {cheaper.total} kr
                 </button>
               )}
-              {editions.length > 0 && (
-                <div className="flex flex-wrap gap-2 pt-1" role="group" aria-label="Velg utgave">
-                  <button type="button" aria-pressed={edition === null} onClick={() => setEdition(null)} className={`rounded-full px-3 py-1.5 text-sm font-semibold ${edition === null ? "bg-dd-ink text-dd-paper" : "bg-dd-paper"}`}>Alle utgaver</button>
+              {/* Editions only once a family is chosen, on one scrolling line:
+                  on "Billigst" they would push the price below the fold. */}
+              {family !== null && editions.length > 0 && (
+                <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1 pt-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0" role="group" aria-label="Velg utgave">
+                  <button type="button" aria-pressed={edition === null} onClick={() => setEdition(null)} className={`shrink-0 rounded-full px-3 py-1.5 text-sm font-semibold ${edition === null ? "bg-dd-ink text-dd-paper" : "bg-dd-paper"}`}>Alle utgaver</button>
                   {editions.map((ed) => (
-                    <button key={ed} type="button" aria-pressed={edition === ed} onClick={() => setEdition(ed)} className={`rounded-full px-3 py-1.5 text-sm font-semibold ${edition === ed ? "bg-dd-ink text-dd-paper" : "bg-dd-paper"}`}>{ed}</button>
+                    <button key={ed} type="button" aria-pressed={edition === ed} onClick={() => setEdition(ed)} className={`shrink-0 rounded-full px-3 py-1.5 text-sm font-semibold ${edition === ed ? "bg-dd-ink text-dd-paper" : "bg-dd-paper"}`}>{ed}</button>
                   ))}
                 </div>
               )}
@@ -341,7 +405,7 @@ export function DiscBuy({
               <span className="label-caps text-dd-rust">Ikke på lager nå</span>
               <p className="mt-2 text-[15px] leading-relaxed text-dd-ink-2">
                 {rows.length > 0
-                  ? `Ingen av butikkene har ${disc.name}${plastic ? ` i ${plasticName}` : ""} på lager i dag. Legg inn et varsel under, så sier vi fra når den kommer inn.`
+                  ? `Ingen av butikkene har ${disc.name}${family && plasticName ? ` i ${plasticName}` : ""} på lager i dag. Legg inn et varsel under, så sier vi fra når den kommer inn.`
                   : `Vi har ikke funnet ${disc.name} hos noen av butikkene ennå. Legg inn et varsel, så sier vi fra.`}
               </p>
             </section>

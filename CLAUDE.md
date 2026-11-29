@@ -148,6 +148,13 @@ Shipped page by page, so below the header most pages still use the old look
   is what keeps it on the disc at every viewport. The season is passed down
   from app/page.tsx (server) — never computed in a client component, which
   would re-decide it from the visitor's clock.
+- Plastic on the disc page (Tobba, 2026-11-29, option A): two steps, family
+  then variant (K1 -> Glow/Soft/Grind …), split by VARIANT_WORDS in
+  lib/plastic.ts (checked against all 266 live plastic strings). The page
+  opens on "Billigst", and the best-price card and every row name the
+  plastic. A chip's number is the cheapest LANDED price for that plastic,
+  never a count — "K3 fra 150 kr · 3" was read as nonsense and the count
+  went.
 - Names: "Hot Drops" and "Siste drops" are gone — users couldn't tell them
   apart. Special editions become a badge instead.
 

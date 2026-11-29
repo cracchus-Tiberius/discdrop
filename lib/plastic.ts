@@ -81,10 +81,86 @@ export function groupPlastics(entries: Entry[]): PlasticGroup[] {
  * page came to headline a DX Valkyrie at 125 kr against Star and Champion
  * listings elsewhere — it reproduces the very comparison this grouping exists
  * to stop. Widest coverage gives the most honest comparison the data supports.
+ *
+ * Not used by the disc page since 2026-11-29: it now opens on "Billigst"
+ * (Tobba's option A), and the Valkyrie problem is handled by naming the
+ * plastic on the best-price card and every row instead. Kept for the day a
+ * page needs a single representative plastic again.
  */
 export function defaultPlasticKey(groups: PlasticGroup[]): string | null {
   const stocked = groups.filter((g) => g.storeCount > 0);
   const pool = stocked.length ? stocked : groups;
   if (!pool.length) return null;
   return [...pool].sort((a, b) => b.storeCount - a.storeCount || a.minPrice - b.minPrice)[0].key;
+}
+
+/**
+ * Words that make a plastic a VARIANT of a base plastic rather than a plastic
+ * of its own: effects (glow, swirl, metal flake, halo …), feel (soft, hard,
+ * firm …) and edition lines (tour series, cosmic, prism …). Compared on the
+ * word lowercased with everything but letters and digits stripped, so
+ * "I-Dye" is "idye" and "Glo" is "glo".
+ *
+ * Built against all 266 plastic strings in the live data (2026-11-29). A word
+ * goes in only if every plastic it appears in is still the same base plastic
+ * without it: "K1 Soft Glow" is K1, "Cosmic Neutron" is Neutron, "Proto Glow
+ * Halo Star" is Star. Base names stay out even when they read like effects
+ * ("Jawbreaker", "Lucid", "Moonshine" alone is its own line) — a plastic made
+ * only of these words keeps its own name, so "Metal Flake", "Color Glow" and
+ * "Tour Series" are never cut down to nothing.
+ */
+const VARIANT_WORDS = new Set([
+  "glow", "glo", "lumen", "soft", "hard", "firm", "medium", "ultra",
+  "swirl", "swirly", "grind", "metal", "flake", "metallic", "burst", "halo",
+  "color", "colorshift", "moonshine", "moondust", "sparkle", "glimmer",
+  "shimmer", "chameleon", "ice", "air", "flx", "big", "lite", "uv", "idye",
+  "cosmic", "prism", "particle", "proto", "nebula", "horizon", "tour",
+  "series", "recycled", "echo", "orbit", "r2",
+]);
+
+const wordKey = (w: string) => w.toLowerCase().replace(/[^a-z0-9]/g, "");
+
+/**
+ * "K1 Soft Glow" -> { family: "K1", variant: "Soft Glow" }. A plain base
+ * plastic, or one made only of variant words, is its own family with no
+ * variant: "K1" -> { family: "K1", variant: null }.
+ */
+export function splitPlastic(label: string): { family: string; variant: string | null } {
+  const words = label.trim().split(/\s+/);
+  const base = words.filter((w) => !VARIANT_WORDS.has(wordKey(w)));
+  const variant = words.filter((w) => VARIANT_WORDS.has(wordKey(w)));
+  if (!base.length || !variant.length) return { family: label.trim(), variant: null };
+  return { family: base.join(" "), variant: variant.join(" ") };
+}
+
+export type PlasticFamily = {
+  key: string;
+  /** The family's name as the most-stocked of its plastics spells it. */
+  label: string;
+  /** Its plastics; the base plastic itself has variantLabel "Vanlig". */
+  members: (PlasticGroup & { variantLabel: string })[];
+};
+
+/**
+ * Groups plastics into families (K1 with K1 Glow, K1 Soft …), in first-seen
+ * order. Two choices instead of eleven: the family decides price and feel,
+ * the variant is fine-tuning (Tobba, 2026-11-29, option A on the canvas).
+ */
+export function groupFamilies(groups: PlasticGroup[]): PlasticFamily[] {
+  const families = new Map<string, PlasticFamily>();
+  for (const g of groups) {
+    const { family, variant } = splitPlastic(g.label);
+    const key = plasticKey(family);
+    let f = families.get(key);
+    if (!f) {
+      f = { key, label: family, members: [] };
+      families.set(key, f);
+    }
+    f.members.push({ ...g, variantLabel: variant ?? "Vanlig" });
+  }
+  for (const f of families.values()) {
+    const top = [...f.members].sort((a, b) => b.storeCount - a.storeCount)[0];
+    f.label = splitPlastic(top.label).family;
+  }
+  return [...families.values()];
 }
