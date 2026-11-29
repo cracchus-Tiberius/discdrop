@@ -1,0 +1,50 @@
+# Cuts disc photos out of their white backgrounds (scripts/build-disc-cutouts.js)
+# and commits the cutouts, data/disc-cutouts.json and the review sheets back to
+# the branch it ran on. Runs on a PR that changes the script, or by hand
+# (workflow_dispatch; tick "all" to redo every disc, otherwise only discs that
+# have no cutout yet). Runs on a GitHub runner because the stores' image hosts
+# are not reachable from every network.
+name: Disc cutouts
+
+on:
+  workflow_dispatch:
+    inputs:
+      all:
+        description: Redo every disc, not just the ones without a cutout
+        type: boolean
+        default: false
+  pull_request:
+    paths:
+      - scripts/build-disc-cutouts.js
+      - .github/workflows/disc-cutouts.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: disc-cutouts-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  cut:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      # ubuntu-24.04 runner images no longer ship ImageMagick.
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick fonts-dejavu-core
+        timeout-minutes: 6
+      - run: node scripts/build-disc-cutouts.js ${{ inputs.all && '--all' || '' }}
+      - name: Commit the cutouts to this branch
+        run: |
+          git config user.name "DiscDrop Bot"
+          git config user.email "bot@discdrop.net"
+          git add public/images/discs-cut data/disc-cutouts.json design-review/
+          git diff --staged --quiet || git commit -m "chore(images): disc cutouts"
+          git pull --rebase --autostash
+          git push

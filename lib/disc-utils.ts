@@ -4,6 +4,7 @@ import {
 } from "@/data/discs.js";
 import scrapedPrices from "@/data/scraped-prices.json";
 import discImages from "@/data/disc-images.json";
+import discCutouts from "@/data/disc-cutouts.json";
 import topSellers from "@/data/top-sellers.json";
 
 export type Disc = (typeof discs)[number];
@@ -261,6 +262,9 @@ const BLANK_IMAGE_PATTERN = /\bblank\b/i;
 
 /**
  * Resolves the best available image for a disc using this priority:
+ * 0. the cut-out photo (public/images/discs-cut/, listed in
+ *    data/disc-cutouts.json) — the disc alone, transparent around it, built
+ *    by scripts/build-disc-cutouts.js only from photos that pass its checks
  * 1. disc.image from discs.js
  * 2. disc-images.json (Infinite Discs enrichment)
  * 3. image from scraped-prices.json (Norwegian store scrape) — preferring a
@@ -268,6 +272,7 @@ const BLANK_IMAGE_PATTERN = /\bblank\b/i;
  * 4. /disc-placeholder.svg
  */
 export function getDiscImage(disc: Disc): string {
+  if ((discCutouts as Record<string, string>)[disc.id]) return `/images/discs-cut/${disc.id}.webp`;
   if ("image" in disc && disc.image) return disc.image as string;
   const enriched = (discImages as Record<string, string>)[disc.id];
   if (enriched) return enriched;
