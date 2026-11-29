@@ -44,14 +44,14 @@ function DiscCard({ disc }: { disc: RelatableDisc }) {
   return (
     <Link
       href={`/disc/${disc.id}/`}
-      className="flex flex-col rounded-2xl border-2 border-[#101C14] bg-white p-4 transition-transform duration-150 hover:-translate-x-1 hover:-translate-y-1 hover:shadow-[5px_5px_0_#B8E04A]"
+      className="flex flex-col rounded-3xl bg-white p-4 transition-transform duration-150"
     >
-      <span className="text-xs font-semibold text-[#101C1488]">{disc.brand}</span>
-      <span className="mt-0.5 font-extrabold leading-tight text-[#101C14]">{disc.name}</span>
-      <span className="mt-2 text-xs font-semibold text-[#101C1488]">
+      <span className="text-xs font-semibold text-[#231C1688]">{disc.brand}</span>
+      <span className="mt-0.5 font-bold leading-tight text-dd-ink">{disc.name}</span>
+      <span className="mt-2 text-xs font-semibold text-[#231C1688]">
         {TYPE_LABEL[disc.type] ?? disc.type} · {flightLine(disc.flight)}
       </span>
-      <span className="mt-2 text-sm font-bold text-[#2D6A4F]">
+      <span className="mt-2 text-sm font-bold text-dd-drop">
         {price != null ? `fra kr ${Math.round(price)}` : "Ingen priser nå"}
       </span>
     </Link>
@@ -62,7 +62,7 @@ function Group({ heading, items }: { heading: string; items: RelatableDisc[] }) 
   if (items.length === 0) return null;
   return (
     <section className="mt-10">
-      <h2 className="mb-4 text-xl font-extrabold tracking-tight text-[#101C14]">{heading}</h2>
+      <h2 className="mb-4 text-xl font-bold tracking-tight text-dd-ink">{heading}</h2>
       <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
         {items.map((d) => (
           <DiscCard key={d.id} disc={d} />

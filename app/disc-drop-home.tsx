@@ -57,7 +57,7 @@ function Badge({ tag }: { tag: string }) {
   const s = BADGE_STYLES[tag];
   return (
     <span
-      className="inline-flex w-fit -rotate-2 items-center rounded-lg px-2.5 py-1 text-[11px] font-extrabold tracking-wide shadow-[2px_2px_0_#101C14]"
+      className="inline-flex w-fit items-center rounded-full px-2.5 py-1 text-[11px] font-bold tracking-wide"
       style={{ background: s?.bg ?? "#E5E7EB", color: s?.text ?? "#374151" }}
     >
       {s?.label ?? tag.toUpperCase()}
@@ -298,13 +298,13 @@ function HotDrops() {
   const rows = useMemo(() => buildHotDropRows(), []);
 
   return (
-    <section id="hot-drops" className="w-full border-y-2 border-[#101C14] bg-[#FFFDF6] px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
+    <section id="hot-drops" className="w-full border-y border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 flex items-baseline justify-between">
-          <h2 className="text-2xl font-extrabold tracking-tight text-[#101C14] md:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
             Hot Drops
           </h2>
-          <Link href="/nytt" className="text-sm font-bold text-[#101C14] underline decoration-[#B8E04A] decoration-2 underline-offset-4">
+          <Link href="/nytt" className="text-sm font-bold text-dd-rust hover:underline underline-offset-4">
             Se alle drops →
           </Link>
         </div>
@@ -313,32 +313,32 @@ function HotDrops() {
             <Link
               key={row.id}
               href={`/disc/${row.id}`}
-              className="flex flex-col gap-3 rounded-2xl border-2 border-[#101C14] bg-white p-4 shadow-[4px_4px_0_#B8E04A] transition-transform duration-150 ease-out hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[7px_7px_0_#B8E04A]"
+              className="flex flex-col gap-3 rounded-3xl bg-white p-4 transition-transform duration-150 ease-out"
             >
               <div className="flex items-start justify-between gap-2">
                 <Badge tag={row.badge} />
-                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-[#F1EFE6]">
+                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-dd-dune">
                   <DiscImage src={row.image ?? ""} name={row.name} brand={row.brand} type={row.type} fit="cover" />
                 </div>
               </div>
 
               <div>
-                <h3 className="text-lg font-extrabold leading-tight text-[#101C14]">
+                <h3 className="text-lg font-bold leading-tight text-dd-ink">
                   {row.name}
                 </h3>
-                <p className="text-sm text-[#101C1499]">
+                <p className="text-sm text-[#231C1699]">
                   {row.brand}{row.edition ? ` · ${row.edition}` : ""}
                 </p>
               </div>
 
               <FlightBoxes flight={row.flight} labels="full" size="lg" />
 
-              <div className="mt-auto flex items-center justify-between gap-3 border-t-2 border-[#F1EFE6] pt-3">
+              <div className="mt-auto flex items-center justify-between gap-3 border-t border-dd-dune pt-3">
                 <div>
-                  <p className="text-xl font-extrabold text-[#101C14]">
+                  <p className="text-xl font-bold text-dd-ink">
                     {row.price != null ? `${row.price},-` : "—"}
                   </p>
-                  <p className="text-[11px] text-[#101C1499]">inkl. frakt · {row.storeCount} {storesLabel(row.storeCount)}</p>
+                  <p className="text-[11px] text-[#231C1699]">inkl. frakt · {row.storeCount} {storesLabel(row.storeCount)}</p>
                 </div>
                 <span className="dd-cta px-4 py-2 text-sm">Se disk →</span>
               </div>
@@ -355,13 +355,13 @@ function LatestDrops() {
   if (rows.length === 0) return null;
 
   return (
-    <section id="latest-drops" className="w-full border-b-2 border-[#101C14] bg-[#FFFDF6] px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
+    <section id="latest-drops" className="w-full border-b border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-8 flex items-baseline justify-between">
-          <h2 className="text-2xl font-extrabold tracking-tight text-[#101C14] md:text-3xl">
+          <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
             Siste drops
           </h2>
-          <Link href="/browse" className="text-sm font-bold text-[#101C14] underline decoration-[#B8E04A] decoration-2 underline-offset-4">
+          <Link href="/browse" className="text-sm font-bold text-dd-rust hover:underline underline-offset-4">
             Se alle disker →
           </Link>
         </div>
@@ -370,34 +370,34 @@ function LatestDrops() {
             <Link
               key={row.id}
               href={`/disc/${row.id}`}
-              className="flex flex-col gap-3 rounded-2xl border-2 border-[#101C14] bg-white p-4 shadow-[4px_4px_0_#101C14] transition-transform duration-150 ease-out hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[7px_7px_0_#101C14]"
+              className="flex flex-col gap-3 rounded-3xl bg-white p-4 transition-transform duration-150 ease-out"
             >
               <div className="flex items-start justify-between gap-2">
-                <span className="dd-sticker -rotate-2 text-[11px]" style={{ background: "#B8E04A", color: "#101C14" }}>
+                <span className="dd-sticker text-[11px]" style={{ background: "#F26A1B", color: "#231C16" }}>
                   NYTT
                 </span>
-                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-[#F1EFE6]">
+                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-dd-dune">
                   <DiscImage src={row.image ?? ""} name={row.name} brand={row.brand} type={row.type} fit="cover" />
                 </div>
               </div>
 
               <div>
-                <h3 className="text-lg font-extrabold leading-tight text-[#101C14]">
+                <h3 className="text-lg font-bold leading-tight text-dd-ink">
                   {row.name}
                 </h3>
-                <p className="text-sm text-[#101C1499]">
+                <p className="text-sm text-[#231C1699]">
                   {row.brand}{row.plastic ? ` · ${row.plastic}` : ""}
                 </p>
               </div>
 
               <FlightBoxes flight={row.flight} labels="full" size="lg" />
 
-              <div className="mt-auto flex items-center justify-between gap-3 border-t-2 border-[#F1EFE6] pt-3">
+              <div className="mt-auto flex items-center justify-between gap-3 border-t border-dd-dune pt-3">
                 <div>
-                  <p className="text-xl font-extrabold text-[#101C14]">
+                  <p className="text-xl font-bold text-dd-ink">
                     {row.price},-
                   </p>
-                  <p className="text-[11px] text-[#101C1499]"><RelativeTime iso={row.firstSeen} /></p>
+                  <p className="text-[11px] text-[#231C1699]"><RelativeTime iso={row.firstSeen} /></p>
                 </div>
                 <span className="dd-cta px-4 py-2 text-sm">Se disk →</span>
               </div>
@@ -418,40 +418,40 @@ function PriceDropCard({ row }: { row: ReturnType<typeof getPriceDropRows>[numbe
   return (
     <Link
       href={`/disc/${row.discId}`}
-      className="flex flex-col gap-3 rounded-2xl border-2 border-[#101C14] bg-white p-4 shadow-[4px_4px_0_#B8E04A] transition-transform duration-150 ease-out hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[7px_7px_0_#B8E04A]"
+      className="flex flex-col gap-3 rounded-3xl bg-white p-4 transition-transform duration-150 ease-out"
     >
       <div className="flex items-start justify-between gap-2">
         <div className="flex flex-wrap items-center gap-1.5">
-          <span className="inline-flex w-fit -rotate-2 items-center rounded-[10px] bg-[#B8E04A] px-[11px] py-[5px] text-[15px] font-extrabold text-[#101C14] shadow-[2px_2px_0_#101C14]">
+          <span className="inline-flex w-fit items-center rounded-full bg-dd-flame px-[11px] py-[5px] text-[15px] font-bold text-dd-ink">
             −{Math.abs(row.pct)} %
           </span>
           {row.bucket === "today" && (
-            <span className="inline-flex w-fit items-center rounded-[10px] bg-[#101C14] px-[9px] py-1 text-[11px] font-extrabold tracking-[0.06em] text-[#B8E04A]">
+            <span className="inline-flex w-fit items-center rounded-[10px] bg-dd-ink px-[9px] py-1 text-[11px] font-bold tracking-[0.06em] text-dd-flame">
               I DAG
             </span>
           )}
         </div>
-        <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-[#F1EFE6]">
+        <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl bg-dd-dune">
           <DiscImage src={row.image ?? ""} name={row.name} brand={row.brand} type={row.type} fit="cover" />
         </div>
       </div>
 
       <div>
-        <h3 className="text-lg font-extrabold leading-tight text-[#101C14]">{row.name}</h3>
-        <p className="text-sm text-[#101C1499]">
+        <h3 className="text-lg font-bold leading-tight text-dd-ink">{row.name}</h3>
+        <p className="text-sm text-[#231C1699]">
           {row.brand}{row.plastic ? ` · ${row.plastic}` : ""}
         </p>
       </div>
 
       <PriceSparkline history={row.history} />
 
-      <div className="mt-auto flex items-center justify-between gap-3 border-t-2 border-[#F1EFE6] pt-3">
+      <div className="mt-auto flex items-center justify-between gap-3 border-t border-dd-dune pt-3">
         <div>
           <div className="flex items-baseline gap-2">
-            <span className="text-sm text-[#101C1477] line-through">{row.oldPrice} kr</span>
-            <span className="text-xl font-extrabold text-[#101C14]">{row.newPrice},-</span>
+            <span className="text-sm text-[#231C1677] line-through">{row.oldPrice} kr</span>
+            <span className="text-xl font-bold text-dd-ink">{row.newPrice},-</span>
           </div>
-          <p className="text-[11px] text-[#101C1499]">inkl. frakt · {row.storeName}</p>
+          <p className="text-[11px] text-[#231C1699]">inkl. frakt · {row.storeName}</p>
         </div>
         <span className="dd-cta px-4 py-2 text-sm">Se disk →</span>
       </div>
@@ -474,11 +474,11 @@ function PriceDrops() {
   if (!hasPriceDropsData || rows.length === 0) return null;
 
   return (
-    <section id="prisfall" className="w-full border-b-2 border-[#101C14] bg-[#FFFDF6] px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
+    <section id="prisfall" className="w-full border-b border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16" style={{ scrollMarginTop: "72px" }}>
       <div className="mx-auto max-w-6xl">
         <div className="mb-8">
-          <h2 className="text-2xl font-extrabold tracking-tight text-[#101C14] md:text-3xl">Prisfall</h2>
-          <p className="mt-2 text-base text-[#101C1499]">Største priskutt vi har fanget opp denne uka — totalpris med frakt.</p>
+          <h2 className="text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">Prisfall</h2>
+          <p className="mt-2 text-base text-[#231C1699]">Største priskutt vi har fanget opp denne uka — totalpris med frakt.</p>
         </div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -487,7 +487,7 @@ function PriceDrops() {
           ))}
         </div>
 
-        <Link href="/prisfall" className="mt-6 flex min-h-[44px] items-center justify-center text-sm font-bold text-[#101C14] underline decoration-[#B8E04A] decoration-2 underline-offset-4">
+        <Link href="/prisfall" className="mt-6 flex min-h-[44px] items-center justify-center text-sm font-bold text-dd-rust hover:underline underline-offset-4">
           Se alle prisfall →
         </Link>
       </div>
@@ -500,7 +500,7 @@ function WhyDiscDrop() {
   const props = [
     {
       icon: (
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#101C14" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#231C16" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
           <circle cx="11" cy="11" r="8" />
           <line x1="21" y1="21" x2="16.65" y2="16.65" />
           <line x1="8" y1="11" x2="14" y2="11" />
@@ -512,7 +512,7 @@ function WhyDiscDrop() {
     },
     {
       icon: (
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#101C14" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#231C16" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
           <rect x="2" y="5" width="20" height="14" rx="2" />
           <line x1="2" y1="10" x2="22" y2="10" />
           <line x1="7" y1="15" x2="7.01" y2="15" />
@@ -524,7 +524,7 @@ function WhyDiscDrop() {
     },
     {
       icon: (
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#101C14" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#231C16" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
           <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
           <path d="M13.73 21a2 2 0 0 1-3.46 0" />
         </svg>
@@ -537,23 +537,23 @@ function WhyDiscDrop() {
   return (
     <section className="w-full px-5 py-14 md:px-10 md:py-16">
       <div className="mx-auto max-w-6xl">
-        <h2 className="mb-2 text-2xl font-extrabold tracking-tight text-[#101C14] md:text-3xl">
+        <h2 className="mb-2 text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
           Hvorfor DiscDrop?
         </h2>
-        <p className="mb-10 text-[#101C1499]">
+        <p className="mb-10 text-[#231C1699]">
           Vi gjør det enkelt å finne riktig disk til riktig pris.
         </p>
         <div className="grid gap-8 sm:grid-cols-3">
           {props.map(({ icon, heading, text }) => (
-            <div key={heading} className="flex flex-col gap-3 rounded-2xl border-2 border-[#101C14] bg-white p-5 shadow-[3px_3px_0_#B8E04A]">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#F1EFE6]">
+            <div key={heading} className="flex flex-col gap-3 rounded-3xl bg-white p-5">
+              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-dd-dune">
                 {icon}
               </div>
               <div>
-                <h3 className="mb-1 text-base font-extrabold text-[#101C14]">
+                <h3 className="mb-1 text-base font-bold text-dd-ink">
                   {heading}
                 </h3>
-                <p className="text-sm leading-relaxed text-[#101C1499]">{text}</p>
+                <p className="text-sm leading-relaxed text-[#231C1699]">{text}</p>
               </div>
             </div>
           ))}
@@ -573,14 +573,17 @@ function PopularDiscs() {
   ).filter(Boolean) as Disc[];
 
   return (
-    <section className="w-full border-t-2 border-[#101C14] bg-[#FFFDF6] px-5 py-14 md:px-10 md:py-16">
+    <section className="w-full border-t border-dd-line bg-dd-sand px-5 py-14 md:px-10 md:py-16">
       <div className="mx-auto max-w-6xl">
-        <h2 className="mb-2 text-2xl font-extrabold tracking-tight text-[#101C14] md:text-3xl">
+        <h2 className="mb-2 text-2xl font-bold tracking-tight text-dd-ink md:text-3xl">
           Populære disker
         </h2>
-        <p className="mb-8 text-[#101C1499]">
+        <p className="mb-8 text-[#231C1699]">
           {popularSource === "norsk"
-            ? `Mest solgt akkurat nå, ut fra bestselgerlistene til ${popularStoreCount} av butikkene vi sammenligner.`
+            ? // "akkurat nå" would overpromise: the stores' bestseller orders
+              // count sales over a product's life, and we see the order only,
+              // never the numbers. See scripts/lib/norsk-topp.js.
+              `De mest solgte diskene hos ${popularStoreCount} av butikkene vi sammenligner, ut fra butikkenes egne bestselgerlister.`
             : "Velkjente klassikere å starte søket med."}
         </p>
 
@@ -592,10 +595,10 @@ function PopularDiscs() {
               <Link
                 key={d.id}
                 href={`/disc/${d.id}`}
-                className="min-w-[130px] shrink-0 rounded-xl border-2 border-[#101C14] bg-white p-3 transition-transform duration-150 hover:-translate-y-0.5 hover:-translate-x-0.5 hover:shadow-[3px_3px_0_#B8E04A] sm:min-w-0"
+                className="min-w-[130px] shrink-0 rounded-2xl bg-white p-3 transition-transform duration-150 sm:min-w-0"
               >
                 <div
-                  className="mb-2 overflow-hidden rounded-lg bg-[#F1EFE6]"
+                  className="mb-2 overflow-hidden rounded-lg bg-dd-dune"
                   style={{ height: 70 }}
                 >
                   <DiscImage
@@ -606,11 +609,11 @@ function PopularDiscs() {
                     fit="cover"
                   />
                 </div>
-                <h3 className="text-sm font-extrabold leading-tight text-[#101C14]">
+                <h3 className="text-sm font-bold leading-tight text-dd-ink">
                   {d.name}
                 </h3>
-                <p className="text-[11px] text-[#101C1499]">{d.brand}</p>
-                <p className="mt-1 text-base font-extrabold text-[#101C14]">
+                <p className="text-[11px] text-[#231C1699]">{d.brand}</p>
+                <p className="mt-1 text-base font-bold text-dd-ink">
                   {price != null ? `${price} kr` : "—"}
                 </p>
               </Link>
@@ -645,7 +648,7 @@ export function DiscDropHome({ season }: { season: Season }) {
   };
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-sand">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}

@@ -130,7 +130,7 @@ function BestCard({ best, plasticName, storeCount, lastUpdated, pickupFallback }
         href={best.url}
         target="_blank"
         rel="noopener"
-        className="flex h-[54px] items-center justify-center gap-2 rounded-2xl bg-dd-flame text-base font-bold text-dd-ink transition-transform hover:-translate-y-px"
+        className="flex h-[54px] items-center justify-center gap-2 rounded-2xl bg-dd-flame text-base font-bold text-dd-ink transition-transform"
       >
         Kjøp hos {best.storeName} <Arrow />
       </a>

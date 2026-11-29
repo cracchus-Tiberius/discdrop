@@ -13,27 +13,26 @@ const bricolage = localFont({
   variable: "--font-bricolage",
   weight: "200 800",
   display: "swap",
+  // No longer the site font (2026-11-29); kept until nothing references it.
+  preload: false,
 });
 
 // The new design system's two faces (see "Design System" in CLAUDE.md).
 // Same doctrine as Bricolage: self-hosted variable woff2 from @fontsource-
 // variable/* 5.3.0, latin subset (U+0000-00FF covers æøå), OFL beside them.
-// preload: false while no page uses them yet — a browser only fetches a
-// font-face something actually renders in, so they cost nothing until a page
-// switches over. Flip to preload once the header uses them on every page.
+// The site fonts on every page since 2026-11-29 (--font-sans and
+// --font-heading in globals.css point at them), so they preload.
 const familjen = localFont({
   src: "./fonts/familjen-grotesk-latin-wght-normal.woff2",
   variable: "--font-familjen",
   weight: "400 700",
   display: "swap",
-  preload: false,
 });
 const instrument = localFont({
   src: "./fonts/instrument-sans-latin-wght-normal.woff2",
   variable: "--font-instrument",
   weight: "400 700",
   display: "swap",
-  preload: false,
 });
 
 export const metadata: Metadata = {
