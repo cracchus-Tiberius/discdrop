@@ -56,6 +56,14 @@ const SIZE = 512;
 const MAX_CANDIDATES = 8;
 const CONCURRENCY = 6;
 const BLANK_IMAGE_PATTERN = /\bblank\b/i;
+// Stores whose photos carry something printed over the disc, so they are
+// never used for a cutout (found in the first full run, 2026-11-29):
+// Rocketdiscs stamps "© Rocket Disc" across every stock photo (Shogun, Guard,
+// Heist), and Krokhol's carry a coloured speed/glide/turn/fade badge on the
+// disc itself (Hypercane, Tsunami, Älva). On the disc alone, with nothing
+// around it, both look like part of the disc.
+const OVERLAID_IMAGE_HOSTS = ['rocketdiscs.com', 'krokholdgs.no'];
+const isOverlaid = (url) => !url.startsWith('/') && OVERLAID_IMAGE_HOSTS.some((h) => new URL(url).host.endsWith(h));
 
 async function im(args) {
   const { stdout } = await run('convert', args, { maxBuffer: 1 << 24 });
@@ -72,7 +80,7 @@ function candidatesFor(disc, images, prices) {
     .map((e) => e.image)
     .filter(Boolean);
   urls.push(...scraped.filter((u) => !BLANK_IMAGE_PATTERN.test(u)), ...scraped.filter((u) => BLANK_IMAGE_PATTERN.test(u)));
-  return [...new Set(urls)].slice(0, MAX_CANDIDATES);
+  return [...new Set(urls)].filter((u) => !isOverlaid(u)).slice(0, MAX_CANDIDATES);
 }
 
 async function fetchTo(url, file) {
