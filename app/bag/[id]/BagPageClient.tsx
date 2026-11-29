@@ -75,30 +75,6 @@ const THROWING_LABELS: Record<WizardAnswers["throwingStyle"], string> = {
   both: "Begge hender",
 };
 
-const BAG_GEAR = [
-  {
-    name: "GRIP EQ BX3",
-    brand: "GRIP Equipment",
-    desc: "15L ryggsekkbag for seriøse spillere. Plass til 18+ disker med ergonomisk bæresystem.",
-    price: "kr 1 099",
-    url: "#",
-  },
-  {
-    name: "Terrex Swift R3",
-    brand: "Adidas",
-    desc: "Tursko med utmerket grep på vått gress og mykt underlag. Gjør underverker på duggrøte morgener.",
-    price: "kr 1 299",
-    url: "#",
-  },
-  {
-    name: "Bag Wax",
-    brand: "GRIP EQ",
-    desc: "Gripforsterker for alle forhold. En liten puck som holder grepskonsiistensen stabil uansett vær.",
-    price: "kr 149",
-    url: "#",
-  },
-];
-
 // ── Reason tooltip ──────────────────────────────────────────────────────────
 
 function ReasonTooltip({ reason }: { reason: string }) {
@@ -625,49 +601,6 @@ export function BagPageClient() {
           </section>
         )}
 
-        {/* ── Equipment upsell ── */}
-        <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">
-          <div className="mx-auto max-w-6xl">
-            <div className="mb-1 flex items-center gap-3">
-              <h2 className="font-display text-[28px] font-bold tracking-[-0.04em] text-dd-ink">
-                Nå trenger du noe å bære det i
-              </h2>
-            </div>
-            <p className="mb-2 text-xs text-dd-muted">
-              Affiliatelenker — oppdater hrefs når live
-            </p>
-            <p className="mb-8 text-sm text-dd-muted">
-              Et godt bagoppsett holder diskene organisert og spillet ditt skarpt på banen.
-            </p>
-            <div className="grid gap-4 sm:grid-cols-3">
-              {BAG_GEAR.map((gear) => (
-                <a
-                  key={gear.name}
-                  href={gear.url}
-                  target="_blank"
-                  rel="noopener"
-                  className="flex flex-col rounded-3xl bg-dd-paper p-5 transition-all"
-                >
-                  <div className="mb-2 flex items-start justify-between gap-2">
-                    <div>
-                      <h3 className="font-display text-[17px] font-bold tracking-[-0.03em] text-dd-ink">
-                        {gear.name}
-                      </h3>
-                      <p className="text-xs text-dd-muted">{gear.brand}</p>
-                    </div>
-                    <span className="shrink-0 text-base font-semibold text-dd-ink">
-                      {gear.price}
-                    </span>
-                  </div>
-                  <p className="mt-1 text-sm leading-relaxed text-dd-muted">{gear.desc}</p>
-                  <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-dd-ink">
-                    Se tilbud →
-                  </span>
-                </a>
-              ))}
-            </div>
-          </div>
-        </section>
       </main>
 
       <SiteFooter />
