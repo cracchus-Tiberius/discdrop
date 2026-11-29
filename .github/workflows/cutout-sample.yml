@@ -1,0 +1,35 @@
+# Design review only: cuts a sample of disc photos out of their white
+# backgrounds (scripts/probes/cutout-sample.js) and commits the results to
+# design-review/ on the PR's own branch, so they can be looked at before the
+# cutout is used on the site. Runs on a PR that changes the script.
+name: Disc cutout sample
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - scripts/probes/cutout-sample.js
+      - .github/workflows/cutout-sample.yml
+
+permissions:
+  contents: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.head_ref || github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/probes/cutout-sample.js
+      - name: Commit the review files to this branch
+        run: |
+          git config user.name "DiscDrop Bot"
+          git config user.email "bot@discdrop.net"
+          git add design-review/
+          git diff --staged --quiet || git commit -m "chore(design-review): disc cutout sample"
+          git push
