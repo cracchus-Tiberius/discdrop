@@ -22,7 +22,7 @@ const TRAIL = trailPixels();
 
 /**
  * The homepage's top: one photo of the same hilltop basket dressed for the
- * season, a slow Ken Burns, the pixel trail behind the disc twinkling, and
+ * season, a slow Ken Burns, a pixel trail pulsing off the disc, and
  * the season's weather drifting across. Everything animated is CSS
  * (app/globals.css, "Seasonal hero"); prefers-reduced-motion stops it all.
  *
@@ -61,7 +61,7 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
             <span
               key={i}
               aria-hidden
-              className="dd-twinkle absolute"
+              className="dd-trail absolute"
               style={
                 {
                   left: `${p.x}%`,
@@ -69,6 +69,8 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
                   width: p.size,
                   height: p.size,
                   background: look.trail,
+                  boxShadow: `0 0 ${p.size}px ${look.trail}`,
+                  "--dd-o": p.opacity,
                   "--dd-d": `${p.duration}s`,
                   "--dd-delay": `${p.delay}s`,
                 } as CSSProperties
@@ -96,13 +98,27 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
             </span>
           ))}
         </div>
+
+        {/* Phones only: the text sits low, over trees and rock, so the bottom
+            of the photo is washed toward the text's opposite tone. */}
+        <div
+          aria-hidden
+          className="absolute inset-x-0 bottom-0 h-[62%] md:hidden"
+          style={{
+            background: onDarkSky
+              ? "linear-gradient(to top, rgba(18,22,44,0.55), rgba(18,22,44,0.3) 55%, transparent)"
+              : "linear-gradient(to top, rgba(255,250,243,0.6), rgba(255,250,243,0.35) 55%, transparent)",
+          }}
+        />
       </div>
 
       <SiteHeader overPhoto />
 
       {/* Left edge = the logo glyph's (header px-8 + pill padding 14px), so
           text, search and logo share one line on wide screens. */}
-      <div className="relative z-10 flex h-full flex-col px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
+      {/* On a phone the text stacks at the bottom, over the search: the crop
+          puts the disc right where a top-aligned headline would be. */}
+      <div className="relative z-10 flex h-full flex-col justify-end px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
         <div className={`flex flex-col gap-2 md:max-w-[min(46%,820px)] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
           <p className="label-caps md:text-sm">
             Priser fra {storeCount} {storesLabel(storeCount)}
@@ -119,7 +135,7 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
           </h1>
         </div>
 
-        <div className="mt-auto flex flex-col gap-2.5 md:mt-8 md:w-[clamp(480px,40vw,700px)]">
+        <div className="mt-4 flex flex-col gap-2.5 md:mt-8 md:w-[clamp(480px,40vw,700px)]">
           <SearchInput
             value={query}
             onChange={setQuery}

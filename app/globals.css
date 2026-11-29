@@ -268,13 +268,25 @@ body {
     transform: scale(1.07) translate(-1%, -0.6%);
   }
 }
-@keyframes ddTwinkle {
-  0%,
-  100% {
-    opacity: 0.15;
+/* The trail: each pixel lights at its spot, then drifts back along the
+   flight line and fades. Staggered from the disc outwards (lib/pikselvaer.ts),
+   so a pulse runs off the disc's trailing edge once per cycle. */
+@keyframes ddTrail {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.5);
   }
-  50% {
-    opacity: 1;
+  9% {
+    opacity: var(--dd-o, 1);
+    transform: translate(0, 0) scale(1);
+  }
+  48% {
+    opacity: 0;
+    transform: translate(-10px, -4px) scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-10px, -4px) scale(0.7);
   }
 }
 /* Weather: a full-height, zero-width column per particle, translated by its
@@ -321,9 +333,9 @@ body {
 .dd-kenburns {
   animation: ddKenBurns 22s ease-in-out infinite alternate;
 }
-.dd-twinkle {
-  opacity: 0.8;
-  animation: ddTwinkle var(--dd-d, 2s) ease-in-out var(--dd-delay, 0s) infinite;
+.dd-trail {
+  opacity: 0;
+  animation: ddTrail var(--dd-d, 2.6s) ease-out var(--dd-delay, 0s) infinite;
 }
 .dd-weather-col {
   position: absolute;
@@ -359,9 +371,12 @@ body {
    steady glow. */
 @media (prefers-reduced-motion: reduce) {
   .dd-kenburns,
-  .dd-twinkle,
+  .dd-trail,
   .dd-marquee {
     animation: none;
+  }
+  .dd-trail {
+    opacity: var(--dd-o, 1);
   }
   .dd-weather {
     display: none;

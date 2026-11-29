@@ -1,7 +1,8 @@
 // lib/pikselvaer.ts — the "pikselvær" on the seasonal hero: a few dozen
 // square CSS particles (pollen rising in summer and spring, leaves falling
-// in autumn, snow in winter) plus the twinkling pixel trail behind the disc
-// in the photo. Pure and deterministic: the same season always yields the
+// in autumn, snow in winter and at Christmas) plus the animated pixel trail
+// behind the disc. The photos carry no trail of their own since 2026-11-29:
+// the trail is drawn here, so it can move. Pure and deterministic: the same season always yields the
 // same particles, so the static build and the client's hydration render
 // agree to the byte. No canvas, no video, no extra request.
 
@@ -17,7 +18,7 @@ type WeatherConfig = {
 };
 
 export type SeasonLook = {
-  /** Colour of the twinkling trail behind the disc. */
+  /** Colour of the pixel trail behind the disc. */
   trail: string;
   weather: WeatherConfig;
   alt: string;
@@ -38,6 +39,11 @@ export const SEASON_LOOK: Record<Season, SeasonLook> = {
     trail: "#E6F2FF",
     weather: { motion: "fall", colors: ["#FFFFFF", "#DCEBFF"], count: 34, size: [3, 6], seconds: [10, 16], opacity: 0.95 },
     alt: "Snødekt diskgolfkurv på en kolle over et frossent vann med nordlys, med en disk på vei inn",
+  },
+  jul: {
+    trail: "#FFD88A",
+    weather: { motion: "fall", colors: ["#FFFFFF", "#FFF3DC"], count: 38, size: [3, 6], seconds: [10, 16], opacity: 0.95 },
+    alt: "Diskgolfkurv med nisselue og julelys på en snødekt kolle en julekveld, med nissen på sleden over himmelen og en disk på vei inn",
   },
   var: {
     trail: "#B9F06A",
@@ -64,9 +70,18 @@ export type TrailPixel = {
   x: number;
   y: number;
   size: number;
+  /** Brightest the pixel gets: full at the disc, fainter further out. */
+  opacity: number;
+  /** One cycle of the trail, the same for every pixel. */
   duration: number;
+  /** When in the cycle this pixel lights: the disc end first, the tail last. */
   delay: number;
 };
+
+/** Seconds for one pass of the trail, and the stagger between pixels. */
+export const TRAIL_CYCLE = 2.6;
+const TRAIL_STEP = 0.07;
+const TRAIL_COUNT = 14;
 
 /** Small LCG — deterministic, so SSR and hydration produce the same sky. */
 function rng(seed: number) {
@@ -96,20 +111,24 @@ export function weatherFor(season: Season): Particle[] {
 }
 
 /**
- * Ten pixels from the disc in the photo (60 % across, 35.5 % down) out to
- * the upper left, shrinking as they go. The same coordinates hold in all
- * four photos — they are one scene, re-dressed per season.
+ * Fourteen pixels from the disc's trailing rim in the photo (59 % across,
+ * 35.5 % down) out to the upper left, shrinking and fading as they go. They
+ * light one after another from the disc outwards and drift off as they fade,
+ * so the trail reads as shed by a disc in flight (app/globals.css,
+ * ddTrail). The same coordinates hold in every photo — it is one scene,
+ * re-dressed per season.
  */
 export function trailPixels(): TrailPixel[] {
   const rnd = rng(11);
-  return Array.from({ length: 10 }, (_, i) => {
-    const t = i / 9;
+  return Array.from({ length: TRAIL_COUNT }, (_, i) => {
+    const t = i / (TRAIL_COUNT - 1);
     return {
-      x: r1(lerp(60, 36, t)),
-      y: r1(lerp(35.5, 25.5, t) + (rnd() - 0.5) * 3),
-      size: Math.round(lerp(8, 3, t)),
-      duration: r1(lerp(1.6, 3, rnd())),
-      delay: r1(-rnd() * 3),
+      x: r1(lerp(59, 34, t)),
+      y: r1(lerp(35.5, 25, t) + (rnd() - 0.5) * 2.4),
+      size: Math.round(lerp(9, 3, t)),
+      opacity: Math.round(lerp(1, 0.45, t) * 100) / 100,
+      duration: TRAIL_CYCLE,
+      delay: Math.round(i * TRAIL_STEP * 100) / 100,
     };
   });
 }
