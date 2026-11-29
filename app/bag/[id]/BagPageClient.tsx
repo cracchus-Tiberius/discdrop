@@ -1,5 +1,6 @@
 "use client";
 
+import { discsLabel } from "@/lib/pluralize";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
@@ -107,18 +108,18 @@ function ReasonTooltip({ reason }: { reason: string }) {
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
-        className="flex h-5 w-5 items-center justify-center rounded-full bg-dd-dune text-xs text-[#231C1699] transition-colors hover:bg-dd-ink hover:text-dd-flame"
+        className="flex h-5 w-5 items-center justify-center rounded-full bg-dd-dune text-xs text-dd-muted transition-colors hover:bg-dd-ink hover:text-dd-flame"
         aria-label="Hvorfor denne disken"
       >
         ?
       </button>
       {open && (
-        <div className="absolute bottom-full left-1/2 z-10 mb-2 w-56 -translate-x-1/2 rounded-2xl bg-white p-3 shadow-lg">
+        <div className="absolute bottom-full left-1/2 z-10 mb-2 w-56 -translate-x-1/2 rounded-2xl bg-dd-paper p-3 shadow-lg">
           <p className="text-xs leading-relaxed text-dd-ink">{reason}</p>
           <button
             type="button"
             onClick={() => setOpen(false)}
-            className="absolute right-2 top-2 text-[#231C1677] hover:text-[#231C1699]"
+            className="absolute right-2 top-2 text-dd-muted hover:text-dd-muted"
             aria-label="Close"
           >
             ×
@@ -137,7 +138,7 @@ function DiscCard({ disc }: { disc: GeneratedDisc }) {
   const catalogTags = (catalogDisc?.tags as string[] | undefined) ?? [];
   const imageUrl = catalogDisc ? getDiscImage(catalogDisc) : "";
   const cardClassName =
-    "group relative flex flex-col rounded-2xl border-2 border-dd-line bg-white p-4 transition-all duration-200 ease-out hover:-translate-y-0.5";
+    "group relative flex flex-col rounded-3xl bg-dd-paper p-4 transition-colors duration-150 hover:bg-white";
 
   // The AI suggests discs by name/brand, not by browsing our actual catalog
   // — most match a real /disc/[slug] page, but occasionally it recommends
@@ -176,7 +177,7 @@ function DiscCardBody({
   return (
     <>
       {disc.quantity === 2 && (
-        <span className="absolute right-3 top-3 z-10 rounded-full bg-dd-ink px-2 py-0.5 text-[10px] font-semibold text-dd-flame">
+        <span className="absolute right-3 top-3 z-10 rounded-full bg-dd-dune px-2 py-0.5 text-[10px] font-bold text-dd-rust">
           ×2 rotasjon
         </span>
       )}
@@ -206,8 +207,8 @@ function DiscCardBody({
 
       <div className="flex items-start justify-between gap-2">
         <div>
-          <h3 className="text-base font-bold text-dd-ink">{disc.name}</h3>
-          <p className="text-xs text-[#231C1699]">{disc.brand}</p>
+          <h3 className="font-display text-[17px] font-bold tracking-[-0.03em] text-dd-ink">{disc.name}</h3>
+          <p className="text-xs text-dd-muted">{disc.brand}</p>
         </div>
         <div
           onClick={(e) => e.preventDefault()}
@@ -226,24 +227,24 @@ function DiscCardBody({
           { label: "FAD", value: f.fade },
         ].map(({ label, value }) => (
           <div key={label} className="rounded-lg bg-dd-dune px-1.5 py-1.5 text-center">
-            <div className="text-[9px] tracking-wider text-[#231C1688]">{label}</div>
+            <div className="text-[9px] tracking-wider text-dd-muted">{label}</div>
             <div className="text-sm font-semibold text-dd-ink">{value}</div>
           </div>
         ))}
       </div>
 
-      <div className="bg-dd-paper mt-3 flex items-center justify-between border-t pt-3">
+      <div className="mt-3 flex items-center justify-between border-t border-dd-line pt-3">
         {disc.priceNOK != null ? (
           <span className="text-lg font-bold text-dd-ink">
             {disc.priceNOK} kr
           </span>
         ) : (
-          <span className="text-sm text-[#231C1677]">—</span>
+          <span className="text-sm text-dd-muted">—</span>
         )}
         {inCatalog ? (
           <span className="text-xs text-dd-ink">Finn beste pris →</span>
         ) : (
-          <span className="text-xs text-[#231C1677]">Ikke i vårt utvalg</span>
+          <span className="text-xs text-dd-muted">Ikke i vårt utvalg</span>
         )}
       </div>
     </>
@@ -280,18 +281,18 @@ function FlightCoverageChart({ discs }: { discs: GeneratedDisc[] }) {
   }));
 
   return (
-    <section className="w-full bg-white px-4 py-12 sm:px-8">
+    <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">
       <div className="mx-auto max-w-6xl">
-        <h2 className="mb-1 text-2xl font-bold tracking-tight text-dd-ink">
+        <h2 className="mb-1 font-display text-[28px] font-bold tracking-[-0.04em] text-dd-ink">
           Flydekning
         </h2>
-        <p className="mb-6 text-sm text-[#231C1699]">
+        <p className="mb-6 text-sm text-dd-muted">
           Baggen din plottet etter hastighet og stabilitet. En godt avrundet bag dekker alle soner.
         </p>
 
         <div className="mb-4 flex flex-wrap gap-4">
           {CATEGORY_ORDER.map((cat) => (
-            <div key={cat} className="flex items-center gap-1.5 text-xs text-[#231C1699]">
+            <div key={cat} className="flex items-center gap-1.5 text-xs text-dd-muted">
               <span className="inline-block h-2.5 w-2.5 rounded-full" style={{ background: CATEGORY_COLORS[cat] }} />
               {CATEGORY_LABELS[cat]}
             </div>
@@ -360,8 +361,8 @@ function BagNotFound() {
     <div className="flex min-h-screen flex-col bg-dd-sand">
       <SiteHeader />
       <div className="flex flex-1 flex-col items-center justify-center px-4 text-center">
-        <h1 className="text-3xl font-bold text-dd-ink">Bag ikke funnet</h1>
-        <p className="mt-3 max-w-sm text-[#231C1699]">
+        <h1 className="font-display text-4xl font-bold tracking-[-0.045em] text-dd-ink">Bag ikke funnet</h1>
+        <p className="mt-3 max-w-sm text-dd-muted">
           Denne baglenken er ugyldig eller ble slettet fra nettleseren din. Bygg en ny bag for å komme i gang.
         </p>
         <Link
@@ -466,15 +467,15 @@ export function BagPageClient() {
 
       <main>
         {/* ── Bag header ── */}
-        <section className="w-full bg-dd-ink px-4 py-14 sm:px-8">
+        <section className="w-full bg-dd-sand px-4 pb-4 pt-8 sm:px-8">
           <div className="mx-auto max-w-6xl">
-            <div className="mb-2 text-sm text-dd-paper/70">
-              <Link href="/bag/build" className="hover:text-dd-flame">Bygg min bag</Link>
+            <div className="mb-2 text-sm text-dd-muted">
+              <Link href="/bag/build" className="hover:text-dd-ink">Bygg min bag</Link>
               {" / "}
-              <span className="text-dd-paper">Din bag</span>
+              <span className="text-dd-ink">Din bag</span>
             </div>
 
-            <h1 className="text-[clamp(2rem,6vw,3.5rem)] font-bold leading-none tracking-tight text-dd-paper">
+            <h1 className="font-display text-[clamp(2.5rem,7vw,4rem)] font-bold leading-none tracking-[-0.045em] text-dd-ink">
               Din DiscDrop-bag
             </h1>
 
@@ -490,7 +491,7 @@ export function BagPageClient() {
               ].filter(Boolean).map((tag) => (
                 <span
                   key={tag}
-                  className="rounded-full bg-white/10 px-3 py-1 text-xs font-medium text-dd-paper/70"
+                  className="rounded-full bg-dd-paper px-3 py-1 text-xs font-medium text-dd-muted"
                 >
                   {tag}
                 </span>
@@ -498,28 +499,28 @@ export function BagPageClient() {
             </div>
 
             {summary && (
-              <div className="mt-6 rounded-xl bg-white/10 px-5 py-4">
-                <p className="text-sm leading-relaxed text-dd-paper">{summary}</p>
+              <div className="mt-6 rounded-xl bg-dd-paper px-5 py-4">
+                <p className="text-sm leading-relaxed text-dd-ink">{summary}</p>
               </div>
             )}
 
             <div className="mt-8 flex flex-wrap items-end justify-between gap-6">
               <div className="flex flex-wrap gap-6">
                 <div>
-                  <div className="text-xs font-semibold uppercase tracking-wider text-dd-paper/70">
+                  <div className="label-caps text-[12px] text-dd-muted">
                     Bagverdi
                   </div>
-                  <div className="text-4xl font-bold text-dd-flame">
+                  <div className="text-4xl font-bold text-dd-ink tabular-nums">
                     {totalValue > 0
                       ? `${hasMissingPrices ? "fra " : ""}kr ${totalValue.toLocaleString("nb-NO")}`
                       : "—"}
                   </div>
                 </div>
                 <div>
-                  <div className="text-xs font-semibold uppercase tracking-wider text-dd-paper/70">
+                  <div className="label-caps text-[12px] text-dd-muted">
                     Disker
                   </div>
-                  <div className="text-4xl font-bold text-dd-paper">{discCount}</div>
+                  <div className="text-4xl font-bold text-dd-ink">{discCount}</div>
                 </div>
               </div>
 
@@ -527,7 +528,7 @@ export function BagPageClient() {
                 <button
                   type="button"
                   onClick={handleShare}
-                  className="flex items-center gap-2 rounded-xl border border-white/20 bg-white/10 px-5 py-2.5 text-sm font-medium text-dd-paper transition-all hover:bg-white/20"
+                  className="flex items-center gap-2 rounded-xl bg-dd-paper px-5 py-2.5 text-sm font-medium text-dd-ink transition-all hover:bg-dd-dune0"
                 >
                   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
                     <circle cx="18" cy="5" r="3" />
@@ -550,17 +551,17 @@ export function BagPageClient() {
         </section>
 
         {/* ── Disc cards ── */}
-        <section className="w-full bg-white px-4 py-12 sm:px-8">
+        <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">
           <div className="mx-auto max-w-6xl">
             {grouped.map(({ cat, items }) => (
               <div key={cat} className="mb-12 last:mb-0">
                 <div className="mb-4 flex items-center gap-3">
                   <span className="h-3 w-3 rounded-full" style={{ background: CATEGORY_COLORS[cat] }} />
-                  <h2 className="text-xl font-bold text-dd-ink">
+                  <h2 className="font-display text-2xl font-bold tracking-[-0.035em] text-dd-ink">
                     {CATEGORY_LABELS[cat]}
                   </h2>
-                  <span className="rounded-full bg-dd-dune px-2.5 py-0.5 text-xs text-[#231C1699]">
-                    {items.reduce((s, d) => s + d.quantity, 0)} disker
+                  <span className="rounded-full bg-dd-dune px-2.5 py-0.5 text-xs text-dd-muted">
+                    {items.reduce((s, d) => s + d.quantity, 0)} {discsLabel(items.reduce((s, d) => s + d.quantity, 0))}
                   </span>
                 </div>
                 <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -577,10 +578,10 @@ export function BagPageClient() {
         <FlightCoverageChart discs={discs} />
 
         {/* ── Rotation reminder ── */}
-        <section className="w-full bg-dd-ink px-4 py-10 sm:px-8">
+        <section className="w-full bg-dd-sand px-4 py-6 sm:px-8">
           <div className="mx-auto max-w-6xl">
             <div className="flex items-start gap-4">
-              <div className="mt-0.5 shrink-0 rounded-xl bg-white/10 p-2.5">
+              <div className="mt-0.5 shrink-0 rounded-xl bg-dd-paper p-2.5">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F26A1B" strokeWidth="2" aria-hidden>
                   <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" />
                   <path d="M21 3v5h-5" />
@@ -589,13 +590,13 @@ export function BagPageClient() {
                 </svg>
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-dd-flame">
+                <h3 className="font-display text-lg font-bold text-dd-ink">
                   Roter diskene dine
                 </h3>
-                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-dd-paper/70">
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-dd-muted">
                   Disker slites inn over tid og blir mer understabile. Roter inn nye disker i baggen
                   din hvert 6.–12. måned for å opprettholde konsistens. Diskene merket{" "}
-                  <strong className="text-dd-paper">×2 rotasjon</strong> er dine mest brukte
+                  <strong className="text-dd-ink">×2 rotasjon</strong> er dine mest brukte
                   arbeidshester — en fersk reserve sikrer at du alltid har en pålitelig flybane.
                 </p>
               </div>
@@ -607,7 +608,7 @@ export function BagPageClient() {
         {bagTips && (
           <section className="w-full bg-dd-sand px-4 py-8 sm:px-8">
             <div className="mx-auto max-w-6xl">
-              <div className="flex items-start gap-4 rounded-3xl bg-white px-6 py-5">
+              <div className="flex items-start gap-4 rounded-3xl bg-dd-paper px-6 py-5">
                 <div className="mt-0.5 shrink-0 rounded-xl bg-[#E3F3EC] p-2">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0F7A5C" strokeWidth="2" aria-hidden>
                     <circle cx="12" cy="12" r="10" />
@@ -625,17 +626,17 @@ export function BagPageClient() {
         )}
 
         {/* ── Equipment upsell ── */}
-        <section className="w-full bg-white px-4 py-12 sm:px-8">
+        <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">
           <div className="mx-auto max-w-6xl">
             <div className="mb-1 flex items-center gap-3">
-              <h2 className="text-2xl font-bold tracking-tight text-dd-ink">
+              <h2 className="font-display text-[28px] font-bold tracking-[-0.04em] text-dd-ink">
                 Nå trenger du noe å bære det i
               </h2>
             </div>
-            <p className="mb-2 text-xs text-[#B8A87A]">
+            <p className="mb-2 text-xs text-dd-muted">
               Affiliatelenker — oppdater hrefs når live
             </p>
-            <p className="mb-8 text-sm text-[#231C1699]">
+            <p className="mb-8 text-sm text-dd-muted">
               Et godt bagoppsett holder diskene organisert og spillet ditt skarpt på banen.
             </p>
             <div className="grid gap-4 sm:grid-cols-3">
@@ -645,20 +646,20 @@ export function BagPageClient() {
                   href={gear.url}
                   target="_blank"
                   rel="noopener"
-                  className="flex flex-col rounded-3xl bg-white p-5 transition-all"
+                  className="flex flex-col rounded-3xl bg-dd-paper p-5 transition-all"
                 >
                   <div className="mb-2 flex items-start justify-between gap-2">
                     <div>
-                      <h3 className="text-base font-bold text-dd-ink">
+                      <h3 className="font-display text-[17px] font-bold tracking-[-0.03em] text-dd-ink">
                         {gear.name}
                       </h3>
-                      <p className="text-xs text-[#231C1699]">{gear.brand}</p>
+                      <p className="text-xs text-dd-muted">{gear.brand}</p>
                     </div>
                     <span className="shrink-0 text-base font-semibold text-dd-ink">
                       {gear.price}
                     </span>
                   </div>
-                  <p className="mt-1 text-sm leading-relaxed text-[#231C1699]">{gear.desc}</p>
+                  <p className="mt-1 text-sm leading-relaxed text-dd-muted">{gear.desc}</p>
                   <span className="mt-4 inline-flex items-center gap-1 text-xs font-medium text-dd-ink">
                     Se tilbud →
                   </span>
