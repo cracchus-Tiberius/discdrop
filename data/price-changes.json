@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-28T16:16:30.451Z",
+  "generated": "2026-11-29T04:51:09.995Z",
   "summary": {
-    "priceChanges24h": 127,
-    "newDiscs24h": 1,
+    "priceChanges24h": 4,
+    "newDiscs24h": 0,
     "storesChecked": 19
   },
   "timeline": [
@@ -15,15 +15,15 @@
       "newPrice": 172,
       "pct": -34,
       "date": "2026-11-28",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/drop-c-line-metalflake-niklas-anttila-creator-series",
       "history": [
-        259,
         260,
         260,
         260,
         260,
         260,
+        172,
         172
       ]
     },
@@ -36,15 +36,15 @@
       "newPrice": 178,
       "pct": -22,
       "date": "2026-11-28",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/s-line-horizon-dd2-dealer-appreciation",
       "history": [
-        268,
         269,
         270,
         236,
         236,
         227,
+        178,
         178
       ]
     },
@@ -57,15 +57,15 @@
       "newPrice": 183,
       "pct": -12,
       "date": "2026-11-28",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/dd4-s-line-horizon-notch-rider",
       "history": [
-        242,
         241,
         241,
         207,
         207,
         207,
+        183,
         183
       ]
     },
@@ -83,7 +83,7 @@
       "history": [
         324,
         324,
-        324,
+        231,
         231,
         231,
         231,
@@ -103,8 +103,8 @@
       "url": "https://www.discexpress.se/products/suspect-lucid",
       "history": [
         221,
-        221,
         222,
+        164,
         164,
         164,
         164,
@@ -124,8 +124,8 @@
       "url": "https://www.discexpress.se/products/maul-opto-air",
       "history": [
         221,
-        221,
         222,
+        164,
         164,
         164,
         164,
@@ -145,8 +145,8 @@
       "url": "https://www.discexpress.se/products/flow-opto-line",
       "history": [
         221,
-        221,
         222,
+        164,
         164,
         164,
         164,
@@ -166,8 +166,8 @@
       "url": "https://www.discexpress.se/products/ahti-vip",
       "history": [
         221,
-        221,
         222,
+        164,
         164,
         164,
         164,
@@ -186,9 +186,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/jury-classic",
       "history": [
-        173,
         174,
         174,
+        131,
         131,
         131,
         131,
@@ -207,9 +207,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/stag-revive-burst-baseball",
       "history": [
-        173,
         174,
         174,
+        131,
         131,
         131,
         131,
@@ -228,9 +228,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/dagger-zero-medium",
       "history": [
-        171,
         173,
         173,
+        131,
         131,
         131,
         131,
@@ -249,9 +249,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/claymore-gold",
       "history": [
-        221,
         215,
         215,
+        164,
         164,
         164,
         164,
@@ -272,7 +272,7 @@
       "history": [
         145,
         145,
-        145,
+        112,
         112,
         112,
         112,
@@ -293,7 +293,7 @@
       "history": [
         145,
         145,
-        145,
+        112,
         112,
         112,
         112,
@@ -314,7 +314,7 @@
       "history": [
         145,
         145,
-        145,
+        112,
         112,
         112,
         112,
@@ -335,7 +335,7 @@
       "history": [
         145,
         145,
-        145,
+        112,
         112,
         112,
         112,
@@ -356,7 +356,7 @@
       "history": [
         213,
         213,
-        213,
+        164,
         164,
         164,
         164,
@@ -375,9 +375,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/construct-glow",
       "history": [
-        266,
         269,
         270,
+        212,
         212,
         212,
         212,
@@ -398,7 +398,7 @@
       "history": [
         244,
         244,
-        244,
+        193,
         193,
         193,
         193,
@@ -417,11 +417,11 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/arachnid-star-first-run",
       "history": [
-        230,
         231,
         231,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -438,12 +438,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/juggernaut-halo-star",
       "history": [
-        278,
         279,
         279,
         222,
         222,
         222,
+        221,
         221
       ]
     },
@@ -460,8 +460,8 @@
       "url": "https://www.discexpress.se/products/md1-c-line",
       "history": [
         240,
-        240,
         241,
+        193,
         193,
         193,
         193,
@@ -480,9 +480,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/wahoo-r-pro",
       "history": [
-        192,
         193,
         193,
+        155,
         155,
         155,
         155,
@@ -502,8 +502,8 @@
       "url": "https://www.discexpress.se/products/pd-c-line-originals",
       "history": [
         240,
-        240,
         241,
+        193,
         193,
         193,
         193,
@@ -522,9 +522,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/mantra-ethos-soft",
       "history": [
-        268,
         269,
         270,
+        217,
         217,
         217,
         217,
@@ -544,8 +544,8 @@
       "url": "https://www.discexpress.se/products/popcorn",
       "history": [
         209,
-        209,
         193,
+        155,
         155,
         155,
         155,
@@ -564,12 +564,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/md4-s-line",
       "history": [
-        249,
         250,
         251,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -585,12 +585,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/vanguard-s-line-swirl",
       "history": [
-        249,
         250,
         251,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -606,9 +606,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/deflector-proton",
       "history": [
-        230,
         231,
         231,
+        188,
         188,
         188,
         188,
@@ -628,8 +628,8 @@
       "url": "https://www.discexpress.se/products/cd1-c-line-originals",
       "history": [
         240,
-        240,
         238,
+        193,
         193,
         193,
         193,
@@ -649,8 +649,8 @@
       "url": "https://www.discexpress.se/products/fd-c-line-originals",
       "history": [
         240,
-        240,
         238,
+        193,
         193,
         193,
         193,
@@ -671,7 +671,7 @@
       "history": [
         239,
         239,
-        239,
+        193,
         193,
         193,
         193,
@@ -690,9 +690,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/strive-grand-royal",
       "history": [
-        278,
         257,
         257,
+        207,
         207,
         207,
         207,
@@ -713,7 +713,7 @@
       "history": [
         238,
         238,
-        238,
+        193,
         193,
         193,
         193,
@@ -732,9 +732,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/founder",
       "history": [
-        230,
         231,
         231,
+        188,
         188,
         188,
         188,
@@ -755,7 +755,7 @@
       "history": [
         234,
         234,
-        234,
+        193,
         193,
         193,
         193,
@@ -776,7 +776,7 @@
       "history": [
         234,
         234,
-        234,
+        193,
         193,
         193,
         193,
@@ -796,11 +796,11 @@
       "url": "https://www.discexpress.se/products/majesty-premium-active",
       "history": [
         183,
-        183,
         184,
         150,
         150,
         124,
+        150,
         150
       ]
     },
@@ -818,9 +818,9 @@
       "history": [
         223,
         223,
-        223,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -839,7 +839,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -858,9 +858,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/p1x-d-line-flex-2",
       "history": [
-        173,
         174,
         174,
+        145,
         145,
         145,
         145,
@@ -879,9 +879,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/p1-d-line-flex-2-originals",
       "history": [
-        173,
         174,
         174,
+        145,
         145,
         145,
         145,
@@ -902,7 +902,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -923,7 +923,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -944,7 +944,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -965,7 +965,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -986,7 +986,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -1007,10 +1007,10 @@
       "history": [
         164,
         164,
-        164,
         136,
         136,
         122,
+        136,
         136
       ]
     },
@@ -1028,7 +1028,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -1049,7 +1049,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -1070,7 +1070,7 @@
       "history": [
         164,
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -1089,9 +1089,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/f5-400",
       "history": [
-        245,
         248,
         248,
+        207,
         207,
         207,
         207,
@@ -1110,11 +1110,11 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/glory-royal-grand-orbit-first-run",
       "history": [
-        300,
         271,
         271,
         227,
         227,
+        226,
         226,
         226
       ]
@@ -1133,7 +1133,7 @@
       "history": [
         179,
         179,
-        179,
+        150,
         150,
         150,
         150,
@@ -1154,7 +1154,7 @@
       "history": [
         179,
         179,
-        179,
+        150,
         150,
         150,
         150,
@@ -1174,11 +1174,11 @@
       "url": "https://www.discexpress.se/products/anax-z-lite",
       "history": [
         240,
-        240,
         241,
         203,
         203,
         199,
+        202,
         202
       ]
     },
@@ -1194,9 +1194,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/bear-vip-air",
       "history": [
-        192,
         193,
         193,
+        164,
         164,
         164,
         164,
@@ -1216,8 +1216,8 @@
       "url": "https://www.discexpress.se/products/sword-vip",
       "history": [
         209,
-        209,
         193,
+        164,
         164,
         164,
         164,
@@ -1238,10 +1238,10 @@
       "history": [
         126,
         126,
-        126,
         107,
         107,
         94,
+        107,
         107
       ]
     },
@@ -1259,7 +1259,7 @@
       "history": [
         126,
         126,
-        126,
+        107,
         107,
         107,
         107,
@@ -1280,7 +1280,7 @@
       "history": [
         126,
         126,
-        126,
+        107,
         107,
         107,
         107,
@@ -1301,10 +1301,10 @@
       "history": [
         164,
         164,
-        164,
         141,
         141,
         137,
+        140,
         140
       ]
     },
@@ -1320,12 +1320,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/ringer-putter-line-soft",
       "history": [
-        173,
         174,
         174,
         150,
         150,
         136,
+        150,
         150
       ]
     },
@@ -1343,10 +1343,10 @@
       "history": [
         298,
         298,
-        298,
         255,
         255,
         233,
+        255,
         255
       ]
     },
@@ -1362,12 +1362,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/passion-z-lite",
       "history": [
-        234,
         235,
         235,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -1383,12 +1383,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/athena-z-lite-paul-mcbeth-collection",
       "history": [
-        234,
         235,
         235,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -1404,12 +1404,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/dd4-s-line-swirl-originals-european-open-2026-fundraiser",
       "history": [
-        242,
         241,
         241,
         207,
         207,
         207,
+        183,
         183
       ]
     },
@@ -1427,7 +1427,7 @@
       "history": [
         240,
         240,
-        240,
+        207,
         207,
         207,
         207,
@@ -1448,7 +1448,7 @@
       "history": [
         178,
         178,
-        178,
+        155,
         155,
         155,
         155,
@@ -1468,8 +1468,8 @@
       "url": "https://www.discexpress.se/products/core-opto",
       "history": [
         221,
-        221,
         189,
+        164,
         164,
         164,
         164,
@@ -1488,9 +1488,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/anchor-opto",
       "history": [
-        221,
         215,
         189,
+        164,
         164,
         164,
         164,
@@ -1509,12 +1509,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/dd2-c-line-horizon",
       "history": [
-        268,
         269,
         270,
         236,
         236,
         227,
+        178,
         178
       ]
     },
@@ -1530,9 +1530,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/splice-neo-evolution",
       "history": [
-        230,
         231,
         217,
+        188,
         188,
         188,
         188,
@@ -1551,9 +1551,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/raider-lucid",
       "history": [
-        205,
         221,
         189,
+        164,
         164,
         164,
         164,
@@ -1572,9 +1572,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/kaxe-z-k3",
       "history": [
-        171,
         173,
         173,
+        150,
         150,
         150,
         150,
@@ -1595,7 +1595,7 @@
       "history": [
         223,
         223,
-        223,
+        193,
         193,
         193,
         193,
@@ -1616,10 +1616,10 @@
       "history": [
         232,
         232,
-        232,
         203,
         203,
         189,
+        202,
         202
       ]
     },
@@ -1637,10 +1637,10 @@
       "history": [
         232,
         232,
-        232,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -1658,10 +1658,10 @@
       "history": [
         232,
         232,
-        232,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -1679,10 +1679,10 @@
       "history": [
         232,
         232,
-        232,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -1698,9 +1698,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/aviar-dx",
       "history": [
-        158,
         159,
         155,
+        136,
         136,
         136,
         136,
@@ -1719,9 +1719,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/p2-d-line-flex-1-originals",
       "history": [
-        173,
         174,
         164,
+        145,
         145,
         145,
         145,
@@ -1742,7 +1742,7 @@
       "history": [
         164,
         164,
-        164,
+        145,
         145,
         145,
         145,
@@ -1763,10 +1763,10 @@
       "history": [
         168,
         168,
-        168,
         150,
         150,
         129,
+        150,
         150
       ]
     },
@@ -1783,8 +1783,8 @@
       "url": "https://www.discexpress.se/products/reko-k3-line",
       "history": [
         179,
-        179,
         168,
+        150,
         150,
         150,
         150,
@@ -1805,10 +1805,10 @@
       "history": [
         168,
         168,
-        168,
         150,
         150,
         129,
+        150,
         150
       ]
     },
@@ -1825,8 +1825,8 @@
       "url": "https://www.discexpress.se/products/gote-k3",
       "history": [
         178,
-        178,
         168,
+        150,
         150,
         150,
         150,
@@ -1846,8 +1846,8 @@
       "url": "https://www.discexpress.se/products/idog-k1",
       "history": [
         234,
-        234,
         217,
+        193,
         193,
         193,
         193,
@@ -1868,10 +1868,10 @@
       "history": [
         244,
         244,
-        244,
         217,
         217,
         200,
+        217,
         217
       ]
     },
@@ -1889,10 +1889,10 @@
       "history": [
         244,
         244,
-        244,
         217,
         217,
         196,
+        217,
         217
       ]
     },
@@ -1908,9 +1908,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/trust-clear-albert-tamm-royal",
       "history": [
-        250,
         251,
         208,
+        188,
         188,
         188,
         188,
@@ -1931,7 +1931,7 @@
       "history": [
         145,
         145,
-        145,
+        131,
         131,
         131,
         131,
@@ -1950,9 +1950,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/savior-sense-royal",
       "history": [
-        192,
         159,
         160,
+        145,
         145,
         145,
         145,
@@ -1972,8 +1972,8 @@
       "url": "https://www.discexpress.se/products/trail-neutron-white-rim",
       "history": [
         254,
-        254,
         238,
+        217,
         217,
         217,
         217,
@@ -1994,7 +1994,7 @@
       "history": [
         252,
         252,
-        252,
+        231,
         231,
         231,
         231,
@@ -2013,9 +2013,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/gorgon-pro",
       "history": [
-        192,
         193,
         168,
+        155,
         155,
         155,
         155,
@@ -2034,9 +2034,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/fire-clear-royal",
       "history": [
-        278,
         257,
         224,
+        207,
         207,
         207,
         207,
@@ -2056,8 +2056,8 @@
       "url": "https://www.discexpress.se/products/gatekeeper-vip",
       "history": [
         221,
-        221,
         179,
+        164,
         164,
         164,
         164,
@@ -2077,11 +2077,11 @@
       "url": "https://www.discexpress.se/products/inertia-proton-plc-white-rim",
       "history": [
         238,
-        238,
         231,
         217,
         217,
         188,
+        217,
         217
       ]
     },
@@ -2097,12 +2097,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/scorch-jawbreaker-light-weight",
       "history": [
-        192,
         174,
         174,
         164,
         164,
         150,
+        164,
         164
       ]
     },
@@ -2119,11 +2119,11 @@
       "url": "https://www.discexpress.se/products/brave-clear-royal",
       "history": [
         258,
-        258,
         217,
         207,
         207,
         192,
+        207,
         207
       ]
     },
@@ -2139,9 +2139,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/honor-royal-grand",
       "history": [
-        278,
         257,
         217,
+        207,
         207,
         207,
         207,
@@ -2162,10 +2162,10 @@
       "history": [
         229,
         229,
-        229,
         217,
         217,
         196,
+        217,
         217
       ]
     },
@@ -2182,7 +2182,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-dimension/",
       "history": [
         248,
-        248,
+        182,
         182,
         182,
         182,
@@ -2203,7 +2203,7 @@
       "url": "https://aceshop.no/product/esp-joy-paige-pierce-first-run/",
       "history": [
         258,
-        258,
+        189,
         189,
         189,
         189,
@@ -2223,11 +2223,11 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/war-horse-vip-ice",
       "history": [
-        249,
         250,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -2245,7 +2245,7 @@
       "url": "https://aceshop.no/product/jawbreaker-zone-ss/",
       "history": [
         188,
-        188,
+        140,
         140,
         140,
         140,
@@ -2265,8 +2265,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/esp-areas-paul-mcbeth-first-run/",
       "history": [
-        258,
         256,
+        189,
         189,
         189,
         189,
@@ -2287,7 +2287,7 @@
       "url": "https://aceshop.no/product/star-rat/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2308,7 +2308,7 @@
       "url": "https://aceshop.no/product/xt-rhyno-x/",
       "history": [
         188,
-        188,
+        140,
         140,
         140,
         140,
@@ -2329,7 +2329,7 @@
       "url": "https://www.discexpress.se/products/verdict-lucid",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2350,7 +2350,7 @@
       "url": "https://aceshop.no/product/k1-stal/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2371,7 +2371,7 @@
       "url": "https://aceshop.no/product/star-xcaliber/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2392,7 +2392,7 @@
       "url": "https://www.discexpress.se/products/ballista-pro-gold-line",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2413,7 +2413,7 @@
       "url": "https://www.discexpress.se/products/escape-lucid",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2434,7 +2434,7 @@
       "url": "https://www.discexpress.se/products/stilleto-opto-line",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2455,7 +2455,7 @@
       "url": "https://aceshop.no/product/k1-krut/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2476,7 +2476,7 @@
       "url": "https://www.discexpress.se/products/sheriff-lucid",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2496,8 +2496,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/havoc-opto-lila",
       "history": [
-        185,
         221,
+        164,
         164,
         164,
         164,
@@ -2518,7 +2518,7 @@
       "url": "https://www.discexpress.se/products/bear-vip-copy",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2539,7 +2539,7 @@
       "url": "https://www.discexpress.se/products/captain-lucid",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2560,7 +2560,7 @@
       "url": "https://www.discexpress.se/products/felon-lucid-air",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2581,7 +2581,7 @@
       "url": "https://aceshop.no/product/k1-grym-x/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2602,7 +2602,7 @@
       "url": "https://aceshop.no/product/blizzard-champion-dominator/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2623,7 +2623,7 @@
       "url": "https://www.discexpress.se/products/giant-reborn-tournament",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2644,7 +2644,7 @@
       "url": "https://aceshop.no/product/star-rancho-roc/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2665,7 +2665,7 @@
       "url": "https://www.discexpress.se/products/tide-tournament",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2686,7 +2686,7 @@
       "url": "https://www.discexpress.se/products/bard-vip",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2707,7 +2707,7 @@
       "url": "https://www.discexpress.se/products/queen-vip",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2728,7 +2728,7 @@
       "url": "https://www.discexpress.se/products/sorcerer-vip",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2749,7 +2749,7 @@
       "url": "https://www.discexpress.se/products/seer-tournament",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2770,7 +2770,7 @@
       "url": "https://aceshop.no/product/mvp-electron-ion-firm/",
       "history": [
         198,
-        198,
+        147,
         147,
         147,
         147,
@@ -2790,8 +2790,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/d1-400",
       "history": [
-        231,
         232,
+        172,
         172,
         172,
         172,
@@ -2812,7 +2812,7 @@
       "url": "https://www.discexpress.se/products/vellamo-tournament",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2833,7 +2833,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-stasis/",
       "history": [
         254,
-        254,
+        187,
         187,
         187,
         187,
@@ -2854,7 +2854,7 @@
       "url": "https://www.discexpress.se/products/boatman-tournament-rill",
       "history": [
         221,
-        221,
+        164,
         164,
         164,
         164,
@@ -2875,7 +2875,7 @@
       "url": "https://aceshop.no/product/evolution-neo-paradigm/",
       "history": [
         228,
-        228,
+        168,
         168,
         168,
         168,
@@ -2895,9 +2895,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/fugitive-supreme-first-run",
       "history": [
-        225,
         279,
         208,
+        207,
         207,
         207,
         207,
@@ -2917,7 +2917,7 @@
       "url": "https://aceshop.no/product/bt-burst-swan-1-reborn-hard/",
       "history": [
         174,
-        174,
+        131,
         131,
         131,
         131,
@@ -2938,7 +2938,7 @@
       "url": "https://aceshop.no/product/electron-tempo-medium/",
       "history": [
         194,
-        194,
+        145,
         145,
         145,
         145,
@@ -2958,8 +2958,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/peak-zero-soft",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -2979,8 +2979,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/hope-zero-medium",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -3000,8 +3000,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/faith-zero-medium",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -3021,8 +3021,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/mercy-zero-medium",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -3042,12 +3042,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/world-vip",
       "history": [
-        211,
         212,
         160,
         160,
         160,
         160,
+        159,
         159
       ]
     },
@@ -3064,7 +3064,7 @@
       "url": "https://aceshop.no/product/chrome-line-apollo/",
       "history": [
         224,
-        224,
+        168,
         168,
         168,
         168,
@@ -3084,8 +3084,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/bt-swan2-soft/",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -3106,7 +3106,7 @@
       "url": "https://aceshop.no/product/k3-kaxe/",
       "history": [
         168,
-        168,
+        126,
         126,
         126,
         126,
@@ -3127,7 +3127,7 @@
       "url": "https://aceshop.no/product/star-hawkeye/",
       "history": [
         223,
-        223,
+        168,
         168,
         168,
         168,
@@ -3148,7 +3148,7 @@
       "url": "https://aceshop.no/product/fuzion-sergeant/",
       "history": [
         223,
-        223,
+        168,
         168,
         168,
         168,
@@ -3169,11 +3169,11 @@
       "url": "https://aceshop.no/product/star-invictus/",
       "history": [
         223,
-        223,
         168,
         168,
         168,
         139,
+        168,
         168
       ]
     },
@@ -3190,7 +3190,7 @@
       "url": "https://aceshop.no/product/star-savant/",
       "history": [
         223,
-        223,
+        168,
         168,
         168,
         168,
@@ -3211,7 +3211,7 @@
       "url": "https://aceshop.no/product/z-lite-venom/",
       "history": [
         232,
-        232,
+        175,
         175,
         175,
         175,
@@ -3232,7 +3232,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-octane/",
       "history": [
         244,
-        244,
+        182,
         182,
         182,
         182,
@@ -3253,7 +3253,7 @@
       "url": "https://aceshop.no/product/star-racer/",
       "history": [
         223,
-        223,
+        168,
         168,
         168,
         168,
@@ -3274,7 +3274,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-nitro/",
       "history": [
         244,
-        244,
+        182,
         182,
         182,
         182,
@@ -3295,7 +3295,7 @@
       "url": "https://aceshop.no/product/dx-viking/",
       "history": [
         174,
-        174,
+        131,
         131,
         131,
         131,
@@ -3316,7 +3316,7 @@
       "url": "https://aceshop.no/product/lucid-evader-first-run/",
       "history": [
         223,
-        223,
+        168,
         168,
         168,
         168,
@@ -3336,8 +3336,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/zero-spike-medium/",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -3358,7 +3358,7 @@
       "url": "https://aceshop.no/product/classic-deputy-blend/",
       "history": [
         168,
-        168,
+        126,
         126,
         126,
         126,
@@ -3378,8 +3378,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/d2-500",
       "history": [
-        235,
         237,
+        178,
         178,
         178,
         178,
@@ -3400,7 +3400,7 @@
       "url": "https://aceshop.no/product/magic-ssss-m-aceshop-logo/",
       "history": [
         178,
-        178,
+        133,
         133,
         133,
         133,
@@ -3420,8 +3420,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/bt-shield-hard/",
       "history": [
-        173,
         174,
+        131,
         131,
         131,
         131,
@@ -3442,7 +3442,7 @@
       "url": "https://www.discexpress.se/products/keystone-zero-hard",
       "history": [
         173,
-        173,
+        131,
         131,
         131,
         131,
@@ -3462,8 +3462,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/evolution-exo-method-hard/",
       "history": [
-        173,
         174,
+        133,
         133,
         133,
         133,
@@ -3484,7 +3484,7 @@
       "url": "https://aceshop.no/product/k1-malm/",
       "history": [
         238,
-        238,
+        182,
         182,
         182,
         182,
@@ -3505,11 +3505,11 @@
       "url": "https://aceshop.no/product/z-lite-drive-paige-pierce/",
       "history": [
         238,
-        238,
         182,
         182,
         182,
         178,
+        182,
         182
       ]
     },
@@ -3526,7 +3526,7 @@
       "url": "https://aceshop.no/product/star-mystere/",
       "history": [
         221,
-        221,
+        168,
         168,
         168,
         168,
@@ -3546,8 +3546,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/mvp-neutron-energy/",
       "history": [
-        244,
         239,
+        182,
         182,
         182,
         182,
@@ -3568,7 +3568,7 @@
       "url": "https://www.discexpress.se/products/mint-softy",
       "history": [
         204,
-        204,
+        155,
         155,
         155,
         155,
@@ -3589,7 +3589,7 @@
       "url": "https://aceshop.no/product/mvp-electron-anode-soft/",
       "history": [
         190,
-        190,
+        147,
         147,
         147,
         147,
@@ -3610,7 +3610,7 @@
       "url": "https://aceshop.no/product/big-z-malta/",
       "history": [
         244,
-        244,
+        189,
         189,
         189,
         189,
@@ -3631,7 +3631,7 @@
       "url": "https://aceshop.no/product/axiom-neutron-paradox/",
       "history": [
         244,
-        244,
+        187,
         187,
         187,
         187,
@@ -3651,8 +3651,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/sl-neutron-lift/",
       "history": [
-        215,
         216,
+        166,
         166,
         166,
         166,
@@ -3673,11 +3673,11 @@
       "url": "https://aceshop.no/product/esp-swarm/",
       "history": [
         232,
-        232,
         182,
         182,
         182,
         178,
+        182,
         182
       ]
     },
@@ -3694,11 +3694,11 @@
       "url": "https://aceshop.no/product/esp-buzzz-os-paige-pierce-signature-series/",
       "history": [
         232,
-        232,
         182,
         182,
         182,
         179,
+        182,
         182
       ]
     },
@@ -3715,7 +3715,7 @@
       "url": "https://aceshop.no/product/k1-lots-glow-2023/",
       "history": [
         234,
-        234,
+        182,
         182,
         182,
         182,
@@ -3735,8 +3735,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/sl-cosmic-neutron-shift-special-edition-st-jude-fundraiser/",
       "history": [
-        258,
         241,
+        189,
         189,
         189,
         189,
@@ -3756,8 +3756,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/champion-power-disc-phantom-sword/",
       "history": [
-        266,
         269,
+        210,
         210,
         210,
         210,
@@ -3777,9 +3777,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/opto-jade/",
       "history": [
-        221,
         215,
         168,
+        164,
         164,
         164,
         164,
@@ -3799,7 +3799,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-glitch-soft/",
       "history": [
         229,
-        229,
+        182,
         182,
         182,
         182,
@@ -3820,7 +3820,7 @@
       "url": "https://aceshop.no/product/dx-shark/",
       "history": [
         165,
-        165,
+        131,
         131,
         131,
         131,
@@ -3841,7 +3841,7 @@
       "url": "https://aceshop.no/product/xt-nova/",
       "history": [
         213,
-        213,
+        168,
         168,
         168,
         168,
@@ -3862,7 +3862,7 @@
       "url": "https://aceshop.no/product/opto-amber/",
       "history": [
         221,
-        221,
+        175,
         175,
         175,
         175,
@@ -3883,7 +3883,7 @@
       "url": "https://aceshop.no/product/dx-xero/",
       "history": [
         164,
-        164,
+        131,
         131,
         131,
         131,
@@ -3904,7 +3904,7 @@
       "url": "https://aceshop.no/product/dx-dart/",
       "history": [
         164,
-        164,
+        131,
         131,
         131,
         131,
@@ -3924,8 +3924,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/r-pro-hydra/",
       "history": [
-        192,
         193,
+        154,
         154,
         154,
         154,
@@ -3946,11 +3946,11 @@
       "url": "https://aceshop.no/product/dx-gator/",
       "history": [
         164,
-        164,
         131,
         131,
         131,
         122,
+        131,
         131
       ]
     },
@@ -3966,8 +3966,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/mvp-cosmic-neutron-wave/",
       "history": [
-        224,
         227,
+        182,
         182,
         182,
         182,
@@ -3988,7 +3988,7 @@
       "url": "https://aceshop.no/product/active-premium-rockstar/",
       "history": [
         183,
-        183,
+        147,
         147,
         147,
         147,
@@ -4009,7 +4009,7 @@
       "url": "https://aceshop.no/product/dx-sync/",
       "history": [
         164,
-        164,
+        131,
         131,
         131,
         131,
@@ -4030,7 +4030,7 @@
       "url": "https://aceshop.no/product/r-pro-pig/",
       "history": [
         190,
-        190,
+        154,
         154,
         154,
         154,
@@ -4051,7 +4051,7 @@
       "url": "https://aceshop.no/product/sl-cosmic-neutron-runway/",
       "history": [
         213,
-        213,
+        173,
         173,
         173,
         173,
@@ -4072,11 +4072,11 @@
       "url": "https://aceshop.no/product/sl-cosmic-neutron-flare/",
       "history": [
         213,
-        213,
         173,
         173,
         173,
         171,
+        173,
         173
       ]
     },
@@ -4092,8 +4092,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/opto-trident/",
       "history": [
-        223,
         215,
+        175,
         175,
         175,
         175,
@@ -4114,7 +4114,7 @@
       "url": "https://aceshop.no/product/s-line-fd1/",
       "history": [
         242,
-        242,
+        196,
         196,
         196,
         196,
@@ -4134,8 +4134,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/spore-neo-evolution",
       "history": [
-        230,
         231,
+        188,
         188,
         188,
         188,
@@ -4156,8 +4156,8 @@
       "url": "https://www.discexpress.se/products/gatekeeper-copy",
       "history": [
         221,
-        221,
         179,
+        164,
         164,
         164,
         164,
@@ -4176,11 +4176,11 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/tl-champion",
       "history": [
-        224,
         225,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -4197,8 +4197,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/alter-nerve-firm",
       "history": [
-        211,
         212,
+        174,
         174,
         174,
         174,
@@ -4218,12 +4218,12 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/mvp-electron-nomad-soft-james-conrad-edition/",
       "history": [
-        188,
         179,
         147,
         147,
         147,
         144,
+        147,
         147
       ]
     },
@@ -4239,12 +4239,12 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/axciom-cosmic-neutron-hex/",
       "history": [
-        224,
         227,
         187,
         187,
         187,
         172,
+        187,
         187
       ]
     },
@@ -4261,8 +4261,8 @@
       "url": "https://aceshop.no/product/s-line-md5/",
       "history": [
         240,
-        240,
         196,
+        193,
         193,
         193,
         193,
@@ -4281,8 +4281,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/evolution-exo-tactic-hard/",
       "history": [
-        161,
         162,
+        133,
         133,
         133,
         133,
@@ -4302,12 +4302,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/turbulence-neutron",
       "history": [
-        211,
         212,
         174,
         174,
         174,
         171,
+        174,
         174
       ]
     },
@@ -4323,8 +4323,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/axiom-cosmic-neutron-rhythm/",
       "history": [
-        224,
         227,
+        187,
         187,
         187,
         187,
@@ -4345,7 +4345,7 @@
       "url": "https://aceshop.no/product/s-line-fd3/",
       "history": [
         240,
-        240,
+        196,
         196,
         196,
         196,
@@ -4366,11 +4366,11 @@
       "url": "https://aceshop.no/product/mvp-fission-orbital/",
       "history": [
         244,
-        244,
         201,
         201,
         201,
         196,
+        201,
         201
       ]
     },
@@ -4387,7 +4387,7 @@
       "url": "https://aceshop.no/product/sl-neutron-trace/",
       "history": [
         203,
-        203,
+        166,
         166,
         166,
         166,
@@ -4407,8 +4407,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/pa-4-300",
       "history": [
-        203,
         205,
+        169,
         169,
         169,
         169,
@@ -4429,7 +4429,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-control-2/",
       "history": [
         229,
-        229,
+        187,
         187,
         187,
         187,
@@ -4450,10 +4450,10 @@
       "url": "https://www.discexpress.se/products/caiman-star",
       "history": [
         223,
-        223,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -4471,10 +4471,10 @@
       "url": "https://www.discexpress.se/products/panther-champion-1",
       "history": [
         223,
-        223,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -4492,11 +4492,11 @@
       "url": "https://www.discexpress.se/products/colossus-star",
       "history": [
         223,
-        223,
         184,
         184,
         184,
         158,
+        183,
         183
       ]
     },
@@ -4513,7 +4513,7 @@
       "url": "https://www.discexpress.se/products/reko-x-k3-hard",
       "history": [
         180,
-        180,
+        150,
         150,
         150,
         150,
@@ -4534,7 +4534,7 @@
       "url": "https://www.discexpress.se/products/thunderbird-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4555,7 +4555,7 @@
       "url": "https://www.discexpress.se/products/polecat-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4576,7 +4576,7 @@
       "url": "https://www.discexpress.se/products/roc-dx-1",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4597,7 +4597,7 @@
       "url": "https://www.discexpress.se/products/mx-2-500",
       "history": [
         255,
-        255,
+        212,
         212,
         212,
         212,
@@ -4618,11 +4618,11 @@
       "url": "https://www.discexpress.se/products/alien-dx",
       "history": [
         164,
-        164,
         136,
         136,
         136,
         122,
+        136,
         136
       ]
     },
@@ -4639,11 +4639,11 @@
       "url": "https://www.discexpress.se/products/jay-dx",
       "history": [
         164,
-        164,
         136,
         136,
         136,
         122,
+        136,
         136
       ]
     },
@@ -4660,7 +4660,7 @@
       "url": "https://www.discexpress.se/products/manta-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4681,7 +4681,7 @@
       "url": "https://www.discexpress.se/products/eagle-dx-2",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4702,7 +4702,7 @@
       "url": "https://www.discexpress.se/products/wraith-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4723,7 +4723,7 @@
       "url": "https://www.discexpress.se/products/katana-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4744,7 +4744,7 @@
       "url": "https://www.discexpress.se/products/starfire-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4765,7 +4765,7 @@
       "url": "https://www.discexpress.se/products/cheetah-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4786,7 +4786,7 @@
       "url": "https://www.discexpress.se/products/vroc-dx",
       "history": [
         164,
-        164,
+        136,
         136,
         136,
         136,
@@ -4806,9 +4806,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/fx-3-400",
       "history": [
-        245,
         248,
         208,
+        207,
         207,
         207,
         207,
@@ -4828,11 +4828,11 @@
       "url": "https://aceshop.no/product/royal-clear-brave/",
       "history": [
         258,
-        258,
         217,
         207,
         207,
         192,
+        207,
         207
       ]
     },
@@ -4848,9 +4848,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/royal-grand-honor/",
       "history": [
-        278,
         257,
         217,
+        207,
         207,
         207,
         207,
@@ -4869,8 +4869,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/lucid-enforcer-ricky-wysocki-sockibomb-stamp/",
       "history": [
-        205,
         225,
+        189,
         189,
         189,
         189,
@@ -4891,7 +4891,7 @@
       "url": "https://aceshop.no/product/chrome-theios-eric-oakley-signature-series/",
       "history": [
         224,
-        224,
+        189,
         189,
         189,
         189,
@@ -4912,7 +4912,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-motion/",
       "history": [
         213,
-        213,
+        182,
         182,
         182,
         182,
@@ -4933,7 +4933,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-impulse/",
       "history": [
         213,
-        213,
+        182,
         182,
         182,
         182,
@@ -4954,11 +4954,11 @@
       "url": "https://aceshop.no/product/axiom-neutron-time-lapse-stock-retooled/",
       "history": [
         213,
-        213,
         180,
         180,
         180,
         172,
+        180,
         180
       ]
     },
@@ -4975,7 +4975,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-photon/",
       "history": [
         213,
-        213,
+        182,
         182,
         182,
         182,
@@ -4995,8 +4995,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/metal-flake-champion-max-james-proctor-2022/",
       "history": [
-        277,
         280,
+        238,
         238,
         238,
         238,
@@ -5017,7 +5017,7 @@
       "url": "https://www.discexpress.se/products/fox-spirit-active",
       "history": [
         126,
-        126,
+        107,
         107,
         107,
         107,
@@ -5038,8 +5038,8 @@
       "url": "https://aceshop.no/product/opto-chameleon-core/",
       "history": [
         221,
-        221,
         189,
+        164,
         164,
         164,
         164,
@@ -5058,12 +5058,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/banger-gt-putter-line-soft",
       "history": [
-        155,
         174,
         150,
         150,
         150,
         136,
+        150,
         150
       ]
     },
@@ -5080,7 +5080,7 @@
       "url": "https://aceshop.no/product/mvp-neutron-detour/",
       "history": [
         217,
-        217,
+        187,
         187,
         187,
         187,
@@ -5101,10 +5101,10 @@
       "url": "https://www.discexpress.se/products/cro-star-pfn",
       "history": [
         214,
-        214,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -5121,12 +5121,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/sting-z-line",
       "history": [
-        234,
         235,
         203,
         203,
         203,
         178,
+        202,
         202
       ]
     },
@@ -5142,8 +5142,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/fission-signal/",
       "history": [
-        224,
         227,
+        196,
         196,
         196,
         196,
@@ -5163,8 +5163,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/valkyrie-dx",
       "history": [
-        164,
         159,
+        136,
         136,
         136,
         136,
@@ -5184,8 +5184,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/beast-dx",
       "history": [
-        164,
         159,
+        136,
         136,
         136,
         136,
@@ -5205,8 +5205,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/axiom-neutron-panic/",
       "history": [
-        211,
         212,
+        182,
         182,
         182,
         182,
@@ -5227,7 +5227,7 @@
       "url": "https://aceshop.no/product/opto-x-culverin/",
       "history": [
         221,
-        221,
+        189,
         189,
         189,
         189,
@@ -5247,9 +5247,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/lucid-raider-ricky-wysocki-sockibomb-stamp/",
       "history": [
-        205,
         221,
         189,
+        164,
         164,
         164,
         164,
@@ -5269,8 +5269,8 @@
       "url": "https://www.discexpress.se/products/mx-1-400",
       "history": [
         240,
-        240,
         208,
+        207,
         207,
         207,
         207,
@@ -5289,8 +5289,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/axiom-particle-proton-soft-rhythm-otb-open-2026/",
       "history": [
-        278,
         255,
+        222,
         222,
         222,
         222,
@@ -5310,9 +5310,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/star-gorgon/",
       "history": [
-        192,
         193,
         168,
+        155,
         155,
         155,
         155,
@@ -5331,8 +5331,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/star-charger/",
       "history": [
-        228,
         194,
+        168,
         168,
         168,
         168,
@@ -5353,7 +5353,7 @@
       "url": "https://aceshop.no/product/star-corvette/",
       "history": [
         194,
-        194,
+        168,
         168,
         168,
         168,
@@ -5373,9 +5373,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/royal-clear-fire-anniken-k-steen-2026/",
       "history": [
-        278,
         257,
         224,
+        207,
         207,
         207,
         207,
@@ -5395,11 +5395,11 @@
       "url": "https://www.discexpress.se/products/archer-z-line",
       "history": [
         232,
-        232,
         203,
         203,
         203,
         189,
+        202,
         202
       ]
     },
@@ -5416,11 +5416,11 @@
       "url": "https://www.discexpress.se/products/comet-z-line",
       "history": [
         232,
-        232,
         203,
         203,
         203,
         178,
+        202,
         202
       ]
     },
@@ -5437,11 +5437,11 @@
       "url": "https://www.discexpress.se/products/wasp-z-line",
       "history": [
         232,
-        232,
         203,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -5458,11 +5458,11 @@
       "url": "https://www.discexpress.se/products/nuke-os-z-lite",
       "history": [
         232,
-        232,
         203,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -5479,11 +5479,11 @@
       "url": "https://www.discexpress.se/products/machete-z-line",
       "history": [
         232,
-        232,
         203,
         203,
         203,
         203,
+        202,
         202
       ]
     },
@@ -5500,11 +5500,11 @@
       "url": "https://www.discexpress.se/products/mantis-z-line",
       "history": [
         232,
-        232,
         203,
         203,
         203,
         178,
+        202,
         202
       ]
     },
@@ -5521,7 +5521,7 @@
       "url": "https://www.discexpress.se/products/range-neutron-soft",
       "history": [
         213,
-        213,
+        188,
         188,
         188,
         188,
@@ -5542,11 +5542,11 @@
       "url": "https://aceshop.no/product/paige-pierce-fierce/",
       "history": [
         208,
-        208,
         182,
         182,
         182,
         166,
+        182,
         182
       ]
     },
@@ -5562,9 +5562,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/opto-glimmer-anchor/",
       "history": [
-        221,
         215,
         189,
+        164,
         164,
         164,
         164,
@@ -5584,11 +5584,11 @@
       "url": "https://www.discexpress.se/products/matrix-electron",
       "history": [
         198,
-        198,
         174,
         174,
         174,
         158,
+        174,
         174
       ]
     },
@@ -5604,8 +5604,8 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/firebird-dx",
       "history": [
-        164,
         155,
+        136,
         136,
         136,
         136,
@@ -5626,7 +5626,7 @@
       "url": "https://www.discexpress.se/products/ascend-neutron",
       "history": [
         213,
-        213,
+        188,
         188,
         188,
         188,
@@ -5647,7 +5647,7 @@
       "url": "https://aceshop.no/product/star-shryke/",
       "history": [
         190,
-        190,
+        168,
         168,
         168,
         168,
@@ -5668,11 +5668,11 @@
       "url": "https://aceshop.no/product/z-lite-thrasher/",
       "history": [
         198,
-        198,
         175,
         175,
         175,
         150,
+        175,
         175
       ]
     },
@@ -5689,7 +5689,7 @@
       "url": "https://www.discexpress.se/products/engine-neutron",
       "history": [
         213,
-        213,
+        188,
         188,
         188,
         188,
@@ -5710,11 +5710,11 @@
       "url": "https://aceshop.no/product/sl-neutron-echo-silas-schultz-2026-world-champion/",
       "history": [
         213,
-        213,
         187,
         187,
         187,
         181,
+        187,
         187
       ]
     },
@@ -5731,7 +5731,7 @@
       "url": "https://www.discexpress.se/products/parachute-neutron-soft",
       "history": [
         213,
-        213,
+        188,
         188,
         188,
         188,
@@ -5752,7 +5752,7 @@
       "url": "https://www.discexpress.se/products/pilot-electron-cosmic-medium",
       "history": [
         168,
-        168,
+        150,
         150,
         150,
         150,
@@ -5772,12 +5772,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/challenger-putter-line-soft",
       "history": [
-        165,
         168,
         150,
         150,
         150,
         129,
+        150,
         150
       ]
     },
@@ -5793,12 +5793,12 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/axiom-fission-crave/",
       "history": [
-        224,
         227,
         201,
         201,
         201,
         189,
+        201,
         201
       ]
     },
@@ -5814,12 +5814,12 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/mvp-eclipse-tesla/",
       "history": [
-        224,
         227,
         201,
         201,
         201,
         196,
+        201,
         201
       ]
     },
@@ -5835,8 +5835,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/axiom-eclipse-defy/",
       "history": [
-        211,
         212,
+        189,
         189,
         189,
         189,
@@ -5857,11 +5857,11 @@
       "url": "https://www.discexpress.se/products/vulture-z-line",
       "history": [
         228,
-        228,
         203,
         203,
         203,
         171,
+        202,
         202
       ]
     },
@@ -5878,11 +5878,11 @@
       "url": "https://www.krokholdgs.no/products/c-line-fd2-20th-anniversary-edition",
       "history": [
         280,
-        280,
         249,
         249,
         249,
         218,
+        249,
         249
       ]
     },
@@ -5899,7 +5899,7 @@
       "url": "https://www.discexpress.se/products/judge-classic-blend",
       "history": [
         145,
-        145,
+        131,
         131,
         131,
         131,
@@ -5919,12 +5919,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/entropy-electron-soft",
       "history": [
-        193,
         194,
         174,
         174,
         174,
         158,
+        174,
         174
       ]
     },
@@ -5941,7 +5941,7 @@
       "url": "https://aceshop.no/product/sl-cosmic-neutron-drift/",
       "history": [
         203,
-        203,
+        182,
         182,
         182,
         182,
@@ -5962,10 +5962,10 @@
       "url": "https://www.discexpress.se/products/xd-halo-nexus-40th-anniversary",
       "history": [
         203,
-        203,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -5982,12 +5982,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/sled-z",
       "history": [
-        232,
         224,
         203,
         203,
         203,
         188,
+        202,
         202
       ]
     },
@@ -6004,7 +6004,7 @@
       "url": "https://aceshop.no/product/jeremy-koling-signature-star-aviarx3/",
       "history": [
         184,
-        184,
+        168,
         168,
         168,
         168,
@@ -6025,7 +6025,7 @@
       "url": "https://aceshop.no/product/star-tl3/",
       "history": [
         184,
-        184,
+        168,
         168,
         168,
         168,
@@ -6045,8 +6045,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/mvp-neutron-uplink/",
       "history": [
-        203,
         205,
+        187,
         187,
         187,
         187,
@@ -6067,7 +6067,7 @@
       "url": "https://aceshop.no/product/champion-orc/",
       "history": [
         184,
-        184,
+        168,
         168,
         168,
         168,
@@ -6088,11 +6088,11 @@
       "url": "https://aceshop.no/product/esp-force-paul-mcbeth-signature-series/",
       "history": [
         198,
-        198,
         182,
         182,
         182,
         150,
+        182,
         182
       ]
     },
@@ -6109,7 +6109,7 @@
       "url": "https://aceshop.no/product/axiom-fission-vanish/",
       "history": [
         213,
-        213,
+        196,
         196,
         196,
         196,
@@ -6130,8 +6130,8 @@
       "url": "https://www.discexpress.se/products/sword-tournament-x",
       "history": [
         209,
-        209,
         193,
+        164,
         164,
         164,
         164,
@@ -6151,11 +6151,11 @@
       "url": "https://www.discexpress.se/products/d-model-os-ace-pro-flex",
       "history": [
         194,
-        194,
         179,
         179,
         179,
         156,
+        178,
         178
       ]
     },
@@ -6171,12 +6171,12 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/magnet-putter-line-soft",
       "history": [
-        155,
         162,
         150,
         150,
         150,
         136,
+        150,
         150
       ]
     },
@@ -6192,8 +6192,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/lucid-emac-truth/",
       "history": [
-        171,
         173,
+        161,
         161,
         161,
         161,
@@ -6213,8 +6213,8 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/mvp-eclipse-resistor/",
       "history": [
-        224,
         227,
+        210,
         210,
         210,
         210,
@@ -6235,7 +6235,7 @@
       "url": "https://www.discexpress.se/products/jet-neutron",
       "history": [
         203,
-        203,
+        188,
         188,
         188,
         188,
@@ -6256,8 +6256,8 @@
       "url": "https://aceshop.no/product/k1-reko/",
       "history": [
         179,
-        179,
         168,
+        150,
         150,
         150,
         150,
@@ -6276,9 +6276,9 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/p2-p-line-flex-1-originals",
       "history": [
-        173,
         174,
         164,
+        145,
         145,
         145,
         145,
@@ -6298,8 +6298,8 @@
       "url": "https://aceshop.no/product/k1-gote/",
       "history": [
         178,
-        178,
         168,
+        150,
         150,
         150,
         150,
@@ -6319,8 +6319,8 @@
       "url": "https://aceshop.no/product/k1-svea/",
       "history": [
         178,
-        178,
         168,
+        164,
         164,
         164,
         164,
@@ -6340,11 +6340,11 @@
       "url": "https://aceshop.no/product/mvp-eclipse-servo/",
       "history": [
         213,
-        213,
         201,
         201,
         201,
         163,
+        201,
         201
       ]
     },
@@ -6361,7 +6361,7 @@
       "url": "https://aceshop.no/product/champion-leopard/",
       "history": [
         179,
-        179,
+        168,
         168,
         168,
         168,
@@ -6382,11 +6382,11 @@
       "url": "https://aceshop.no/product/mvp-neutron-terra/",
       "history": [
         198,
-        198,
         187,
         187,
         187,
         158,
+        187,
         187
       ]
     },
@@ -6403,8 +6403,8 @@
       "url": "https://aceshop.no/product/mvp-particl-proton-trail-james-conrad-halloween-team-series/",
       "history": [
         254,
-        254,
         238,
+        217,
         217,
         217,
         217,
@@ -6424,11 +6424,11 @@
       "url": "https://aceshop.no/product/star-boss/",
       "history": [
         178,
-        178,
         168,
         168,
         168,
         122,
+        168,
         168
       ]
     },
@@ -6444,9 +6444,9 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/greatful-dead-neo-splice-steal-your-blood/",
       "history": [
-        230,
         231,
         217,
+        188,
         188,
         188,
         188,
@@ -6466,7 +6466,7 @@
       "url": "https://www.discexpress.se/products/maiden-vip-air",
       "history": [
         174,
-        174,
+        164,
         164,
         164,
         164,
@@ -6487,7 +6487,7 @@
       "url": "https://aceshop.no/product/sl-neutron-boost-eagel-mcmahon-team-series/",
       "history": [
         213,
-        213,
+        201,
         201,
         201,
         201,
@@ -6507,11 +6507,11 @@
       "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/toro-star-calvin-heimburg",
       "history": [
-        223,
         194,
         184,
         184,
         184,
+        183,
         183,
         183
       ]
@@ -6528,1254 +6528,15 @@
       "bucket": "earlier-this-week",
       "url": "https://aceshop.no/product/pro-tern/",
       "history": [
-        194,
         155,
         147,
-        147,
-        147,
-        147,
-        147
-      ]
-    },
-    {
-      "discId": "latitude-sweep",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Grand",
-      "oldPrice": 278,
-      "newPrice": 159,
-      "pct": -43,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/sweep-grand-royal",
-      "history": [
-        278,
-        159,
-        160,
-        160,
-        160,
-        160,
-        159
-      ]
-    },
-    {
-      "discId": "latitude-rive",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Grand",
-      "oldPrice": 278,
-      "newPrice": 159,
-      "pct": -43,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/rive-grand-royal",
-      "history": [
-        278,
-        159,
-        160,
-        160,
-        160,
-        160,
-        159
-      ]
-    },
-    {
-      "discId": "axiom-coalesce",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Ethos",
-      "oldPrice": 266,
-      "newPrice": 155,
-      "pct": -42,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/coalesce-ethos",
-      "history": [
-        266,
-        155,
-        155,
-        155,
-        155,
-        155,
-        155
-      ]
-    },
-    {
-      "discId": "latitude-saint-pro",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Opto",
-      "oldPrice": 221,
-      "newPrice": 131,
-      "pct": -41,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/saint-pro-opto-line",
-      "history": [
-        221,
-        131,
-        131,
-        131,
-        131,
-        131,
-        131
-      ]
-    },
-    {
-      "discId": "discmania-enigma",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Neo",
-      "oldPrice": 230,
-      "newPrice": 136,
-      "pct": -41,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/evolution-neo-enigma",
-      "history": [
-        230,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "discmania-mutant",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Neo",
-      "oldPrice": 228,
-      "newPrice": 136,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/mutant-neo-evolution",
-      "history": [
-        228,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "discmania-dd3",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "S-Line",
-      "oldPrice": 242,
-      "newPrice": 145,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/dd3-s-line-originals-new",
-      "history": [
-        242,
-        145,
-        145,
-        145,
-        145,
-        145,
-        145
-      ]
-    },
-    {
-      "discId": "discraft-raptor",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 140,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/raptor-z-line",
-      "history": [
-        232,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "discraft-predator",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Big Z",
-      "oldPrice": 232,
-      "newPrice": 140,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/predator-big-z",
-      "history": [
-        232,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "discraft-surge",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 140,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/surge-ss-z-line",
-      "history": [
-        232,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "discraft-nuke-ss",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 140,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/nuke-ss-z-line",
-      "history": [
-        232,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "discraft-undertaker",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Big Z",
-      "oldPrice": 232,
-      "newPrice": 140,
-      "pct": -40,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/undertaker-big-z",
-      "history": [
-        232,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "discraft-crank",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z Lite",
-      "oldPrice": 228,
-      "newPrice": 140,
-      "pct": -39,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/crank-z-lite",
-      "history": [
-        228,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "discmania-astronaut",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Active",
-      "oldPrice": 183,
-      "newPrice": 112,
-      "pct": -39,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/astronaut-premium-active",
-      "history": [
-        183,
-        112,
-        112,
-        112,
-        112,
-        112,
-        112
-      ]
-    },
-    {
-      "discId": "kastaplast-sten",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K4",
-      "oldPrice": 196,
-      "newPrice": 121,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/sten-k4",
-      "history": [
-        196,
-        121,
-        121,
-        121,
-        121,
-        121,
-        121
-      ]
-    },
-    {
-      "discId": "latitude-sinus",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Zero Medium",
-      "oldPrice": 173,
-      "newPrice": 107,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
-      "history": [
-        173,
-        107,
-        107,
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
-      "discId": "discmania-notion",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Exo",
-      "oldPrice": 173,
-      "newPrice": 107,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/notion-exo-soft",
-      "history": [
-        173,
-        107,
-        107,
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
-      "discId": "discmania-logic",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Exo",
-      "oldPrice": 173,
-      "newPrice": 107,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/logic-exo-hard-evolution",
-      "history": [
-        173,
-        107,
-        107,
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
-      "discId": "innova-rollo",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "DX",
-      "oldPrice": 164,
-      "newPrice": 102,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/rollo-dx",
-      "history": [
-        164,
-        102,
-        102,
-        102,
-        102,
-        102,
-        102
-      ]
-    },
-    {
-      "discId": "kastaplast-nord",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K3 Hard",
-      "oldPrice": 180,
-      "newPrice": 112,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/nord-k3-hard",
-      "history": [
-        180,
-        112,
-        112,
-        112,
-        112,
-        112,
-        112
-      ]
-    },
-    {
-      "discId": "dynamic-justice",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Lucid",
-      "oldPrice": 213,
-      "newPrice": 131,
-      "pct": -38,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/justice-lucid",
-      "history": [
-        213,
-        131,
-        131,
-        131,
-        131,
-        131,
-        131
-      ]
-    },
-    {
-      "discId": "kastaplast-jrn",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K3",
-      "oldPrice": 178,
-      "newPrice": 112,
-      "pct": -37,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/jarn-k3",
-      "history": [
-        178,
-        112,
-        112,
-        112,
-        112,
-        112,
-        112
-      ]
-    },
-    {
-      "discId": "discraft-malita",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": null,
-      "oldPrice": 261,
-      "newPrice": 164,
-      "pct": -37,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/malita-prototype-paul-mcbeth-collection",
-      "history": [
-        261,
-        164,
-        164,
-        164,
-        164,
-        164,
-        164
-      ]
-    },
-    {
-      "discId": "discmania-glacier",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "C-Line Horizon",
-      "oldPrice": 264,
-      "newPrice": 169,
-      "pct": -36,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/glacier-c-line-horizon-gannon-buhr",
-      "history": [
-        264,
-        169,
-        169,
-        169,
-        169,
-        169,
-        169
-      ]
-    },
-    {
-      "discId": "latitude-mighty",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Grand",
-      "oldPrice": 250,
-      "newPrice": 159,
-      "pct": -36,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/mighty-grand-royal",
-      "history": [
-        250,
-        159,
-        160,
-        160,
-        160,
-        160,
-        159
-      ]
-    },
-    {
-      "discId": "discraft-roost",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Putter Line Soft",
-      "oldPrice": 168,
-      "newPrice": 107,
-      "pct": -36,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/roost",
-      "history": [
-        168,
-        107,
-        107,
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
-      "discId": "discmania-link",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Exo",
-      "oldPrice": 161,
-      "newPrice": 107,
-      "pct": -34,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/link-hard-exo",
-      "history": [
-        161,
-        107,
-        107,
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
-      "discId": "discraft-sol",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "ESP",
-      "oldPrice": 228,
-      "newPrice": 155,
-      "pct": -32,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/sol-esp",
-      "history": [
-        228,
-        155,
-        155,
-        155,
-        155,
-        155,
-        155
-      ]
-    },
-    {
-      "discId": "discraft-zeus",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "ESP",
-      "oldPrice": 234,
-      "newPrice": 164,
-      "pct": -30,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/zeus-esp-paul-mcbeth",
-      "history": [
-        234,
-        164,
-        164,
-        164,
-        164,
-        164,
-        164
-      ]
-    },
-    {
-      "discId": "discraft-hades",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "ESP",
-      "oldPrice": 234,
-      "newPrice": 164,
-      "pct": -30,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/hades-paul-mcbeth",
-      "history": [
-        234,
-        164,
-        164,
-        164,
-        164,
-        164,
-        164
-      ]
-    },
-    {
-      "discId": "innova-fox",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Champion",
-      "oldPrice": 192,
-      "newPrice": 136,
-      "pct": -29,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/fox-champion",
-      "history": [
-        192,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "discraft-meteor",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 198,
-      "newPrice": 140,
-      "pct": -29,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/meteor-z-line",
-      "history": [
-        198,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "innova-roadrunner",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Halo Star",
-      "oldPrice": 223,
-      "newPrice": 159,
-      "pct": -29,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/roadrunner-halo-star",
-      "history": [
-        223,
-        159,
-        160,
-        160,
-        160,
-        160,
-        159
-      ]
-    },
-    {
-      "discId": "kastaplast-guld",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K1 Glow",
-      "oldPrice": 228,
-      "newPrice": 164,
-      "pct": -28,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/guld-k1-glow",
-      "history": [
-        228,
-        164,
-        164,
-        164,
-        164,
-        164,
-        164
-      ]
-    },
-    {
-      "discId": "kastaplast-vass",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K1 Glow",
-      "oldPrice": 228,
-      "newPrice": 164,
-      "pct": -28,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/vass-k1-glow",
-      "history": [
-        228,
-        164,
-        164,
-        164,
-        164,
-        164,
-        164
-      ]
-    },
-    {
-      "discId": "discmania-instinct",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Neo",
-      "oldPrice": 188,
-      "newPrice": 136,
-      "pct": -28,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/evolution-neo-instinct",
-      "history": [
-        188,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "discmania-p2x",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "C-Line Glow",
-      "oldPrice": 206,
-      "newPrice": 150,
-      "pct": -27,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/p2x-c-line-glow-triple-stamp-discmania-challenge",
-      "history": [
-        206,
-        150,
-        150,
-        150,
-        150,
-        150,
-        150
-      ]
-    },
-    {
-      "discId": "innova-sidewinder",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Star",
-      "oldPrice": 184,
-      "newPrice": 136,
-      "pct": -26,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/sidewinder-star-1",
-      "history": [
-        184,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "westside-harp",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "BT Soft",
-      "oldPrice": 145,
-      "newPrice": 107,
-      "pct": -26,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/harp-bt-soft",
-      "history": [
-        145,
-        107,
-        107,
-        107,
-        107,
-        107,
-        107
-      ]
-    },
-    {
-      "discId": "latitude-compass",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Gold",
-      "oldPrice": 171,
-      "newPrice": 131,
-      "pct": -23,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/compass-gold-line",
-      "history": [
-        171,
-        131,
-        131,
-        131,
-        131,
-        131,
-        131
-      ]
-    },
-    {
-      "discId": "discraft-cicada",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 178,
-      "newPrice": 140,
-      "pct": -21,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/cicada-z",
-      "history": [
-        178,
-        140,
-        141,
-        141,
-        141,
-        136,
-        140
-      ]
-    },
-    {
-      "discId": "discraft-nuke",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 174,
-      "newPrice": 140,
-      "pct": -20,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/nuke-z-ricky-wysocki-signature",
-      "history": [
-        174,
-        140,
-        141,
-        141,
-        141,
-        140,
-        140
-      ]
-    },
-    {
-      "discId": "innova-tern",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Proto Glow",
-      "oldPrice": 194,
-      "newPrice": 155,
-      "pct": -20,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/tern-champion-proto-glow",
-      "history": [
-        194,
-        155,
         147,
         147,
         147,
         147,
         147
-      ]
-    },
-    {
-      "discId": "innova-wombat3",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Star",
-      "oldPrice": 164,
-      "newPrice": 136,
-      "pct": -17,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/wombat3-star",
-      "history": [
-        164,
-        135,
-        136,
-        136,
-        136,
-        136,
-        136
-      ]
-    },
-    {
-      "discId": "latitude-savior",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Grand",
-      "oldPrice": 192,
-      "newPrice": 159,
-      "pct": -17,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/savior-grand-royal",
-      "history": [
-        192,
-        159,
-        160,
-        145,
-        145,
-        145,
-        145
-      ]
-    },
-    {
-      "discId": "innova-charger",
-      "store": "wearediscgolf",
-      "storeName": "We Are Disc Golf",
-      "plastic": "Star",
-      "oldPrice": 228,
-      "newPrice": 194,
-      "pct": -15,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://wearediscgolf.no/produkt/star-charger-bottom-stamp-u-dye-173-175g/",
-      "history": [
-        228,
-        194,
-        168,
-        168,
-        168,
-        168,
-        168
-      ]
-    },
-    {
-      "discId": "innova-toro",
-      "store": "wearediscgolf",
-      "storeName": "We Are Disc Golf",
-      "plastic": "Star",
-      "oldPrice": 223,
-      "newPrice": 194,
-      "pct": -13,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://wearediscgolf.no/produkt/star-toro-bottom-stamp-u-dye-173-175g/",
-      "history": [
-        223,
-        194,
-        184,
-        184,
-        184,
-        183,
-        183
-      ]
-    },
-    {
-      "discId": "latitude-diamond",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Gold",
-      "oldPrice": 145,
-      "newPrice": 131,
-      "pct": -10,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/diamond-gold-line",
-      "history": [
-        145,
-        131,
-        131,
-        131,
-        131,
-        131,
-        131
-      ]
-    },
-    {
-      "discId": "discraft-scorch",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 192,
-      "newPrice": 174,
-      "pct": -9,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/scorch-fuzed-z-flame",
-      "history": [
-        192,
-        174,
-        174,
-        164,
-        164,
-        150,
-        164
-      ]
-    },
-    {
-      "discId": "mvp-particle",
-      "store": "frisbeebutikken",
-      "storeName": "Frisbeebutikken",
-      "plastic": "Particle Proton",
-      "oldPrice": 278,
-      "newPrice": 255,
-      "pct": -8,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://frisbeebutikken.no/products/particle-proton-paradox-mvp-circuit-challenge-2026",
-      "history": [
-        278,
-        255,
-        222,
-        222,
-        222,
-        222,
-        222
-      ]
-    },
-    {
-      "discId": "latitude-honor",
-      "store": "arcticdisc",
-      "storeName": "Arctic Disc",
-      "plastic": "Grand",
-      "oldPrice": 278,
-      "newPrice": 257,
-      "pct": -8,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://arcticdisc.no/products/grand-honor",
-      "history": [
-        278,
-        257,
-        217,
-        207,
-        207,
-        207,
-        207
-      ]
-    },
-    {
-      "discId": "latitude-strive",
-      "store": "arcticdisc",
-      "storeName": "Arctic Disc",
-      "plastic": "Grand",
-      "oldPrice": 278,
-      "newPrice": 257,
-      "pct": -8,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://arcticdisc.no/products/grand-strive",
-      "history": [
-        278,
-        257,
-        257,
-        207,
-        207,
-        207,
-        207
-      ]
-    },
-    {
-      "discId": "latitude-fire",
-      "store": "arcticdisc",
-      "storeName": "Arctic Disc",
-      "plastic": "Clear",
-      "oldPrice": 278,
-      "newPrice": 257,
-      "pct": -8,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://arcticdisc.no/products/clear-fire",
-      "history": [
-        278,
-        257,
-        224,
-        207,
-        207,
-        207,
-        207
-      ]
-    },
-    {
-      "discId": "prodigy-a5",
-      "store": "frisbeebutikken",
-      "storeName": "Frisbeebutikken",
-      "plastic": "300",
-      "oldPrice": 218,
-      "newPrice": 201,
-      "pct": -8,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://frisbeebutikken.no/products/300-a5-ultra-soft",
-      "history": [
-        218,
-        201,
-        201,
-        201,
-        201,
-        201,
-        201
-      ]
-    },
-    {
-      "discId": "mvp-shift",
-      "store": "arcticdisc",
-      "storeName": "Arctic Disc",
-      "plastic": "Neutron",
-      "oldPrice": 258,
-      "newPrice": 241,
-      "pct": -7,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://arcticdisc.no/products/cosmic-neutron-shift-st-jude-foundraiser",
-      "history": [
-        258,
-        241,
-        189,
-        189,
-        189,
-        189,
-        189
-      ]
-    },
-    {
-      "discId": "discmania-steady",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": null,
-      "oldPrice": 164,
-      "newPrice": 155,
-      "pct": -5,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/cinnamon-steady",
-      "history": [
-        164,
-        155,
-        155,
-        155,
-        155,
-        129,
-        155
-      ]
-    },
-    {
-      "discId": "mvp-nomad",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Electron",
-      "oldPrice": 188,
-      "newPrice": 179,
-      "pct": -5,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.krokholdgs.no/products/electron-nomad-james-conrad-edition-classic",
-      "history": [
-        188,
-        179,
-        147,
-        147,
-        147,
-        144,
-        147
-      ]
-    },
-    {
-      "discId": "mvp-balance",
-      "store": "frisbeebutikken",
-      "storeName": "Frisbeebutikken",
-      "plastic": "Neutron",
-      "oldPrice": 244,
-      "newPrice": 232,
-      "pct": -5,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://frisbeebutikken.no/products/neutron-balance",
-      "history": [
-        244,
-        232,
-        232,
-        232,
-        232,
-        232,
-        232
-      ]
-    },
-    {
-      "discId": "innova-firebird",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Proto Glow",
-      "oldPrice": 164,
-      "newPrice": 155,
-      "pct": -5,
-      "date": "2026-11-23",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/firebird-champion-proto-glow",
-      "history": [
-        164,
-        155,
-        136,
-        136,
-        136,
-        136,
-        136
       ]
     }
   ],
-  "totalDrops": 370
+  "totalDrops": 311
 }

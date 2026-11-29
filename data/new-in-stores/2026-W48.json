@@ -251,6 +251,25 @@
       ]
     },
     {
+      "discId": "innova-sync",
+      "name": "Sync",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-release",
+      "plastic": "R-Pro",
+      "edition": null,
+      "firstSeenMs": 1795426149147,
+      "price": 229,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 229,
+          "url": "https://frisbeebutikken.no/products/r-pro-proto-glow-sync"
+        }
+      ]
+    },
+    {
       "discId": "westside-underworld",
       "name": "Underworld",
       "brand": "Westside Discs",
@@ -310,6 +329,25 @@
           "storeName": "Starframe",
           "price": 329,
           "url": "https://www.starframe.no/products/clear-moonshine-peak"
+        }
+      ]
+    },
+    {
+      "discId": "innova-fox",
+      "name": "Fox",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Halo Champion",
+      "edition": null,
+      "firstSeenMs": 1795684965182,
+      "price": 309,
+      "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 309,
+          "url": "https://www.starframe.no/products/halo-champion-fox-limited-edition"
         }
       ]
     },
@@ -493,12 +531,12 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1795581655001,
-      "price": 273,
+      "price": 298,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 273,
+          "price": 298,
           "url": "https://frisbeebutikken.no/products/eclipse-vanish"
         }
       ]
@@ -556,12 +594,12 @@
       "plastic": "Total Eclipse",
       "edition": null,
       "firstSeenMs": 1795511982133,
-      "price": 300,
+      "price": 328,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 300,
+          "price": 328,
           "url": "https://frisbeebutikken.no/products/total-eclipse-hex"
         }
       ]
@@ -577,6 +615,12 @@
       "firstSeenMs": 1795426259037,
       "price": 288,
       "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 324,
+          "url": "https://kvamdgs.no/products/q-line-premier-essence"
+        },
         {
           "store": "starframe",
           "storeName": "Starframe",
@@ -648,31 +692,6 @@
       ]
     },
     {
-      "discId": "innova-fox",
-      "name": "Fox",
-      "brand": "Innova",
-      "image": "",
-      "type": "new-at-store",
-      "plastic": "Halo Champion",
-      "edition": "Limited Edition",
-      "firstSeenMs": 1795426149147,
-      "price": 305,
-      "stores": [
-        {
-          "store": "frisbeebutikken",
-          "storeName": "Frisbeebutikken",
-          "price": 305,
-          "url": "https://frisbeebutikken.no/products/halo-champion-fox-limited-edition"
-        },
-        {
-          "store": "starframe",
-          "storeName": "Starframe",
-          "price": 309,
-          "url": "https://www.starframe.no/products/halo-champion-fox-limited-edition"
-        }
-      ]
-    },
-    {
       "discId": "latitude-explorer",
       "name": "Explorer",
       "brand": "Latitude 64",
@@ -730,25 +749,6 @@
       ]
     },
     {
-      "discId": "innova-sync",
-      "name": "Sync",
-      "brand": "Innova",
-      "image": "",
-      "type": "new-at-store",
-      "plastic": "R-Pro",
-      "edition": null,
-      "firstSeenMs": 1795426149147,
-      "price": 229,
-      "stores": [
-        {
-          "store": "frisbeebutikken",
-          "storeName": "Frisbeebutikken",
-          "price": 229,
-          "url": "https://frisbeebutikken.no/products/r-pro-proto-glow-sync"
-        }
-      ]
-    },
-    {
       "discId": "discraft-zone-os",
       "name": "Zone OS",
       "brand": "Discraft",
@@ -769,5 +769,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-11-28T04:52:13.693Z"
+  "generated": "2026-11-29T04:51:10.309Z"
 }
