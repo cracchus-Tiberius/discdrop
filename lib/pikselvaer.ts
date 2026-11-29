@@ -125,7 +125,7 @@ export function trailPixels(): TrailPixel[] {
     return {
       x: r1(lerp(59, 34, t)),
       y: r1(lerp(35.5, 25, t) + (rnd() - 0.5) * 2.4),
-      size: Math.round(lerp(9, 3, t)),
+      size: Math.round(lerp(12, 4, t)),
       opacity: Math.round(lerp(1, 0.45, t) * 100) / 100,
       duration: TRAIL_CYCLE,
       delay: Math.round(i * TRAIL_STEP * 100) / 100,

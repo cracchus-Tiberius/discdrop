@@ -282,11 +282,11 @@ body {
   }
   48% {
     opacity: 0;
-    transform: translate(-10px, -4px) scale(0.7);
+    transform: translate(-14px, -5px) scale(0.7);
   }
   100% {
     opacity: 0;
-    transform: translate(-10px, -4px) scale(0.7);
+    transform: translate(-14px, -5px) scale(0.7);
   }
 }
 /* Weather: a full-height, zero-width column per particle, translated by its

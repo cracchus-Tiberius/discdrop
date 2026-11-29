@@ -19,6 +19,7 @@ const TYPE_LINKS = [
 ];
 
 const TRAIL = trailPixels();
+const r2 = (n: number) => Math.round(n * 100) / 100;
 
 /**
  * The homepage's top: one photo of the same hilltop basket dressed for the
@@ -66,8 +67,10 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
                 {
                   left: `${p.x}%`,
                   top: `${p.y}%`,
-                  width: p.size,
-                  height: p.size,
+                  // Grows with the photo on wide screens (0.07 % of its width
+                  // per px of size), never below the px size on a phone.
+                  width: `max(${p.size}px, ${r2(p.size * 0.07)}%)`,
+                  aspectRatio: "1",
                   background: look.trail,
                   boxShadow: `0 0 ${p.size}px ${look.trail}`,
                   "--dd-o": p.opacity,
