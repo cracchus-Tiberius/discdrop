@@ -6,6 +6,11 @@ import { HERO_WIDTHS, SEASONS, heroSrcSet, seasonFor } from "./season.ts";
 test("seasonFor follows the meteorological seasons", () => {
   const at = (iso: string) => seasonFor(new Date(iso));
   assert.equal(at("2026-12-01T00:00:00Z"), "vinter");
+  assert.equal(at("2026-12-09T23:59:59Z"), "vinter");
+  assert.equal(at("2026-12-10T00:00:00Z"), "jul");
+  assert.equal(at("2026-12-31T12:00:00Z"), "jul");
+  assert.equal(at("2027-01-06T23:59:59Z"), "jul");
+  assert.equal(at("2027-01-07T00:00:00Z"), "vinter");
   assert.equal(at("2027-01-15T12:00:00Z"), "vinter");
   assert.equal(at("2027-02-28T23:59:59Z"), "vinter");
   assert.equal(at("2027-03-01T00:00:00Z"), "var");

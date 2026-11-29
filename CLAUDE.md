@@ -129,11 +129,19 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   app/favicon.ico, app/apple-icon.png, public/icon-192/512.png) is the mark
   on a dd-ink tile.
 - Seasons, lib/season.ts: vinter Dec-Feb, vår Mar-May, sommer Jun-Aug, høst
-  Sep-Nov, picked from the BUILD date (static export, rebuilt daily). Each
-  season has one 16:9 hero photo of the same hilltop basket
+  Sep-Nov, plus jul 10 Dec - 6 Jan inside winter (Tobba, 2026-11-29), picked
+  from the BUILD date (static export, rebuilt daily). Each season has one
+  16:9 hero photo of the same hilltop basket
   (public/images/hero/kolle-<season>-<768|1280|1920|2688>.webp) and its own
   share image (public/og-<season>.jpg, which BRAND_OG_IMAGE points at).
-  Text on the photo is dark except in winter (SEASON_TEXT_TONE).
+  Text on the photo is dark except in winter and jul (SEASON_TEXT_TONE).
+  The photos carry NO pixel trail (removed in Higgsfield 2026-11-29, from
+  the original jobs): the trail is drawn in code so it can move. Any new or
+  re-generated season photo must keep the disc where it is (its trailing rim
+  at 59 % / 35.5 % of the photo) and have no trail baked in. The jul photo
+  is a GPT Image 2.6 edit of the winter one (Santa's sleigh by the moon,
+  Santa hat on the basket, string lights); the share image moves the logo
+  down on jul so it does not cover the sleigh.
 - Anything on a photo sits on frosted glass: the `glass` utility (paper at
   62 % + blur, near-opaque fallback without backdrop-filter), dark text.
   White text straight on the photo was unreadable on bright skies.
@@ -145,7 +153,8 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   with body:has(.dd-bottomnav)), the homepage hero (components/SeasonHero.tsx)
   and the price ticker under it (components/PrisTicker.tsx).
 - Pikselvær (lib/pikselvaer.ts + "Seasonal hero" in globals.css): Ken Burns
-  on the photo, the trail behind the disc twinkling, the season's weather
+  on the photo, the pixel trail pulsing off the disc's trailing rim (pixels
+  light from the disc outwards, drift back and fade), the season's weather
   drifting (pollen rises in summer/spring, leaves and snow fall). CSS only,
   deterministic (same season = same sky, so SSR and hydration agree), and
   prefers-reduced-motion stops all of it. The trail sits in the PHOTO's
@@ -153,6 +162,13 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   is what keeps it on the disc at every viewport. The season is passed down
   from app/page.tsx (server) — never computed in a client component, which
   would re-decide it from the visitor's clock.
+- Plastic on the disc page (Tobba, 2026-11-29, option A): two steps, family
+  then variant (K1 -> Glow/Soft/Grind …), split by VARIANT_WORDS in
+  lib/plastic.ts (checked against all 266 live plastic strings). The page
+  opens on "Billigst", and the best-price card and every row name the
+  plastic. A chip's number is the cheapest LANDED price for that plastic,
+  never a count — "K3 fra 150 kr · 3" was read as nonsense and the count
+  went.
 - Names: "Hot Drops" and "Siste drops" are gone — users couldn't tell them
   apart. Special editions become a badge instead.
 

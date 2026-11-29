@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert";
-import { plasticKey, groupPlastics, defaultPlasticKey } from "./plastic.ts";
+import { plasticKey, groupPlastics, defaultPlasticKey, splitPlastic, groupFamilies } from "./plastic.ts";
 
 const e = (plastic: string | null, storeKey: string, price: number, inStock = true) =>
   ({ plastic, storeKey, price, inStock });
@@ -71,4 +71,24 @@ test("a plastic nobody has in stock does not become the default", () => {
 test("entries with no plastic are skipped, not grouped under an empty label", () => {
   assert.deepStrictEqual(groupPlastics([e(null, "a", 205)]), []);
   assert.strictEqual(defaultPlasticKey([]), null);
+});
+
+test("splitPlastic separates the base plastic from its variant words", () => {
+  assert.deepStrictEqual(splitPlastic("K1 Soft Glow"), { family: "K1", variant: "Soft Glow" });
+  assert.deepStrictEqual(splitPlastic("Cosmic Neutron"), { family: "Neutron", variant: "Cosmic" });
+  assert.deepStrictEqual(splitPlastic("Proto Glow Halo Star"), { family: "Star", variant: "Proto Glow Halo" });
+  assert.deepStrictEqual(splitPlastic("I-Dye Champion"), { family: "Champion", variant: "I-Dye" });
+  assert.deepStrictEqual(splitPlastic("K1"), { family: "K1", variant: null });
+  // Made only of variant words: keeps its own name, never cut to nothing.
+  assert.deepStrictEqual(splitPlastic("Metal Flake"), { family: "Metal Flake", variant: null });
+  assert.deepStrictEqual(splitPlastic("Tour Series"), { family: "Tour Series", variant: null });
+});
+
+test("groupFamilies puts Berg's eleven plastics into K3 and K1", () => {
+  const labels = ["K1", "K1 Glow", "K1 Soft", "K1 Hard", "K1 Grind", "K1 Swirl", "K1 Hard Glow", "K1 Soft Glow", "K3", "K3 Hard", "K3 Glow"];
+  const groups = groupPlastics(labels.map((plastic, i) => ({ plastic, inStock: true, price: 100 + i, storeKey: `s${i}` })));
+  const fams = groupFamilies(groups);
+  assert.deepStrictEqual(fams.map((f) => [f.label, f.members.length]), [["K1", 8], ["K3", 3]]);
+  const k1 = fams.find((f) => f.label === "K1")!;
+  assert.deepStrictEqual(k1.members.map((m) => m.variantLabel).sort(), ["Glow", "Grind", "Hard", "Hard Glow", "Soft", "Soft Glow", "Swirl", "Vanlig"]);
 });
