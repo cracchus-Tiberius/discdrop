@@ -22,12 +22,22 @@ test("each season gets its configured weather, inside the frame", () => {
   }
 });
 
-test("the trail runs from the disc out to the upper left, shrinking", () => {
+test("the trail runs from the disc out to the upper left, shrinking and fading", () => {
   const t = trailPixels();
-  assert.equal(t.length, 10);
-  assert.equal(t[0].x, 60);
+  assert.equal(t.length, 14);
+  assert.equal(t[0].x, 59);
   for (let i = 1; i < t.length; i++) {
     assert.ok(t[i].x < t[i - 1].x);
     assert.ok(t[i].size <= t[i - 1].size);
+    assert.ok(t[i].opacity <= t[i - 1].opacity);
+  }
+});
+
+test("the trail lights from the disc outwards, inside one cycle", () => {
+  const t = trailPixels();
+  assert.equal(t[0].delay, 0);
+  for (let i = 1; i < t.length; i++) {
+    assert.ok(t[i].delay > t[i - 1].delay);
+    assert.ok(t[i].delay < t[i].duration);
   }
 });
