@@ -72,16 +72,17 @@ export type TrailPixel = {
   size: number;
   /** Brightest the pixel gets: full at the disc, fainter further out. */
   opacity: number;
-  /** One cycle of the trail, the same for every pixel. */
+  /** Near the disc some pixels burn hotter: the season's colour mixed toward white. */
+  hot: boolean;
+  /** One shimmer cycle, the same for every pixel. */
   duration: number;
-  /** When in the cycle this pixel lights: the disc end first, the tail last. */
+  /** Negative, so the trail is already lit on first paint; nearer the disc runs ahead. */
   delay: number;
 };
 
-/** Seconds for one pass of the trail, and the stagger between pixels. */
-export const TRAIL_CYCLE = 2.6;
-const TRAIL_STEP = 0.07;
-const TRAIL_COUNT = 14;
+/** One shimmer cycle of the trail, and how many pixels it has. */
+export const TRAIL_CYCLE = 2.4;
+const TRAIL_COUNT = 110;
 
 /** Small LCG — deterministic, so SSR and hydration produce the same sky. */
 function rng(seed: number) {
@@ -106,29 +107,40 @@ export function weatherFor(season: Season): Particle[] {
     motion: w.motion,
     duration: r1(lerp(w.seconds[0], w.seconds[1], rnd())),
     delay: r1(-rnd() * 16),
-    sway: r1(lerp(3, 6, rnd())),
+    sway: r1(lerp(3.5, 6.5, rnd())),
   }));
 }
 
 /**
- * Fourteen pixels from the disc's trailing rim in the photo (59 % across,
- * 35.5 % down) out to the upper left, shrinking and fading as they go. They
- * light one after another from the disc outwards and drift off as they fade,
- * so the trail reads as shed by a disc in flight (app/globals.css,
- * ddTrail). The same coordinates hold in every photo — it is one scene,
+ * The trail as Higgsfield first painted it into the photos (Tobba,
+ * 2026-11-29: "stående, men med bevegelse"): a dense band of square pixels
+ * from the disc's trailing rim (60 % across, 34.5 % down) out to the upper
+ * left (30 %, 22.5 %), thick and hot at the disc, thinning, shrinking and
+ * fading toward the tail. Measured off the original 2026-11-28 photos.
+ *
+ * It is always lit. What moves is a shimmer that runs outward from the disc
+ * (each pixel dims and drifts back a few px, then returns; app/globals.css,
+ * ddTrail), so it reads as a streak still being shed, not a flash that
+ * comes and goes. The same coordinates hold in every photo: one scene,
  * re-dressed per season.
  */
 export function trailPixels(): TrailPixel[] {
   const rnd = rng(11);
-  return Array.from({ length: TRAIL_COUNT }, (_, i) => {
-    const t = i / (TRAIL_COUNT - 1);
+  return Array.from({ length: TRAIL_COUNT }, () => {
+    // More pixels near the disc than out in the tail.
+    const t = Math.pow(rnd(), 1.15);
+    const spread = lerp(2.8, 0.5, t);
+    const big = lerp(7, 13, rnd());
+    const small = lerp(3.5, 6.5, rnd());
     return {
-      x: r1(lerp(59, 34, t)),
-      y: r1(lerp(35.5, 25, t) + (rnd() - 0.5) * 2.4),
-      size: Math.round(lerp(12, 4, t)),
-      opacity: Math.round(lerp(1, 0.45, t) * 100) / 100,
+      x: r1(lerp(60, 30, t) + (rnd() - 0.5) * 1.2),
+      // A slight sag: the band rises faster near the disc than in the tail.
+      y: r1(lerp(34.5, 22.5, Math.pow(t, 0.85)) + (rnd() - 0.5) * 2 * spread),
+      size: Math.round(lerp(big, small, t)),
+      opacity: Math.round(lerp(1, 0.55, t) * lerp(0.75, 1, rnd()) * 100) / 100,
+      hot: t < 0.35 && rnd() < 0.45,
       duration: TRAIL_CYCLE,
-      delay: Math.round(i * TRAIL_STEP * 100) / 100,
+      delay: -Math.round((t * 1.6 + rnd() * 0.5) * 100) / 100,
     };
   });
 }

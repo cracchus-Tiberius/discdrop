@@ -263,25 +263,28 @@ h3 {
     transform: scale(1.07) translate(-1%, -0.6%);
   }
 }
-/* The trail: each pixel lights at its spot, then drifts back along the
-   flight line and fades. Staggered from the disc outwards (lib/pikselvaer.ts),
-   so a pulse runs off the disc's trailing edge once per cycle. */
+/* The trail is always lit (Tobba, 2026-11-29): each pixel dims and drifts a
+   few px back along the trail, then returns. Delays are negative and grow
+   toward the tail (lib/pikselvaer.ts), so the shimmer runs outward from the
+   disc. */
 @keyframes ddTrail {
-  0% {
-    opacity: 0;
-    transform: translate(0, 0) scale(0.5);
-  }
-  9% {
-    opacity: var(--dd-o, 1);
-    transform: translate(0, 0) scale(1);
-  }
-  48% {
-    opacity: 0;
-    transform: translate(-14px, -5px) scale(0.7);
-  }
+  0%,
   100% {
-    opacity: 0;
-    transform: translate(-14px, -5px) scale(0.7);
+    opacity: var(--dd-o, 1);
+    transform: translate(0, 0);
+  }
+  50% {
+    opacity: calc(var(--dd-o, 1) * 0.45);
+    transform: translate(-5px, -1.5px);
+  }
+}
+@keyframes ddTrailGlow {
+  0%,
+  100% {
+    opacity: 0.85;
+  }
+  50% {
+    opacity: 0.55;
   }
 }
 /* Weather: a full-height, zero-width column per particle, translated by its
@@ -329,8 +332,14 @@ h3 {
   animation: ddKenBurns 22s ease-in-out infinite alternate;
 }
 .dd-trail {
-  opacity: 0;
-  animation: ddTrail var(--dd-d, 2.6s) ease-out var(--dd-delay, 0s) infinite;
+  opacity: var(--dd-o, 1);
+  translate: -50% -50%;
+  animation: ddTrail var(--dd-d, 2.4s) ease-in-out var(--dd-delay, 0s) infinite;
+}
+.dd-trail-glow {
+  translate: 0 -50%;
+  filter: blur(6px);
+  animation: ddTrailGlow 2.4s ease-in-out infinite;
 }
 .dd-weather-col {
   position: absolute;
@@ -367,6 +376,7 @@ h3 {
 @media (prefers-reduced-motion: reduce) {
   .dd-kenburns,
   .dd-trail,
+  .dd-trail-glow,
   .dd-marquee {
     animation: none;
   }
