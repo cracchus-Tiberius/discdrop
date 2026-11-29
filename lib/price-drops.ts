@@ -22,7 +22,6 @@ import { getDiscImage } from "@/lib/disc-utils";
 // at load time (safe only in Server Components) and this file is imported
 // by the "use client" homepage, which would pull that fs usage into the
 // client bundle. Small enough to duplicate locally instead.
-const NORWEGIAN_WEEKDAYS = ["søndag", "mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag"];
 
 type Disc = (typeof discs)[number];
 
@@ -159,9 +158,13 @@ export function getPriceDropGroups(): PriceDropGroup[] {
 }
 
 /** Norwegian weekday name for a "earlier-this-week" row's own date, e.g. "Mandag" — for per-row disambiguation within that group. */
-export function dropRowWeekdayLabel(dateStr: string): string {
-  const day = NORWEGIAN_WEEKDAYS[new Date(`${dateStr}T00:00:00Z`).getUTCDay()];
-  return day.charAt(0).toUpperCase() + day.slice(1);
+const SHORT_MONTHS = ["jan", "feb", "mar", "apr", "mai", "jun", "jul", "aug", "sep", "okt", "nov", "des"];
+
+/** "27. nov" for a drop's date — a date rather than a weekday, so a row says
+ *  exactly when the price fell. */
+export function dropRowDateLabel(dateStr: string): string {
+  const d = new Date(`${dateStr}T00:00:00Z`);
+  return `${d.getUTCDate()}. ${SHORT_MONTHS[d.getUTCMonth()]}`;
 }
 
 export type PriceDropWeekStats = {

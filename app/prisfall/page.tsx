@@ -9,7 +9,7 @@ import { PriceAlertInline } from "@/components/PriceAlertInline";
 import {
   getPriceDropGroups,
   getWeekStats,
-  dropRowWeekdayLabel,
+  dropRowDateLabel,
   hasPriceDropsData,
   type PriceDropRow,
 } from "@/lib/price-drops";
@@ -112,7 +112,7 @@ export default function PrisfallPage() {
                       <DropRow
                         key={`${row.discId}-${row.storeName}-${row.plastic}`}
                         row={row}
-                        weekday={group.bucket === "earlier-this-week" ? dropRowWeekdayLabel(row.date) : undefined}
+                        weekday={group.bucket === "earlier-this-week" ? dropRowDateLabel(row.date) : undefined}
                         alert={group.bucket === "today"}
                       />
                     ))}
