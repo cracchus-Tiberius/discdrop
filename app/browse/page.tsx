@@ -354,17 +354,17 @@ function BrowseContent() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-sand">
       <SiteHeader />
 
       {/* Hero banner */}
-      <section className="w-full border-b-2 border-[#101C14] bg-[#FFFDF6] px-4 py-6 sm:px-8 sm:py-10">
+      <section className="w-full border-b border-dd-line bg-dd-sand px-4 py-6 sm:px-8 sm:py-10">
         <div className="mx-auto max-w-6xl">
           <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h1 className="text-3xl font-extrabold tracking-tight text-[#101C14] sm:text-5xl">
+            <h1 className="text-3xl font-bold tracking-tight text-dd-ink sm:text-5xl">
               Alle disker
             </h1>
-            <p className="text-sm text-[#101C1499] sm:text-base">
+            <p className="text-sm text-[#231C1699] sm:text-base">
               {discs.length} disker fra {BRAND_COUNT} merker · {STORE_COUNT} butikker
             </p>
           </div>
@@ -390,7 +390,7 @@ function BrowseContent() {
                   key={chip.id}
                   type="button"
                   onClick={() => handleChip(chip.id)}
-                  className={`dd-selectable flex shrink-0 items-center gap-1.5 rounded-full bg-[#F1EFE6] px-3.5 py-2 text-sm font-semibold text-[#101C14] min-h-[40px] ${
+                  className={`dd-selectable flex shrink-0 items-center gap-1.5 rounded-full bg-dd-dune px-3.5 py-2 text-sm font-semibold text-dd-ink min-h-[40px] ${
                     active ? "dd-active" : ""
                   }`}
                 >
@@ -407,7 +407,7 @@ function BrowseContent() {
           <select
             value={brand}
             onChange={(e) => handleBrand(e.target.value)}
-            className="rounded-xl border-2 border-[#101C14] bg-white px-3 py-2 text-sm font-semibold text-[#101C14] outline-none"
+            className="rounded-xl border border-dd-line bg-white px-3 py-2 text-sm font-semibold text-dd-ink outline-none"
           >
             {BRANDS.map((b) => (
               <option key={b}>{b}</option>
@@ -418,7 +418,7 @@ function BrowseContent() {
             <select
               value={typeFilter}
               onChange={(e) => handleType(e.target.value as TypeFilter)}
-              className="min-w-0 flex-1 rounded-xl border-2 border-[#101C14] bg-white px-3 py-2 text-sm font-semibold text-[#101C14] outline-none"
+              className="min-w-0 flex-1 rounded-xl border border-dd-line bg-white px-3 py-2 text-sm font-semibold text-dd-ink outline-none"
             >
               {TYPE_OPTIONS.map((o) => (
                 <option key={o.id} value={o.id}>
@@ -430,7 +430,7 @@ function BrowseContent() {
             <select
               value={sort}
               onChange={(e) => handleSort(e.target.value as SortBy)}
-              className="min-w-0 flex-1 rounded-xl border-2 border-[#101C14] bg-white px-3 py-2 text-sm font-semibold text-[#101C14] outline-none"
+              className="min-w-0 flex-1 rounded-xl border border-dd-line bg-white px-3 py-2 text-sm font-semibold text-dd-ink outline-none"
             >
               {SORT_OPTIONS.map((o) => (
                 <option key={o.id} value={o.id}>
@@ -439,7 +439,7 @@ function BrowseContent() {
               ))}
             </select>
 
-            <span className="ml-auto shrink-0 text-sm font-semibold text-[#101C1499]">
+            <span className="ml-auto shrink-0 text-sm font-semibold text-[#231C1699]">
               {visibleCount < filtered.length
                 ? `Viser ${visibleCount} av ${filtered.length} disker`
                 : `Viser ${filtered.length} ${discsLabel(filtered.length)}`}
@@ -450,17 +450,17 @@ function BrowseContent() {
         {/* Grid or empty state */}
         {filtered.length === 0 ? (
           <div className="mt-20 flex flex-col items-center gap-4 text-center">
-            <p className="text-lg text-[#101C1499]">Ingen disker funnet</p>
+            <p className="text-lg text-[#231C1699]">Ingen disker funnet</p>
             {querySuggestions.length > 0 && (
-              <p className="text-sm text-[#101C14]">
+              <p className="text-sm text-dd-ink">
                 Mente du:{" "}
                 {querySuggestions.map((name, i) => (
                   <span key={name}>
-                    {i > 0 && <span className="text-[#101C1477]"> · </span>}
+                    {i > 0 && <span className="text-[#231C1677]"> · </span>}
                     <button
                       type="button"
                       onClick={() => setQuery(name)}
-                      className="font-semibold underline decoration-dotted underline-offset-2 hover:text-[#2D6A4F]"
+                      className="font-semibold underline decoration-dotted underline-offset-2 hover:text-dd-drop"
                     >
                       {name}
                     </button>
@@ -497,12 +497,12 @@ function BrowseContent() {
                 <Link
                   key={d.id}
                   href={`/disc/${d.id}`}
-                  className={`rounded-2xl border-2 border-[#101C14] bg-white p-4 transition-transform duration-150 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[5px_5px_0_#B8E04A] ${
+                  className={`rounded-3xl bg-white p-4 transition-transform duration-150 ${
                     unavailable ? "opacity-60" : ""
                   }`}
                 >
                   <div
-                    className="relative mb-3 flex items-center justify-center rounded-xl bg-[#F1EFE6]"
+                    className="relative mb-3 flex items-center justify-center rounded-xl bg-dd-dune"
                     style={{ height: 100 }}
                   >
                     <DiscImage
@@ -531,7 +531,7 @@ function BrowseContent() {
                                 onClick={(e) => { e.preventDefault(); e.stopPropagation(); handleChip(chipId); }}
                                 onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); handleChip(chipId); } }}
                                 className="dd-sticker cursor-pointer text-[9px]"
-                                style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #101C14" }}
+                                style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #231C16" }}
                               >
                                 {s.label}
                               </span>
@@ -539,7 +539,7 @@ function BrowseContent() {
                               <span
                                 key={tag}
                                 className="dd-sticker text-[9px]"
-                                style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #101C14" }}
+                                style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #231C16" }}
                               >
                                 {s.label}
                               </span>
@@ -550,28 +550,28 @@ function BrowseContent() {
                   </div>
                   <div className="flex items-start justify-between gap-1">
                     <div className="min-w-0">
-                      <h3 className="truncate text-base font-extrabold text-[#101C14]">
+                      <h3 className="truncate text-base font-bold text-dd-ink">
                         {d.name}
                       </h3>
-                      <p className="truncate text-xs text-[#101C1499]">{d.brand}</p>
+                      <p className="truncate text-xs text-[#231C1699]">{d.brand}</p>
                     </div>
-                    <span className="ml-1 shrink-0 rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]">
+                    <span className="ml-1 shrink-0 rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]">
                       {TYPE_LABEL[d.type] ?? d.type}
                     </span>
                   </div>
                   <FlightBoxes flight={d.flight} />
-                  <div className="mt-3 border-t-2 border-[#F1EFE6] pt-3">
+                  <div className="mt-3 border-t border-dd-dune pt-3">
                     {unavailable ? (
-                      <span className="inline-flex items-center rounded-full bg-[#F1EFE6] px-2.5 py-1 text-xs font-semibold text-[#101C1477]">
+                      <span className="inline-flex items-center rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-[#231C1677]">
                         Ikke i butikk
                       </span>
                     ) : (
                       <>
-                        <p className="text-lg font-extrabold text-[#101C14]">
+                        <p className="text-lg font-bold text-dd-ink">
                           fra kr {price}
                         </p>
                         {storeCount(d) > 0 && (
-                          <p className="text-xs text-[#101C1499]">
+                          <p className="text-xs text-[#231C1699]">
                             {storeCount(d)} {storesLabel(storeCount(d))}
                           </p>
                         )}

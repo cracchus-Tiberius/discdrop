@@ -1,21 +1,23 @@
 @import "tailwindcss";
 
 :root {
-  --background: #fffdf6;
-  --foreground: #101c14;
+  --background: #f6ede2;
+  --foreground: #231c16;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --color-surface: #ffffff;
-  --color-muted-bg: #f1efe6;
-  --color-accent: #b8e04a;
-  --color-ink: #101c14;
-  --color-muted: #101c1499;
-  --color-alert: #e8704a;
-  --font-sans: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  /* The old palette's names, pointed at the new colours (2026-11-29), so
+     pages not yet rebuilt still look like the rest of the site. */
+  --color-surface: #fffaf3;
+  --color-muted-bg: #f1e2cf;
+  --color-accent: #f26a1b;
+  --color-ink: #231c16;
+  --color-muted: #6e625a;
+  --color-alert: #8a3a10;
+  --font-sans: var(--font-instrument), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-familjen), ui-sans-serif, system-ui, sans-serif;
 
   /* ── New design system ("Varm kvalitet med pikselkrydder") ──────────────
      Opt-in, dd- prefixed so nothing existing changes until a page moves
@@ -85,6 +87,12 @@ body {
   color: var(--foreground);
   font-family: var(--font-sans);
 }
+h1,
+h2,
+h3 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.03em;
+}
 
 @keyframes slideInRight {
   from {
@@ -149,61 +157,48 @@ body {
   }
 }
 
-/* 1b "Pop" interaction system:
-   AV  (default)  = light bg, dark text — always, even on hover. Hover = lift + hard dark shadow.
-   PÅ  (selected)  = dark bg, light text — always, even on hover. Hover = lift + lime shadow instead of dark. */
+/* Shared interaction classes, restyled to the new design (2026-11-29): the
+   old 1b "Pop" lime and hard offset shadows are gone.
+   AV (default) = paper chip, ink text; hover darkens the fill.
+   PÅ (selected) = ink chip, paper text. */
 .dd-selectable {
-  border: 2px solid transparent;
-  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+  border: 1px solid transparent;
+  transition: background-color 0.12s ease, border-color 0.12s ease;
   cursor: pointer;
 }
 .dd-selectable:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 3px 3px 0 #101c14;
-  border-color: #101c14;
+  border-color: #d9c7b2;
 }
 .dd-selectable.dd-active {
-  background: #101c14;
-  color: #fffdf6;
-  border-color: #101c14;
-}
-.dd-selectable.dd-active:hover {
-  box-shadow: 3px 3px 0 #b8e04a;
+  background: #231c16;
+  color: #fffaf3;
+  border-color: #231c16;
 }
 
 .dd-cta {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: #b8e04a;
-  color: #101c14;
-  font-weight: 800;
-  border: 2px solid #101c14;
-  border-radius: 14px;
+  background: #f26a1b;
+  color: #231c16;
+  font-weight: 700;
+  border-radius: 16px;
   min-height: 44px;
-  box-shadow: 3px 3px 0 #101c14;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  transition: background-color 0.12s ease;
   cursor: pointer;
 }
 .dd-cta:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 5px 5px 0 #101c14;
-}
-.dd-cta:active {
-  transform: translate(0, 0);
-  box-shadow: 1px 1px 0 #101c14;
+  background: #e05c10;
 }
 
 .dd-sticker {
   display: inline-block;
-  background: #b8e04a;
-  color: #101c14;
-  font-weight: 800;
+  background: #f26a1b;
+  color: #231c16;
+  font-weight: 700;
   font-size: 12px;
-  border-radius: 10px;
-  padding: 5px 10px;
-  transform: rotate(-3deg);
-  box-shadow: 2px 2px 0 #101c14;
+  border-radius: 999px;
+  padding: 4px 10px;
 }
 
 /* Pickup chip — shares the SE-badge geometry (small, rounded, quiet) rather
@@ -212,9 +207,9 @@ body {
    design system on a lime tint, so it reads as the same family a step down. */
 .dd-chip-pickup {
   display: inline-block;
-  background: #eef7d4;
-  color: #2d6a4f;
-  border: 1px solid #b8e04a;
+  background: #e3f3ec;
+  color: #0f7a5c;
+  border: 1px solid #b9e2cf;
   font-weight: 600;
   font-size: 10px;
   line-height: 1.4;
