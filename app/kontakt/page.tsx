@@ -26,28 +26,28 @@ export default function KontaktPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FFFDF6]">
+    <div className="min-h-screen flex flex-col bg-dd-paper">
       <SiteHeader />
 
       {/* Main */}
       <main className="flex-1 px-6 py-16">
         <div className="mx-auto max-w-lg">
-          <h1 className="mb-2 text-3xl font-extrabold text-[#101C14]">
+          <h1 className="mb-2 text-3xl font-bold text-dd-ink">
             Kontakt oss
           </h1>
-          <p className="mb-10 text-[#101C1499]">
+          <p className="mb-10 text-[#231C1699]">
             Spørsmål om priser, manglende disker eller noe annet? Vi hører fra deg.
           </p>
 
           {status === 'success' ? (
-            <div className="rounded-2xl border-2 border-[#101C14] bg-[#EEF7D4] px-8 py-10 text-center shadow-[4px_4px_0_#B8E04A]">
+            <div className="rounded-3xl bg-[#E3F3EC] px-8 py-10 text-center">
               <div className="mb-3 text-4xl">✓</div>
-              <p className="text-lg font-extrabold text-[#101C14]">
+              <p className="text-lg font-bold text-dd-ink">
                 Takk! Vi svarer deg snart.
               </p>
               <Link
                 href="/"
-                className="mt-6 inline-block text-sm font-semibold text-[#101C14] underline underline-offset-4 hover:opacity-75"
+                className="mt-6 inline-block text-sm font-semibold text-dd-ink underline underline-offset-4 hover:opacity-75"
               >
                 Tilbake til forsiden
               </Link>
@@ -59,7 +59,7 @@ export default function KontaktPage() {
               <input type="hidden" name="to" value="kontakt@discdrop.net" />
 
               <div className="space-y-1.5">
-                <label htmlFor="name" className="block text-sm font-semibold text-[#101C14]">
+                <label htmlFor="name" className="block text-sm font-semibold text-dd-ink">
                   Navn
                 </label>
                 <input
@@ -68,12 +68,12 @@ export default function KontaktPage() {
                   type="text"
                   required
                   placeholder="Ditt navn"
-                  className="w-full rounded-xl border-2 border-[#101C14] bg-white px-4 py-3 text-sm text-[#101C14] placeholder:text-[#101C1477] outline-none transition focus:shadow-[2px_2px_0_#B8E04A]"
+                  className="w-full rounded-xl border border-dd-line bg-white px-4 py-3 text-sm text-dd-ink placeholder:text-[#231C1677] outline-none transition"
                 />
               </div>
 
               <div className="space-y-1.5">
-                <label htmlFor="email" className="block text-sm font-semibold text-[#101C14]">
+                <label htmlFor="email" className="block text-sm font-semibold text-dd-ink">
                   E-post
                 </label>
                 <input
@@ -82,12 +82,12 @@ export default function KontaktPage() {
                   type="email"
                   required
                   placeholder="din@epost.no"
-                  className="w-full rounded-xl border-2 border-[#101C14] bg-white px-4 py-3 text-sm text-[#101C14] placeholder:text-[#101C1477] outline-none transition focus:shadow-[2px_2px_0_#B8E04A]"
+                  className="w-full rounded-xl border border-dd-line bg-white px-4 py-3 text-sm text-dd-ink placeholder:text-[#231C1677] outline-none transition"
                 />
               </div>
 
               <div className="space-y-1.5">
-                <label htmlFor="message" className="block text-sm font-semibold text-[#101C14]">
+                <label htmlFor="message" className="block text-sm font-semibold text-dd-ink">
                   Melding
                 </label>
                 <textarea
@@ -96,12 +96,12 @@ export default function KontaktPage() {
                   required
                   rows={5}
                   placeholder="Hva vil du si?"
-                  className="w-full rounded-xl border-2 border-[#101C14] bg-white px-4 py-3 text-sm text-[#101C14] placeholder:text-[#101C1477] outline-none transition focus:shadow-[2px_2px_0_#B8E04A] resize-none"
+                  className="w-full rounded-xl border border-dd-line bg-white px-4 py-3 text-sm text-dd-ink placeholder:text-[#231C1677] outline-none transition resize-none"
                 />
               </div>
 
               {status === 'error' && (
-                <p className="rounded-xl border-2 border-[#E8704A] bg-[#E8704A]/10 px-4 py-3 text-sm text-[#E8704A]">
+                <p className="rounded-xl border-2 border-dd-flame bg-dd-flame/10 px-4 py-3 text-sm text-dd-flame">
                   Noe gikk galt. Prøv igjen, eller send en e-post til{' '}
                   <a href="mailto:kontakt@discdrop.net" className="underline">
                     kontakt@discdrop.net

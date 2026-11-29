@@ -107,24 +107,24 @@ export default function BrandPageClient({
   }, [typeFilter]);
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-paper">
       <SiteHeader />
 
       {/* Hero */}
-      <section className="w-full border-b-2 border-[#101C14] bg-[#101C14] px-4 pb-8 pt-6 sm:px-8 sm:pt-10">
+      <section className="w-full border-b-2 border-dd-line bg-dd-ink px-4 pb-8 pt-6 sm:px-8 sm:pt-10">
         <div className="mx-auto max-w-6xl">
-          <div className="mb-1 text-xs font-semibold text-[#FFFDF6]/70">
-            <Link href="/browse" className="transition-colors hover:text-[#FFFDF6]">Alle disker</Link>
+          <div className="mb-1 text-xs font-semibold text-dd-paper/70">
+            <Link href="/browse" className="transition-colors hover:text-dd-paper">Alle disker</Link>
             <span className="mx-1.5 opacity-40">/</span>
-            <span className="text-[#FFFDF6]/70">{brand}</span>
+            <span className="text-dd-paper/70">{brand}</span>
           </div>
           <div className="mt-4 flex items-center gap-4">
             <BrandHeroLogo slug={slug} brand={brand} />
             <div>
-              <h1 className="text-3xl font-extrabold tracking-tight text-[#FFFDF6] sm:text-4xl">
+              <h1 className="text-3xl font-bold tracking-tight text-dd-paper sm:text-4xl">
                 {brand}
               </h1>
-              <p className="mt-1 text-sm text-[#FFFDF6]/70">
+              <p className="mt-1 text-sm text-dd-paper/70">
                 {discs.length} disk{discs.length !== 1 ? "er" : ""}
               </p>
             </div>
@@ -141,7 +141,7 @@ export default function BrandPageClient({
                 key={pill.id}
                 type="button"
                 onClick={() => setTypeFilter(pill.id)}
-                className={`dd-selectable shrink-0 rounded-full bg-[#F1EFE6] px-4 py-2 text-sm font-semibold text-[#101C14] min-h-[40px] ${
+                className={`dd-selectable shrink-0 rounded-full bg-dd-dune px-4 py-2 text-sm font-semibold text-dd-ink min-h-[40px] ${
                   typeFilter === pill.id ? "dd-active" : ""
                 }`}
               >
@@ -151,7 +151,7 @@ export default function BrandPageClient({
           </div>
         </div>
 
-        <p className="mb-4 text-sm font-semibold text-[#101C1499]">
+        <p className="mb-4 text-sm font-semibold text-[#231C1699]">
           {visibleCount < filtered.length
             ? `Viser ${visibleCount} av ${filtered.length} disker`
             : `Viser ${filtered.length} disk${filtered.length !== 1 ? "er" : ""}`}
@@ -178,12 +178,12 @@ export default function BrandPageClient({
               <Link
                 key={d.id}
                 href={`/disc/${d.id}`}
-                className={`rounded-2xl border-2 border-[#101C14] bg-white p-4 transition-transform duration-150 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[5px_5px_0_#B8E04A] ${
+                className={`rounded-3xl bg-white p-4 transition-transform duration-150 ${
                   unavailable ? "opacity-60" : ""
                 } ${i >= visibleCount ? "hidden" : ""}`}
               >
                 <div
-                  className="relative mb-3 flex items-center justify-center rounded-xl bg-[#F1EFE6]"
+                  className="relative mb-3 flex items-center justify-center rounded-xl bg-dd-dune"
                   style={{ height: 100 }}
                 >
                   <DiscImage
@@ -204,7 +204,7 @@ export default function BrandPageClient({
                             <span
                               key={tag}
                               className="dd-sticker text-[9px]"
-                              style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #101C14" }}
+                              style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #231C16" }}
                             >
                               {s.label}
                             </span>
@@ -215,24 +215,24 @@ export default function BrandPageClient({
                 </div>
                 <div className="flex items-start justify-between gap-1">
                   <div className="min-w-0">
-                    <h3 className="truncate text-base font-extrabold text-[#101C14]">{d.name}</h3>
-                    <p className="truncate text-xs text-[#101C1499]">{d.brand}</p>
+                    <h3 className="truncate text-base font-bold text-dd-ink">{d.name}</h3>
+                    <p className="truncate text-xs text-[#231C1699]">{d.brand}</p>
                   </div>
-                  <span className="ml-1 shrink-0 rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]">
+                  <span className="ml-1 shrink-0 rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]">
                     {TYPE_LABEL[d.type] ?? d.type}
                   </span>
                 </div>
                 <FlightBoxes flight={d.flight} />
-                <div className="mt-3 border-t-2 border-[#F1EFE6] pt-3">
+                <div className="mt-3 border-t-2 border-dd-dune pt-3">
                   {unavailable ? (
-                    <span className="inline-flex items-center rounded-full bg-[#F1EFE6] px-2.5 py-1 text-xs font-semibold text-[#101C1477]">
+                    <span className="inline-flex items-center rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-[#231C1677]">
                       Ikke i butikk
                     </span>
                   ) : (
                     <>
-                      <p className="text-lg font-extrabold text-[#101C14]">fra kr {price}</p>
+                      <p className="text-lg font-bold text-dd-ink">fra kr {price}</p>
                       {getScrapedPrice(d.id).inStockCount > 0 && (
-                        <p className="text-xs text-[#101C1499]">
+                        <p className="text-xs text-[#231C1699]">
                           {getScrapedPrice(d.id).inStockCount} {storesLabel(getScrapedPrice(d.id).inStockCount)}
                         </p>
                       )}

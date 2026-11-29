@@ -27,12 +27,12 @@ export default function NyttPage() {
   const week = getLatestWeek();
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-paper">
       <SiteHeader />
       <main>
         {!hasNewInStoresData || !week ? (
           <section className="w-full px-5 py-20 md:px-10">
-            <p className="mx-auto max-w-4xl text-center text-sm text-[#101C1499]">
+            <p className="mx-auto max-w-4xl text-center text-sm text-[#231C1699]">
               Ingen nye disker fanget opp ennå — sjekk igjen senere.
             </p>
           </section>
