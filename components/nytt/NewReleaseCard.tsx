@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { DiscImage } from "@/components/DiscImage";
 import type { SignalRow } from "@/lib/new-in-stores";
-import { weekdayLabel } from "@/lib/new-in-stores";
+import { dayDateLabel } from "@/lib/new-in-stores";
 import { storesLabel } from "@/lib/pluralize";
 
 function storeInitials(name: string): string {
@@ -26,7 +26,7 @@ function ReleaseCard({ signal }: { signal: SignalRow }) {
           Ny utgave
         </span>
         <span className="label-caps absolute right-3 top-3.5 text-[11px] text-dd-muted">
-          {weekdayLabel(signal.firstSeenMs)}
+          {dayDateLabel(signal.firstSeenMs)}
         </span>
       </div>
 
