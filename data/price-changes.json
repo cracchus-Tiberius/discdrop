@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T04:51:09.995Z",
+  "generated": "2026-11-29T13:30:53.584Z",
   "summary": {
-    "priceChanges24h": 4,
+    "priceChanges24h": 7,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
@@ -256,27 +256,6 @@
         164,
         164,
         164
-      ]
-    },
-    {
-      "discId": "latitude-pure",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Retro",
-      "oldPrice": 145,
-      "newPrice": 112,
-      "pct": -23,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/pure-retro-burst",
-      "history": [
-        145,
-        145,
-        112,
-        112,
-        112,
-        112,
-        112
       ]
     },
     {
@@ -2254,27 +2233,6 @@
       ]
     },
     {
-      "discId": "discraft-ares",
-      "store": "aceshop",
-      "storeName": "Aceshop",
-      "plastic": "ESP",
-      "oldPrice": 256,
-      "newPrice": 189,
-      "pct": -26,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://aceshop.no/product/esp-areas-paul-mcbeth-first-run/",
-      "history": [
-        256,
-        189,
-        189,
-        189,
-        189,
-        189,
-        189
-      ]
-    },
-    {
       "discId": "innova-rat",
       "store": "aceshop",
       "storeName": "Aceshop",
@@ -3784,27 +3742,6 @@
         164,
         164,
         164
-      ]
-    },
-    {
-      "discId": "mvp-glitch",
-      "store": "aceshop",
-      "storeName": "Aceshop",
-      "plastic": "Neutron",
-      "oldPrice": 229,
-      "newPrice": 182,
-      "pct": -21,
-      "date": "2026-11-24",
-      "bucket": "earlier-this-week",
-      "url": "https://aceshop.no/product/mvp-neutron-glitch-soft/",
-      "history": [
-        229,
-        182,
-        182,
-        182,
-        182,
-        182,
-        182
       ]
     },
     {
@@ -6538,5 +6475,5 @@
       ]
     }
   ],
-  "totalDrops": 311
+  "totalDrops": 308
 }
