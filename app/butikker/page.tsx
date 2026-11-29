@@ -46,8 +46,8 @@ export default function ButikkerPage() {
         <div className="mx-auto max-w-6xl">
           <h1 className="font-display text-[40px] font-bold leading-[0.98] tracking-[-0.045em] md:text-6xl">Butikkene</h1>
           <p className="mt-2 max-w-[62ch] text-[15px] leading-relaxed text-dd-ink-2 md:text-lg">
-            Vi henter priser fra {live} {storesLabel(live)} i Norge og Sverige hver morgen, og regner med frakten. Her er hva
-            frakten koster, når disken er fremme, og hver butikk i deres egne ord.
+            Prisene hentes hver morgen fra {live} forskjellige {storesLabel(live)}. Her er informasjon om alle {live}: hva de tar
+            for frakt, hvor fort de sender, og hvem de er, med deres egne ord.
           </p>
 
           <ul className="mt-8 grid gap-3 md:grid-cols-2">
