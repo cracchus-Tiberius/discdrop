@@ -32,6 +32,7 @@
     "check:deploy-provenance": "node scripts/check-deploy-provenance.mjs",
     "check-alerts": "node scripts/check-alerts.js",
     "build:price-changes": "node scripts/build-price-changes.js",
+    "build:norsk-topp": "node scripts/build-norsk-topp.js",
     "build:new-in-stores": "node scripts/build-new-in-stores.js",
     "audit:price-caps": "node scripts/audit-price-caps.js",
     "test": "node --test 'scripts/**/*.test.js' 'lib/**/*.test.ts'"
