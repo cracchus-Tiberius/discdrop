@@ -137,13 +137,23 @@ export const scrapedLastUpdated: string | null = scrapedPrices.lastUpdated as st
  * that block our scraper (Discsport, Discace) whose prices are hidden, so a
  * "Priser fra 19 butikker" headline would promise two stores nobody sees.
  */
-export const liveStoreCount: number = (() => {
+export const liveStoreKeys: ReadonlySet<string> = (() => {
   const live = new Set<string>();
   for (const entries of Object.values(scrapedPrices.prices as Record<string, ScrapedEntry[]>)) {
     for (const e of entries) if (isEntryCurrent(e)) live.add(e.store);
   }
-  return live.size;
+  return live;
 })();
+export const liveStoreCount: number = liveStoreKeys.size;
+
+/** How many discs a store has a price for that we show (inside the 7-day window). */
+export function currentDiscCountForStore(storeKey: string): number {
+  let n = 0;
+  for (const entries of Object.values(scrapedPrices.prices as Record<string, ScrapedEntry[]>)) {
+    if (entries.some((e) => e.store === storeKey && isEntryCurrent(e))) n++;
+  }
+  return n;
+}
 
 /** Most recent lastScraped ISO string for a disc, or null if no scrape data */
 export function getDiscLastScraped(discId: string): string | null {
