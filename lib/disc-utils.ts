@@ -259,6 +259,10 @@ export function getAllScrapedEntries(discId: string): RichStoreEntry[] {
 // entry, so we detect these via the image filename, which store product
 // photo naming conventions consistently flag (e.g. "Neutron-Trail-Blank-WR").
 const BLANK_IMAGE_PATTERN = /\bblank\b/i;
+/** Stores whose photos carry a watermark or a flight-number badge on the disc
+ *  (scripts/build-disc-cutouts.js, OVERLAID_IMAGE_HOSTS): used only when a
+ *  disc has no other photo. */
+const OVERLAID_IMAGE_PATTERN = /^https?:\/\/(?:[^/]*\.)?(?:rocketdiscs\.com|krokholdgs\.no)\//i;
 
 /**
  * Resolves the best available image for a disc using this priority:
@@ -296,9 +300,11 @@ export function getDiscImage(disc: Disc): string {
     // plastic-less entry still gets that photo, just last. The real fix is
     // upstream, in isNonDiscProduct and the matcher's brand check — this is
     // what stops the next one from reaching the page.
+    const clean = (e: ScrapedEntry) => !e.image || !OVERLAID_IMAGE_PATTERN.test(e.image);
     const byTrust = [
-      ...scraped.filter((e) => e.plastic),
-      ...scraped.filter((e) => !e.plastic),
+      ...scraped.filter((e) => e.plastic && clean(e)),
+      ...scraped.filter((e) => !e.plastic && clean(e)),
+      ...scraped.filter((e) => !clean(e)),
     ];
     let fallbackBlank: string | null = null;
     for (const entry of byTrust) {
