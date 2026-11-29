@@ -25,6 +25,9 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      # ubuntu-24.04 runner images no longer ship ImageMagick.
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick fonts-dejavu-core
+        timeout-minutes: 6
       - run: node scripts/probes/cutout-sample.js
       - name: Commit the review files to this branch
         run: |
