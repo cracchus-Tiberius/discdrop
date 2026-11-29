@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T15:02:36.734Z",
+  "lastUpdated": "2026-11-29T18:17:40.442Z",
   "products": [
     {
       "store": "discsport",
@@ -6254,30 +6254,37 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "BT Soft Swan",
-      "price": 134,
-      "url": "https://frisbeebutikken.no/products/bt-soft-swan32",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Electron Autopilot - Eagle McMahon",
-      "price": 161,
-      "url": "https://frisbeebutikken.no/products/electron-autopilot-eagle-mcmahon",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Electron Autopilot Soft - Eagle McMahon",
-      "price": 161,
-      "url": "https://frisbeebutikken.no/products/electron-autopilot-eagle-mcmahon-2",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "ESP Hallux First Run",
       "price": 224,
       "url": "https://frisbeebutikken.no/products/esp-hallux-first-run",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "NERF Soft Flight Driver",
+      "price": 159,
+      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-driver",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "NERF Soft Flight Midrange",
+      "price": 179,
+      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-midrange",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "NERF Soft Flight Putter",
+      "price": 169,
+      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-putter",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "NERF Soft Flight Starter Kit",
+      "price": 494,
+      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-starter-kit",
       "inStock": true
     },
     {
@@ -6303,13 +6310,6 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "Special Blend Passion - Paige Pierce v2",
-      "price": 251,
-      "url": "https://frisbeebutikken.no/products/special-blend-passion-paige-pierce-2",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "Proton Cypher - MVP Circuit Challenge 2026",
       "price": 206,
       "url": "https://frisbeebutikken.no/products/proton-cypher-mvp-circuit-challenge-2026",
@@ -6317,23 +6317,16 @@
     },
     {
       "store": "frisbeebutikken",
+      "rawName": "Special Blend Passion - Paige Pierce v2",
+      "price": 251,
+      "url": "https://frisbeebutikken.no/products/special-blend-passion-paige-pierce-2",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
       "rawName": "MVP Lunar Module - Kurvlys",
       "price": 161,
       "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Lux Vapor Function - Special Edition",
-      "price": 206,
-      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NEO Function",
-      "price": 197,
-      "url": "https://frisbeebutikken.no/products/neo-function",
       "inStock": true
     },
     {
@@ -6362,6 +6355,20 @@
       "rawName": "Ultrium Titan",
       "price": 130,
       "url": "https://frisbeebutikken.no/products/ultrium-titan",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Lux Vapor Function - Special Edition",
+      "price": 206,
+      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "NEO Function",
+      "price": 197,
+      "url": "https://frisbeebutikken.no/products/neo-function",
       "inStock": true
     },
     {
@@ -9477,7 +9484,7 @@
       "rawName": "Älva K1 Glow",
       "price": 190,
       "url": "https://www.discexpress.se/products/alva-k1-glow",
-      "inStock": true
+      "inStock": false
     },
     {
       "store": "discexpress",

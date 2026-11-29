@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-29T15:03:15.633Z",
+  "generated": "2026-11-29T18:17:57.962Z",
   "summary": {
-    "priceChanges24h": 7,
+    "priceChanges24h": 8,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
@@ -340,27 +340,6 @@
         164,
         164,
         164
-      ]
-    },
-    {
-      "discId": "tsa-construct",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": null,
-      "oldPrice": 270,
-      "newPrice": 212,
-      "pct": -21,
-      "date": "2026-11-25",
-      "bucket": "earlier-this-week",
-      "url": "https://www.discexpress.se/products/construct-glow",
-      "history": [
-        269,
-        270,
-        212,
-        212,
-        212,
-        212,
-        212
       ]
     },
     {
@@ -6475,5 +6454,5 @@
       ]
     }
   ],
-  "totalDrops": 308
+  "totalDrops": 307
 }
