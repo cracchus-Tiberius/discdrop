@@ -580,7 +580,10 @@ function PopularDiscs() {
         </h2>
         <p className="mb-8 text-[#101C1499]">
           {popularSource === "norsk"
-            ? `Mest solgt akkurat nå, ut fra bestselgerlistene til ${popularStoreCount} av butikkene vi sammenligner.`
+            ? // "akkurat nå" would overpromise: the stores' bestseller orders
+              // count sales over a product's life, and we see the order only,
+              // never the numbers. See scripts/lib/norsk-topp.js.
+              `De mest solgte diskene hos ${popularStoreCount} av butikkene vi sammenligner, ut fra butikkenes egne bestselgerlister.`
             : "Velkjente klassikere å starte søket med."}
         </p>
 
