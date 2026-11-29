@@ -2,13 +2,12 @@
 
 import { useState, useMemo, useEffect } from "react";
 import Link from "next/link";
-import { DiscImage } from "@/components/DiscImage";
 import { SiteHeader } from "@/components/SiteHeader";
-import { getScrapedPrice, getDiscImage } from "@/lib/disc-utils";
+import { DiscCard } from "@/components/DiscCard";
+import { getScrapedPrice, isHotDisc, isNewDrop } from "@/lib/disc-utils";
 import { BADGE_STYLES } from "@/lib/badge-styles";
-import { FlightBoxes } from "@/components/FlightBoxes";
 import { SiteFooter } from "@/components/SiteFooter";
-import { storesLabel } from "@/lib/pluralize";
+import { discsLabel } from "@/lib/pluralize";
 import { discs } from "@/data/discs.js";
 import topSellers from "@/data/top-sellers.json";
 
@@ -18,18 +17,18 @@ type TypeFilter = "all" | "distance" | "fairway" | "midrange" | "putter";
 
 const TYPE_PILLS: { id: TypeFilter; label: string }[] = [
   { id: "all", label: "Alle" },
-  { id: "distance", label: "Distance Driver" },
-  { id: "fairway", label: "Fairway Driver" },
-  { id: "midrange", label: "Midrange" },
   { id: "putter", label: "Putter" },
+  { id: "midrange", label: "Midrange" },
+  { id: "fairway", label: "Fairway" },
+  { id: "distance", label: "Driver" },
 ];
 
-const TYPE_LABEL: Record<string, string> = {
-  distance: "Distance Driver",
-  fairway: "Fairway Driver",
-  midrange: "Mid-range",
-  putter: "Putter",
-};
+function badgeFor(d: Disc): string | null {
+  if (isNewDrop(d.id)) return "Ny";
+  if (isHotDisc(d.id)) return "Populær";
+  const tag = (d.tags as string[]).find((t) => t !== "hot" && t !== "new" && t !== "new-drop" && BADGE_STYLES[t]);
+  return tag ? BADGE_STYLES[tag].label : null;
+}
 
 
 // Logo extension map — must match public/images/brands/ files
@@ -68,8 +67,8 @@ function BrandHeroLogo({ slug, brand }: { slug: string; brand: string }) {
   const [failed, setFailed] = useState(false);
   if (failed) return null;
   const ext = BRAND_LOGO_EXT[slug] ?? "png";
-  const height = BRAND_LOGO_LARGE.has(slug) ? 56 : 40;
-  const maxWidth = BRAND_LOGO_LARGE.has(slug) ? 180 : 140;
+  const height = BRAND_LOGO_LARGE.has(slug) ? 48 : 36;
+  const maxWidth = BRAND_LOGO_LARGE.has(slug) ? 150 : 120;
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
@@ -106,158 +105,91 @@ export default function BrandPageClient({
     setVisibleCount(PAGE_SIZE);
   }, [typeFilter]);
 
+  const inStock = discs.filter((d) => getScrapedPrice(d.id).price !== null).length;
+  const typeCounts = (t: TypeFilter) => (t === "all" ? discs.length : discs.filter((d) => d.type === t).length);
+
   return (
-    <div className="min-h-screen bg-dd-sand">
+    <div className="min-h-screen bg-dd-sand font-body text-dd-ink">
       <SiteHeader />
 
-      {/* Hero */}
-      <section className="w-full border-b border-dd-line bg-dd-ink px-4 pb-8 pt-6 sm:px-8 sm:pt-10">
+      <section className="px-4 pb-2 pt-4 md:px-8 md:pt-8">
         <div className="mx-auto max-w-6xl">
-          <div className="mb-1 text-xs font-semibold text-dd-paper/70">
-            <Link href="/browse" className="transition-colors hover:text-dd-paper">Alle disker</Link>
-            <span className="mx-1.5 opacity-40">/</span>
-            <span className="text-dd-paper/70">{brand}</span>
-          </div>
+          <nav aria-label="Brødsmuler" className="text-[13px] text-dd-muted">
+            <Link href="/browse" className="hover:text-dd-ink">Alle disker</Link>
+            {" / "}
+            <span className="text-dd-ink">{brand}</span>
+          </nav>
           <div className="mt-4 flex items-center gap-4">
-            <BrandHeroLogo slug={slug} brand={brand} />
-            <div>
-              <h1 className="text-3xl font-bold tracking-tight text-dd-paper sm:text-4xl">
-                {brand}
-              </h1>
-              <p className="mt-1 text-sm text-dd-paper/70">
-                {discs.length} disk{discs.length !== 1 ? "er" : ""}
+            <div className="flex h-[72px] min-w-[72px] items-center justify-center rounded-2xl bg-dd-paper px-3 md:h-20 md:min-w-20">
+              <BrandHeroLogo slug={slug} brand={brand} />
+            </div>
+            <div className="min-w-0">
+              <h1 className="font-display text-[40px] font-bold leading-none tracking-[-0.045em] md:text-6xl">{brand}</h1>
+              <p className="mt-1.5 text-sm text-dd-muted md:text-base">
+                {discs.length} {discsLabel(discs.length)} · {inStock} på lager i dag
               </p>
             </div>
           </div>
         </div>
       </section>
 
-      <main className="mx-auto max-w-6xl px-4 py-8 sm:px-8">
-        {/* Type filter pills */}
-        <div className="-mx-4 flex overflow-x-auto px-4 pb-5 sm:mx-0 sm:overflow-visible sm:px-0">
-          <div className="flex gap-2">
-            {TYPE_PILLS.map((pill) => (
-              <button
-                key={pill.id}
-                type="button"
-                onClick={() => setTypeFilter(pill.id)}
-                className={`dd-selectable shrink-0 rounded-full bg-dd-dune px-4 py-2 text-sm font-semibold text-dd-ink min-h-[40px] ${
-                  typeFilter === pill.id ? "dd-active" : ""
-                }`}
-              >
-                {pill.label}
-              </button>
-            ))}
-          </div>
-        </div>
-
-        <p className="mb-4 text-sm font-semibold text-[#231C1699]">
-          {visibleCount < filtered.length
-            ? `Viser ${visibleCount} av ${filtered.length} disker`
-            : `Viser ${filtered.length} disk${filtered.length !== 1 ? "er" : ""}`}
-          {typeFilter !== "all" && ` · ${TYPE_PILLS.find((p) => p.id === typeFilter)?.label}`}
-        </p>
-
-        {/* Grid */}
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
-          {/* EVERY disc is rendered, and the ones past visibleCount are hidden
-              with a class rather than left out of the markup. "Vis flere"
-              behaves exactly as before, but the links now exist in the
-              prerendered HTML.
-
-              This page is built at export time with visibleCount still at its
-              initial 60, so slicing the list here meant brands with more than
-              60 discs shipped static HTML that linked to only the first 60.
-              Across the catalogue that left 115 of 702 discs with no internal
-              link from anywhere — reachable only from sitemap.xml, which is
-              how a page ends up "crawled, currently not indexed". */}
-          {filtered.map((d, i) => {
-            const price = getScrapedPrice(d.id).price;
-            const unavailable = price === null;
-            return (
-              <Link
-                key={d.id}
-                href={`/disc/${d.id}`}
-                className={`rounded-3xl bg-white p-4 transition-transform duration-150 ${
-                  unavailable ? "opacity-60" : ""
-                } ${i >= visibleCount ? "hidden" : ""}`}
-              >
-                <div
-                  className="relative mb-3 flex items-center justify-center rounded-xl bg-dd-dune"
-                  style={{ height: 100 }}
+      <main className="px-4 pb-14 pt-4 md:px-8">
+        <div className="mx-auto max-w-6xl">
+          <div role="tablist" aria-label="Type" className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:px-0">
+            {TYPE_PILLS.filter((p) => typeCounts(p.id) > 0).map((pill) => {
+              const active = typeFilter === pill.id;
+              return (
+                <button
+                  key={pill.id}
+                  type="button"
+                  role="tab"
+                  aria-selected={active}
+                  onClick={() => setTypeFilter(pill.id)}
+                  className={`flex h-11 shrink-0 items-center gap-1.5 rounded-2xl px-4 text-[15px] font-bold transition-colors ${
+                    active ? "bg-dd-ink text-dd-paper" : "bg-dd-paper text-dd-ink hover:bg-white"
+                  }`}
                 >
-                  <DiscImage
-                    src={getDiscImage(d)}
-                    name={d.name}
-                    brand={d.brand}
-                    type={d.type}
-                    containerStyle={{ height: 100 }}
-                  />
-                  {(d.tags as string[]).some((t) => BADGE_STYLES[t]) && (
-                    <div className="absolute left-2 top-2 flex flex-col gap-1">
-                      {(d.tags as string[])
-                        .filter((t) => BADGE_STYLES[t])
-                        .slice(0, 2)
-                        .map((tag) => {
-                          const s = BADGE_STYLES[tag];
-                          return (
-                            <span
-                              key={tag}
-                              className="dd-sticker text-[9px]"
-                              style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #231C16" }}
-                            >
-                              {s.label}
-                            </span>
-                          );
-                        })}
-                    </div>
-                  )}
-                </div>
-                <div className="flex items-start justify-between gap-1">
-                  <div className="min-w-0">
-                    <h3 className="truncate text-base font-bold text-dd-ink">{d.name}</h3>
-                    <p className="truncate text-xs text-[#231C1699]">{d.brand}</p>
-                  </div>
-                  <span className="ml-1 shrink-0 rounded bg-dd-dune px-1.5 py-0.5 text-[10px] font-semibold text-[#231C1699]">
-                    {TYPE_LABEL[d.type] ?? d.type}
-                  </span>
-                </div>
-                <FlightBoxes flight={d.flight} />
-                <div className="mt-3 border-t border-dd-dune pt-3">
-                  {unavailable ? (
-                    <span className="inline-flex items-center rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-[#231C1677]">
-                      Ikke i butikk
-                    </span>
-                  ) : (
-                    <>
-                      <p className="text-lg font-bold text-dd-ink">fra kr {price}</p>
-                      {getScrapedPrice(d.id).inStockCount > 0 && (
-                        <p className="text-xs text-[#231C1699]">
-                          {getScrapedPrice(d.id).inStockCount} {storesLabel(getScrapedPrice(d.id).inStockCount)}
-                        </p>
-                      )}
-                    </>
-                  )}
-                </div>
-              </Link>
-            );
-          })}
-        </div>
-
-        {visibleCount < filtered.length && (
-          <div className="mt-8 flex justify-center">
-            <button
-              type="button"
-              onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
-              className="dd-cta px-6 py-3 text-sm"
-            >
-              Vis flere ({filtered.length - visibleCount} igjen)
-            </button>
+                  {pill.label}
+                  <span className={`text-xs font-semibold tabular-nums ${active ? "text-dd-paper/70" : "text-dd-muted"}`}>{typeCounts(pill.id)}</span>
+                </button>
+              );
+            })}
           </div>
-        )}
+
+          <p className="mt-3 text-sm text-dd-muted">
+            {visibleCount < filtered.length ? `Viser ${visibleCount} av ${filtered.length} disker` : `${filtered.length} ${discsLabel(filtered.length)}`}
+            {" · populære først"}
+          </p>
+
+          {/* EVERY disc is rendered, and the ones past visibleCount are hidden
+              with a class rather than left out of the markup, so the links
+              exist in the prerendered HTML. Slicing here once left 115 of 702
+              discs with no internal link from anywhere — reachable only from
+              sitemap.xml, which is how a page ends up "crawled, currently not
+              indexed". */}
+          <ul className="mt-4 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3 lg:grid-cols-4">
+            {filtered.map((d, i) => (
+              <li key={d.id} className={i >= visibleCount ? "hidden" : ""}>
+                <DiscCard disc={d} badge={badgeFor(d)} />
+              </li>
+            ))}
+          </ul>
+
+          {visibleCount < filtered.length && (
+            <div className="mt-8 flex justify-center">
+              <button
+                type="button"
+                onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
+                className="h-12 rounded-2xl bg-dd-ink px-6 text-sm font-bold text-dd-paper"
+              >
+                Vis flere ({filtered.length - visibleCount} igjen)
+              </button>
+            </div>
+          )}
+        </div>
       </main>
 
-      <SiteFooter className="mt-16" />
+      <SiteFooter />
     </div>
   );
 }
