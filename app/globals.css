@@ -105,75 +105,91 @@ h3 {
   }
 }
 
-/* Bag loader (components/BagLoader.tsx): a disc with the Spor pixel trail
-   thrown into a basket. x and y run on nested elements so each can keep its
-   own easing: x at constant speed until the chains, y easing out on the way
-   up and in on the way down, which together trace a smooth arc. Every
-   animation here is 2.6 s, the same as the step text under the heading. */
-@keyframes ddBagX {
-  0% {
-    transform: translateX(0);
-  }
-  60% {
-    transform: translateX(230px);
-  }
-  72%,
-  100% {
-    transform: translateX(236px);
-  }
+/* Bag loader (components/BagLoader.tsx): one photo filling up with discs.
+   fill-0 (empty) lies underneath; frames 1-4 fade in at 2, 4, 6 and 8 s of a
+   10 s cycle and stay, then all fade out together at the end, so the bag
+   empties in one soft beat and starts over. A slow zoom keeps it alive
+   between beats. The step text under the heading changes every 2 s. */
+.dd-bagfill {
+  opacity: 0;
+  animation-duration: 10s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
 }
-@keyframes ddBagY {
-  0% {
+@keyframes ddBagFill1 {
+  0%,
+  14% {
     opacity: 0;
-    transform: translateY(0);
-    animation-timing-function: ease-out;
   }
-  5% {
+  20%,
+  94% {
     opacity: 1;
   }
-  30% {
-    transform: translateY(-70px);
-    animation-timing-function: ease-in;
-  }
-  60% {
-    transform: translateY(-14px);
-    animation-timing-function: ease-in;
-  }
-  72% {
-    opacity: 1;
-    transform: translateY(7px);
-  }
-  84%,
   100% {
     opacity: 0;
-    transform: translateY(7px);
   }
 }
-@keyframes ddBagChains {
+.dd-bagfill-1 {
+  animation-name: ddBagFill1;
+}
+@keyframes ddBagFill2 {
   0%,
-  59%,
-  84%,
+  34% {
+    opacity: 0;
+  }
+  40%,
+  94% {
+    opacity: 1;
+  }
   100% {
-    transform: rotate(0deg);
-  }
-  63% {
-    transform: rotate(4deg);
-  }
-  69% {
-    transform: rotate(-3deg);
-  }
-  75% {
-    transform: rotate(1.5deg);
+    opacity: 0;
   }
 }
-@keyframes ddBagPx {
+.dd-bagfill-2 {
+  animation-name: ddBagFill2;
+}
+@keyframes ddBagFill3 {
   0%,
+  54% {
+    opacity: 0;
+  }
+  60%,
+  94% {
+    opacity: 1;
+  }
   100% {
-    transform: translate(0, 0) scale(1);
+    opacity: 0;
   }
-  50% {
-    transform: translate(-3px, 1px) scale(0.6);
+}
+.dd-bagfill-3 {
+  animation-name: ddBagFill3;
+}
+@keyframes ddBagFill4 {
+  0%,
+  74% {
+    opacity: 0;
   }
+  80%,
+  94% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+.dd-bagfill-4 {
+  animation-name: ddBagFill4;
+}
+@keyframes ddBagZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.05);
+  }
+}
+.dd-bagfill-zoom {
+  animation: ddBagZoom 10s ease-in-out infinite alternate;
 }
 @keyframes ddBagStep {
   from {
@@ -185,36 +201,17 @@ h3 {
     transform: translateY(0);
   }
 }
-.dd-bagloader-x {
-  animation: ddBagX 2.6s linear infinite;
-}
-.dd-bagloader-y {
-  animation: ddBagY 2.6s infinite;
-}
-.dd-bagloader-chains {
-  transform-box: view-box;
-  transform-origin: 260px 44px;
-  animation: ddBagChains 2.6s ease-in-out infinite;
-}
-.dd-bagloader-px {
-  animation: ddBagPx 0.6s ease-in-out infinite;
-}
 .dd-bagloader-step {
   animation: ddBagStep 0.4s ease-out;
 }
 @media (prefers-reduced-motion: reduce) {
-  .dd-bagloader-x,
-  .dd-bagloader-y,
-  .dd-bagloader-chains,
-  .dd-bagloader-px,
+  .dd-bagfill,
+  .dd-bagfill-zoom,
   .dd-bagloader-step {
     animation: none;
   }
-  .dd-bagloader-x {
-    transform: translateX(120px);
-  }
-  .dd-bagloader-y {
-    transform: translateY(-60px);
+  .dd-bagfill-4 {
+    opacity: 1;
   }
 }
 
