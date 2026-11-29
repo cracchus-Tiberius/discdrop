@@ -200,7 +200,9 @@ Shipped page by page, so below the header most pages still use the old look
   through today's scraped URLs, never by title, so gift cards and towels drop
   out on their own. Equal weight per store, on at least 2 stores' lists;
   fewer than 8 stores answering keeps yesterday's file. Platform bestseller
-  orders count lifetime sales, so `prevRank` is what shows movement. Why it
+  orders count lifetime sales, so `prevRank` is what shows movement. We get
+  the ORDER, never sales numbers, so copy must not claim more: "de mest
+  solgte hos N butikker", not "mest solgt akkurat nå". Why it
   exists: DiscDrop's own traffic is too thin to say what Norwegians buy.
 - top-sellers.json — the older "Populære disker" source, now the fallback. Refreshed every
   ~14 days by scripts/scrape-top-sellers.js (.github/workflows/refresh-top-sellers.yml,
