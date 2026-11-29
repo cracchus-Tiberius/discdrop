@@ -26,23 +26,21 @@ export default function KontaktPage() {
   }
 
   return (
-    <div className="min-h-screen flex flex-col bg-dd-sand">
+    <div className="flex min-h-screen flex-col bg-dd-sand font-body text-dd-ink">
       <SiteHeader />
 
       {/* Main */}
-      <main className="flex-1 px-6 py-16">
+      <main className="flex-1 px-4 pb-14 pt-6 md:px-8 md:pt-10">
         <div className="mx-auto max-w-lg">
-          <h1 className="mb-2 text-3xl font-bold text-dd-ink">
-            Kontakt oss
-          </h1>
-          <p className="mb-10 text-[#231C1699]">
+          <h1 className="font-display text-[40px] font-bold leading-none tracking-[-0.045em] md:text-6xl">Kontakt oss</h1>
+          <p className="mb-6 mt-2 text-[15px] leading-relaxed text-dd-ink-2">
             Spørsmål om priser, manglende disker eller noe annet? Vi hører fra deg.
           </p>
 
           {status === 'success' ? (
-            <div className="rounded-3xl bg-[#E3F3EC] px-8 py-10 text-center">
-              <div className="mb-3 text-4xl">✓</div>
-              <p className="text-lg font-bold text-dd-ink">
+            <div className="rounded-3xl bg-dd-paper px-8 py-10 text-center">
+              <div className="mx-auto mb-3 flex h-12 w-12 items-center justify-center rounded-full bg-[#E3F3EC] text-2xl text-dd-drop">✓</div>
+              <p className="font-display text-xl font-bold tracking-[-0.03em] text-dd-ink">
                 Takk! Vi svarer deg snart.
               </p>
               <Link
@@ -53,7 +51,7 @@ export default function KontaktPage() {
               </Link>
             </div>
           ) : (
-            <form onSubmit={handleSubmit} className="space-y-5">
+            <form onSubmit={handleSubmit} className="space-y-5 rounded-3xl bg-dd-paper p-5 md:p-7">
               <input type="hidden" name="access_key" value="59b0b06c-b13d-44dd-baf5-b0081e2db0a5" />
               <input type="hidden" name="subject" value="Ny melding fra discdrop.net" />
               <input type="hidden" name="to" value="kontakt@discdrop.net" />
@@ -68,7 +66,7 @@ export default function KontaktPage() {
                   type="text"
                   required
                   placeholder="Ditt navn"
-                  className="w-full rounded-xl border border-dd-line bg-white px-4 py-3 text-sm text-dd-ink placeholder:text-[#231C1677] outline-none transition"
+                  className="w-full rounded-2xl border border-dd-line bg-dd-sand/40 px-4 py-3 text-[15px] text-dd-ink placeholder:text-dd-muted outline-none transition focus:border-dd-ink/50"
                 />
               </div>
 
@@ -82,7 +80,7 @@ export default function KontaktPage() {
                   type="email"
                   required
                   placeholder="din@epost.no"
-                  className="w-full rounded-xl border border-dd-line bg-white px-4 py-3 text-sm text-dd-ink placeholder:text-[#231C1677] outline-none transition"
+                  className="w-full rounded-2xl border border-dd-line bg-dd-sand/40 px-4 py-3 text-[15px] text-dd-ink placeholder:text-dd-muted outline-none transition focus:border-dd-ink/50"
                 />
               </div>
 
@@ -96,12 +94,12 @@ export default function KontaktPage() {
                   required
                   rows={5}
                   placeholder="Hva vil du si?"
-                  className="w-full rounded-xl border border-dd-line bg-white px-4 py-3 text-sm text-dd-ink placeholder:text-[#231C1677] outline-none transition resize-none"
+                  className="w-full rounded-2xl border border-dd-line bg-dd-sand/40 px-4 py-3 text-[15px] text-dd-ink placeholder:text-dd-muted outline-none transition focus:border-dd-ink/50 resize-none"
                 />
               </div>
 
               {status === 'error' && (
-                <p className="rounded-xl border-2 border-dd-flame bg-dd-flame/10 px-4 py-3 text-sm text-dd-flame">
+                <p className="rounded-2xl bg-dd-dune px-4 py-3 text-sm text-dd-rust">
                   Noe gikk galt. Prøv igjen, eller send en e-post til{' '}
                   <a href="mailto:kontakt@discdrop.net" className="underline">
                     kontakt@discdrop.net
@@ -113,7 +111,7 @@ export default function KontaktPage() {
               <button
                 type="submit"
                 disabled={status === 'sending'}
-                className="dd-cta w-full px-6 py-3.5 text-sm disabled:cursor-not-allowed disabled:opacity-60"
+                className="flex h-12 w-full items-center justify-center rounded-2xl bg-dd-flame px-6 text-[15px] font-bold text-dd-ink transition-colors hover:bg-[#e05c10] disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {status === 'sending' ? 'Sender…' : 'Send melding'}
               </button>
