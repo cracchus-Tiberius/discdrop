@@ -4,7 +4,7 @@ import { scrapedLastUpdated } from "@/lib/disc-utils";
 import { dropsLabel, storesLabel, stockingsLabel } from "@/lib/pluralize";
 import { CheckedAtLabel } from "@/components/CheckedAtLabel";
 
-/** "Uka som event" — calendar block, headline, and a dark stats strip glued to the section's bottom edge. */
+/** The week's header: the week number on a paper tile, the headline, and the week's counts as pills. */
 export function WeekHero({
   week,
   isArchive,
@@ -22,78 +22,43 @@ export function WeekHero({
   const showCheckedAt = !isArchive && scrapedLastUpdated != null;
 
   return (
-    <section className="w-full border-b border-dd-line bg-dd-sand px-5 pt-7 md:px-10 md:pt-12">
+    <section className="px-4 pt-6 md:px-8 md:pt-10">
       <div className="mx-auto max-w-6xl">
-        <div className="flex items-end gap-3.5 md:grid md:grid-cols-[auto_1fr] md:items-end md:gap-9">
-          <div className="shrink-0 rounded-3xl bg-dd-flame px-4 pb-3 pt-2.5 text-center md:rounded-[20px] md:px-[26px] md:pb-[18px] md:pt-4">
-            <div className="text-[10px] font-bold tracking-[0.16em] text-dd-ink md:text-[12px]">UKE</div>
-            <div className="text-[40px] font-bold leading-[0.86] tracking-[-0.05em] text-dd-ink md:text-[76px]">
-              {week.weekNumber}
-            </div>
-            <div className="mt-1.5 hidden text-[13px] font-bold text-dd-ink md:block">{week.year}</div>
+        <div className="flex items-end gap-4 md:gap-6">
+          <div className="flex shrink-0 flex-col items-center justify-center rounded-3xl bg-dd-paper px-4 py-2.5 md:px-6 md:py-4">
+            <span className="label-caps text-[11px] text-dd-rust">Uke</span>
+            <span className="font-display text-[44px] font-bold leading-[0.9] tracking-[-0.05em] md:text-[72px]">{week.weekNumber}</span>
+            <span className="hidden text-xs font-semibold text-dd-muted md:block">{week.year}</span>
           </div>
-
-          <div>
-            <p className="text-[13px] font-bold tracking-[0.14em] text-[#231C1699] md:text-sm">{kicker}</p>
-            <h1 className="mt-1 text-[40px] font-bold leading-[0.96] tracking-[-0.035em] text-dd-ink md:mt-2 md:text-[64px]">
-              {firstLine} {rest.join(" ")}{" "}
-              {lastWord}
+          <div className="min-w-0">
+            <p className="label-caps text-[12px] text-dd-muted md:text-[13px]">{kicker}</p>
+            <h1 className="mt-1 font-display text-[36px] font-bold leading-[0.98] tracking-[-0.045em] md:text-6xl">
+              {firstLine} {rest.join(" ")} {lastWord}
             </h1>
           </div>
         </div>
 
-        <p className="mt-4 max-w-[62ch] text-base leading-[1.55] text-dd-ink/70 md:mt-3 md:text-lg">
-          Nye disker, nye drops og nye lagerføringer vi har fanget opp hos butikkene vi følger — samlet uke for uke.
+        <p className="mt-4 max-w-[62ch] text-[15px] leading-relaxed text-dd-ink-2 md:text-lg">
+          Nye disker, nye utgaver og disker som har kommet inn hos nye butikker, samlet uke for uke.
         </p>
 
-        {/* Stats strip — glued to the section's bottom edge (no bottom padding on the section itself). */}
-        <div className="mt-9 overflow-hidden rounded-t-[18px] border-b-0 bg-dd-ink text-dd-paper">
-          <div className="flex md:hidden">
-            <StatCellMobile value={week.newReleaseSignals.length} label={dropsLabel(week.newReleaseSignals.length)} />
-            <StatCellMobile value={week.totalStoreArrivals} label={stockingsLabel(week.totalStoreArrivals)} border />
-            <StatCellMobile value={week.storeCount} label={storesLabel(week.storeCount)} border />
-          </div>
+        <div className="mt-4 flex flex-wrap items-center gap-1.5 text-sm">
+          <span className="rounded-full bg-dd-paper px-3 py-1.5 font-semibold tabular-nums">
+            {week.newReleaseSignals.length} {dropsLabel(week.newReleaseSignals.length)}
+          </span>
+          <span className="rounded-full bg-dd-paper px-3 py-1.5 font-semibold tabular-nums">
+            {week.totalStoreArrivals} {stockingsLabel(week.totalStoreArrivals)}
+          </span>
+          <span className="rounded-full bg-dd-paper px-3 py-1.5 font-semibold tabular-nums">
+            {week.storeCount} {storesLabel(week.storeCount)}
+          </span>
           {showCheckedAt && (
-            <div className="border-t border-dd-paper/[0.16] px-[18px] pb-[11px] pt-[11px] text-[13px] font-semibold text-[#FFFAF377] md:hidden">
+            <span className="px-1 text-[13px] text-dd-muted">
               Sist sjekket <CheckedAtLabel iso={scrapedLastUpdated!} />
-            </div>
+            </span>
           )}
-
-          <div className="hidden md:flex">
-            <StatCellDesktop value={week.newReleaseSignals.length} label={dropsLabel(week.newReleaseSignals.length)} accent />
-            <StatCellDesktop value={week.totalStoreArrivals} label={stockingsLabel(week.totalStoreArrivals)} border />
-            <StatCellDesktop value={week.storeCount} label={storesLabel(week.storeCount)} border />
-            {showCheckedAt && (
-              <div className="ml-auto flex shrink-0 items-center gap-2.5 border-l border-dd-paper/[0.16] px-[26px] py-5">
-                <span className="h-2 w-2 shrink-0 rounded-full bg-dd-flame" aria-hidden />
-                <span className="text-[13px] font-semibold text-[#FFFAF377]">
-                  Sist sjekket <CheckedAtLabel iso={scrapedLastUpdated!} />
-                </span>
-              </div>
-            )}
-          </div>
         </div>
       </div>
     </section>
-  );
-}
-
-function StatCellDesktop({ value, label, accent, border }: { value: number; label: string; accent?: boolean; border?: boolean }) {
-  return (
-    <div className={`flex items-baseline gap-2.5 px-[26px] py-5 ${border ? "border-l border-dd-paper/[0.16]" : ""}`}>
-      <span className={`text-[34px] font-bold tracking-[-0.03em] ${accent ? "text-dd-flame" : "text-dd-paper"}`}>
-        {value}
-      </span>
-      <span className="text-[15px] font-semibold text-[#FFFAF3cc]">{label}</span>
-    </div>
-  );
-}
-
-function StatCellMobile({ value, label, border }: { value: number; label: string; border?: boolean }) {
-  return (
-    <div className={`flex-1 px-[14px] py-4 ${border ? "border-l border-dd-paper/[0.16]" : ""}`}>
-      <div className="text-[26px] font-bold text-dd-paper">{value}</div>
-      <div className="text-[11px] font-semibold text-[#FFFAF399]">{label}</div>
-    </div>
   );
 }

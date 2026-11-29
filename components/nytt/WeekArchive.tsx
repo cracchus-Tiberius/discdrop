@@ -22,12 +22,12 @@ export function WeekArchive({ currentSlug }: { currentSlug: string }) {
   const hasMore = otherWeeks.length > shown.length;
 
   return (
-    <section className="px-5 py-9 md:px-10 md:py-14">
+    <section className="px-4 pb-14 pt-10 md:px-8 md:pt-14">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
           <div>
-            <h2 className="text-[22px] font-bold text-dd-ink md:text-[26px]">Bla i tidligere uker</h2>
-            <p className="text-[15px] text-[#231C1699]">Hver uke siden vi startet å følge butikkene.</p>
+            <h2 className="font-display text-[28px] font-bold leading-none tracking-[-0.04em] text-dd-ink md:text-[36px]">Bla i tidligere uker</h2>
+            <p className="text-[15px] text-dd-muted">Hver uke siden vi startet å følge butikkene.</p>
           </div>
           {hasMore && (
             <Link
@@ -45,40 +45,40 @@ export function WeekArchive({ currentSlug }: { currentSlug: string }) {
             <Link
               key={w.slug}
               href={`/nytt/${w.slug}/`}
-              className="flex flex-col gap-3 rounded-3xl bg-white p-4 transition-transform duration-150"
+              className="flex flex-col gap-3 rounded-3xl bg-dd-paper p-4 transition-colors hover:bg-white"
             >
               <div>
-                <p className="text-[22px] font-bold tracking-[-0.03em] text-dd-ink">Uke {w.weekNumber}</p>
-                <p className="text-xs font-bold text-[#231C1677]">{shortDateRange(w.startDate, w.endDate)}</p>
+                <p className="font-display text-[24px] font-bold tracking-[-0.04em] text-dd-ink">Uke {w.weekNumber}</p>
+                <p className="text-xs font-bold text-dd-muted">{shortDateRange(w.startDate, w.endDate)}</p>
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {w.newReleases > 0 && (
-                  <span className="rounded-lg bg-dd-flame px-[9px] py-1 text-xs font-bold text-dd-ink">
+                  <span className="rounded-full bg-dd-dune px-2.5 py-1 text-xs font-bold text-dd-rust">
                     {w.newReleases} {bareDropsLabel(w.newReleases)}
                   </span>
                 )}
                 {w.newAtStore > 0 && (
-                  <span className="rounded-lg bg-dd-dune px-[9px] py-1 text-xs font-bold text-dd-ink">
+                  <span className="rounded-full bg-dd-dune px-2.5 py-1 text-xs font-bold text-dd-ink">
                     {w.newAtStore} {bareStockingsLabel(w.newAtStore)}
                   </span>
                 )}
               </div>
-              {w.highlight && <p className="truncate text-[13px] font-bold text-[#231C1699]">{w.highlight}</p>}
+              {w.highlight && <p className="truncate text-[13px] font-bold text-dd-muted">{w.highlight}</p>}
             </Link>
           ))}
         </div>
 
         {/* Mobile: row list */}
-        <div className="mt-6 flex flex-col md:hidden">
+        <div className="mt-6 flex flex-col gap-2 md:hidden">
           {shown.map((w) => (
             <Link
               key={w.slug}
               href={`/nytt/${w.slug}/`}
-              className="flex min-h-[56px] items-center justify-between gap-3 border-b border-dd-dune py-3 last:border-b-0"
+              className="flex min-h-[56px] items-center justify-between gap-3 rounded-2xl bg-dd-paper px-4 py-3"
             >
               <div className="min-w-0">
-                <p className="text-[20px] font-bold text-dd-ink">Uke {w.weekNumber}</p>
-                <p className="truncate text-xs text-[#231C1699]">
+                <p className="font-display text-[20px] font-bold tracking-[-0.03em] text-dd-ink">Uke {w.weekNumber}</p>
+                <p className="truncate text-xs text-dd-muted">
                   {shortDateRange(w.startDate, w.endDate)} ·{" "}
                   {w.newReleases > 0 ? `${w.newReleases} ${bareDropsLabel(w.newReleases)}` : null}
                   {w.newReleases > 0 && w.newAtStore > 0 ? " · " : ""}

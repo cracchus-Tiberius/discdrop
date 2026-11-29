@@ -42,7 +42,7 @@ function Cluster({ group, defaultOpen }: { group: StoreArrivalGroup; defaultOpen
   const overflowMobile = Math.max(0, count - THUMB_LIMIT_MOBILE);
 
   return (
-    <div className="mb-4 break-inside-avoid overflow-hidden rounded-[18px] bg-white">
+    <div className="mb-3 break-inside-avoid overflow-hidden rounded-3xl bg-dd-paper">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -50,13 +50,13 @@ function Cluster({ group, defaultOpen }: { group: StoreArrivalGroup; defaultOpen
         aria-controls={panelId}
         className="flex min-h-[56px] w-full items-center gap-3.5 px-[18px] py-4 text-left"
       >
-        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-dd-flame text-[14px] font-bold text-dd-ink md:h-11 md:w-11 md:text-[15px]">
+        <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl bg-dd-dune text-[14px] font-bold text-dd-ink md:h-11 md:w-11 md:text-[15px]">
           {storeInitials(group.storeName)}
         </span>
 
         <span className="min-w-0 flex-1">
-          <span className="block truncate text-[17px] font-bold text-dd-ink">{group.storeName}</span>
-          <span className="block text-[13px] text-[#231C1699]">
+          <span className="block truncate font-display text-[18px] font-bold tracking-[-0.03em] text-dd-ink">{group.storeName}</span>
+          <span className="block text-[13px] text-dd-muted">
             {count} {knownDiscsLabel(count)} inn denne uka
           </span>
         </span>
@@ -73,7 +73,7 @@ function Cluster({ group, defaultOpen }: { group: StoreArrivalGroup; defaultOpen
           ))}
           {overflowDesktop > 0 && (
             <span
-              className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-dd-ink text-[10px] font-bold text-dd-flame"
+              className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-dd-dune text-[10px] font-bold text-dd-ink"
               style={{ marginLeft: -8 }}
             >
               +{overflowDesktop}
@@ -92,7 +92,7 @@ function Cluster({ group, defaultOpen }: { group: StoreArrivalGroup; defaultOpen
           ))}
           {overflowMobile > 0 && (
             <span
-              className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-dd-ink text-[9px] font-bold text-dd-flame"
+              className="flex h-[30px] w-[30px] items-center justify-center rounded-full bg-dd-dune text-[9px] font-bold text-dd-ink"
               style={{ marginLeft: -8 }}
             >
               +{overflowMobile}
@@ -106,25 +106,25 @@ function Cluster({ group, defaultOpen }: { group: StoreArrivalGroup; defaultOpen
       </button>
 
       {open && (
-        <div id={panelId} className="border-t border-dd-dune">
+        <div id={panelId} className="border-t border-dd-line">
           {group.discs.map((d) => (
             <Link
               key={d.discId}
               href={`/disc/${d.discId}/`}
-              className="flex min-h-[56px] items-center gap-3 border-b border-dd-dune px-[18px] py-[11px] last:border-b-0 hover:bg-dd-dune/60 sm:min-h-[56px]"
+              className="flex min-h-[56px] items-center gap-3 border-b border-dd-line/60 px-[18px] py-[11px] last:border-b-0 hover:bg-dd-dune/60 sm:min-h-[56px]"
             >
               <span className="h-10 w-10 shrink-0 overflow-hidden rounded-[10px] bg-dd-dune">
                 <DiscImage src={d.image} name={d.name} brand={d.brand} fit="cover" />
               </span>
               <span className="min-w-0 flex-1">
                 <span className="block truncate text-[15px] font-bold text-dd-ink">{d.name}</span>
-                <span className="block text-[12px] text-[#231C1699]">
+                <span className="block text-[12px] text-dd-muted">
                   {d.brand}
                   {d.plastic ? ` · ${d.plastic}` : ""}
                 </span>
               </span>
-              <span className="shrink-0 text-[16px] font-bold text-dd-ink">kr {d.price}</span>
-              <span className="hidden shrink-0 text-[#231C1666] sm:block">
+              <span className="shrink-0 text-[16px] font-bold tabular-nums text-dd-ink">{d.price} kr</span>
+              <span className="hidden shrink-0 text-dd-muted sm:block">
                 <Chevron open={false} />
               </span>
             </Link>
@@ -147,14 +147,14 @@ export function StoreClusters({ groups }: { groups: StoreArrivalGroup[] }) {
   const totalDiscs = groups.reduce((sum, g) => sum + g.discs.length, 0);
 
   return (
-    <section className="border-b border-dd-line px-5 py-9 md:px-10 md:py-14">
+    <section className="px-4 pt-10 md:px-8 md:pt-14">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
           <div>
-            <h2 className="text-[22px] font-bold text-dd-ink md:text-[26px]">Nytt i butikkutvalget</h2>
-            <p className="text-[15px] text-[#231C1699]">Kjente disker som dukket opp hos en ny butikk.</p>
+            <h2 className="font-display text-[28px] font-bold leading-none tracking-[-0.04em] text-dd-ink md:text-[36px]">Nytt i butikkutvalget</h2>
+            <p className="text-[15px] text-dd-muted">Kjente disker som dukket opp hos en ny butikk.</p>
           </div>
-          <p className="text-sm font-bold text-[#231C1699]">
+          <p className="text-sm font-bold text-dd-muted">
             {totalDiscs} hos {groups.length} {storesLabel(groups.length)}
           </p>
         </div>
