@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
-import { DiscFlyLoader } from "@/components/DiscFlyLoader";
+import { BagLoader } from "@/components/BagLoader";
 import type { StoredBag, GeneratedDisc, WizardAnswers } from "@/app/bag/[id]/BagPageClient";
 
 // ── API types ──────────────────────────────────────────────────────────────
@@ -300,11 +300,7 @@ export default function BuildBagPage() {
   if (isLoading) {
     return (
       <div className="flex min-h-screen flex-col items-center justify-center bg-dd-sand">
-        <div className="flex flex-col items-center gap-6">
-          <DiscFlyLoader />
-          <p className="font-display text-3xl font-bold tracking-[-0.04em] text-dd-ink">Bygger bagen din …</p>
-          <p className="text-sm text-dd-muted">Dette tar noen sekunder</p>
-        </div>
+        <BagLoader />
       </div>
     );
   }
