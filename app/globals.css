@@ -236,6 +236,7 @@ body {
 }
 .dd-cover {
   --dd-focus-x: 0.7;
+  --dd-focus-y: 0.5;
   position: absolute;
   inset: 0;
   transform-origin: 66% 36%;
@@ -243,6 +244,9 @@ body {
 @media (min-width: 768px) {
   .dd-cover {
     --dd-focus-x: 0.5;
+    /* A short, wide hero crops mostly from the bottom (rock), so the
+       basket's rim at the top of the photo stays in frame. */
+    --dd-focus-y: 0.12;
   }
 }
 @supports (width: 1cqw) {
@@ -251,7 +255,7 @@ body {
     width: max(100cqw, 100cqh * 16 / 9);
     height: max(100cqh, 100cqw * 9 / 16);
     left: calc((100cqw - max(100cqw, 100cqh * 16 / 9)) * var(--dd-focus-x));
-    top: calc((100cqh - max(100cqh, 100cqw * 9 / 16)) * 0.5);
+    top: calc((100cqh - max(100cqh, 100cqw * 9 / 16)) * var(--dd-focus-y));
   }
 }
 

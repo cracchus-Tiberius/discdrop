@@ -55,6 +55,7 @@ export function SearchInput({
   inputId,
   variant = "classic",
   submitLabel,
+  submitOnEnter = false,
 }: {
   value: string;
   onChange: (v: string) => void;
@@ -65,6 +66,8 @@ export function SearchInput({
   variant?: "classic" | "soft";
   /** Adds a submit button; submitting (button or Enter) opens /browse?q=… with the query. */
   submitLabel?: string;
+  /** Enter opens /browse?q=… without showing a button (the hero: Tobba didn't want "Finn"). */
+  submitOnEnter?: boolean;
 }) {
   const router = useRouter();
   const [focused, setFocused] = useState(false);
@@ -194,13 +197,13 @@ export function SearchInput({
         onSubmit={(e) => {
           e.preventDefault();
           const q = value.trim();
-          if (!submitLabel || q.length === 0) return;
+          if (!(submitLabel || submitOnEnter) || q.length === 0) return;
           setFocused(false);
           router.push(`/browse?q=${encodeURIComponent(q)}`);
         }}
         className={
           variant === "soft"
-            ? "flex h-[58px] items-center gap-3 rounded-[18px] bg-dd-paper pl-[18px] pr-2 text-dd-ink shadow-[0_12px_30px_rgba(80,40,10,0.18)] transition-shadow duration-150 focus-within:shadow-[0_0_0_3px_var(--color-dd-flame),0_12px_30px_rgba(80,40,10,0.18)]"
+            ? "flex h-[58px] items-center gap-3 rounded-[18px] bg-dd-paper pl-[18px] pr-2 text-dd-ink md:h-[68px] md:rounded-[20px] md:pl-6 shadow-[0_12px_30px_rgba(80,40,10,0.18)] transition-shadow duration-150 focus-within:shadow-[0_0_0_3px_var(--color-dd-flame),0_12px_30px_rgba(80,40,10,0.18)]"
             : "flex items-center gap-3 rounded-2xl border-2 border-[#101C14] bg-white px-5 py-4 shadow-[3px_3px_0_#101C14] transition-all duration-150 focus-within:-translate-x-0.5 focus-within:-translate-y-0.5 focus-within:shadow-[5px_5px_0_#101C14]"
         }
       >
@@ -245,7 +248,7 @@ export function SearchInput({
           aria-label={placeholder}
           enterKeyHint="search"
           className={`min-w-0 flex-1 bg-transparent text-base outline-none ${
-            variant === "soft" ? "font-body text-dd-ink placeholder:text-dd-muted" : "text-[#101C14] placeholder:text-[#101C1477]"
+            variant === "soft" ? "font-body text-dd-ink placeholder:text-dd-muted md:text-lg" : "text-[#101C14] placeholder:text-[#101C1477]"
           }`}
         />
         {(value || hasActiveFilter) && (

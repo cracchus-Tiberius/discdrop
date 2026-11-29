@@ -7,7 +7,7 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { CheckedAtLabel } from "@/components/CheckedAtLabel";
 import { discs } from "@/data/discs.js";
 import { scrapedLastUpdated } from "@/lib/disc-utils";
-import { SEASON_LABEL, SEASON_TEXT_TONE, heroSrc, heroSrcSet, type Season } from "@/lib/season";
+import { SEASON_TEXT_TONE, heroSrc, heroSrcSet, type Season } from "@/lib/season";
 import { SEASON_LOOK, trailPixels, weatherFor } from "@/lib/pikselvaer";
 import { storesLabel } from "@/lib/pluralize";
 
@@ -36,8 +36,10 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
   const weather = weatherFor(season);
   const onDarkSky = SEASON_TEXT_TONE[season] === "light";
 
+  // The photo frames the search, it is not the page: a bit under a phone
+  // screen, about two thirds of a laptop's, never taller than 680 px.
   return (
-    <section className="relative h-[600px] bg-dd-dune-deep md:h-[min(56.25vw,86svh)] md:min-h-[580px]">
+    <section className="relative h-[540px] bg-dd-dune-deep md:h-[clamp(480px,64vh,680px)]">
       <div className="dd-hero-media absolute inset-0 overflow-hidden">
         <div className="dd-cover dd-kenburns">
           {/* Plain <img>: static export, and the photo is pre-sized to four
@@ -98,31 +100,33 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
 
       <SiteHeader overPhoto />
 
-      <div className="relative z-10 mx-auto flex h-full max-w-[1600px] flex-col px-4 pb-5 pt-[84px] md:justify-center md:px-10 md:pb-10 md:pt-24">
-        <div className={`flex flex-col gap-2 md:max-w-[46%] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
+      {/* Left edge = the logo glyph's (header px-8 + pill padding 14px), so
+          text, search and logo share one line on wide screens. */}
+      <div className="relative z-10 flex h-full flex-col px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
+        <div className={`flex flex-col gap-2 md:max-w-[min(46%,820px)] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
           <p className="label-caps md:text-sm">
-            {SEASON_LABEL[season]} · {storeCount} {storesLabel(storeCount)}
+            {storeCount} {storesLabel(storeCount)}
             {scrapedLastUpdated && (
               <>
                 {" · "}
-                <CheckedAtLabel iso={scrapedLastUpdated} />
+                oppdatert <CheckedAtLabel iso={scrapedLastUpdated} />
               </>
             )}
           </p>
-          <h1 className="font-display max-w-[250px] text-[46px] font-bold leading-[0.95] tracking-[-0.045em] md:max-w-none md:text-[clamp(56px,5.6vw,80px)] md:leading-[0.92] md:tracking-[-0.05em]">
+          <h1 className="font-display max-w-[250px] text-[46px] font-bold leading-[0.95] tracking-[-0.045em] md:max-w-none md:text-[clamp(56px,5.4vw,112px)] md:leading-[0.92] md:tracking-[-0.05em]">
             <span className="block">Riktig disk.</span>
             <span className="block">Riktig pris.</span>
           </h1>
         </div>
 
-        <div className="mt-auto flex flex-col gap-2.5 md:mt-7 md:max-w-[480px]">
+        <div className="mt-auto flex flex-col gap-2.5 md:mt-8 md:w-[clamp(480px,40vw,700px)]">
           <SearchInput
             value={query}
             onChange={setQuery}
             placeholder={`Søk blant ${discs.length} disker`}
             inputId="hero-search-input"
             variant="soft"
-            submitLabel="Finn"
+            submitOnEnter
           />
           <div className="flex gap-2 overflow-x-auto [scrollbar-width:none]">
             {TYPE_LINKS.map((t) => (
