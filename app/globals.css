@@ -105,55 +105,116 @@ h3 {
   }
 }
 
-/* Bag-builder loading state (app/bag/build/page.tsx) — a disc gliding
-   left-to-right, not spinning in place. Split into two independent
-   animations on nested elements rather than one keyframe with many
-   transform stops: a multi-stop keyframe applies its easing (even
-   "linear") separately *within each segment*, which reads as the disc
-   speeding up and slowing down at every stop — the "hakker" (choppy)
-   motion reported in production 2026-08-17. discGlideX alone (2 stops,
-   linear) is a true constant-velocity glide; discBobY is a separate,
-   independent up/down oscillation on the inner element. The outer
-   container clips (overflow: hidden), so the X pass can jump back to its
-   off-screen starting point invisibly between loops instead of visibly
-   snapping — both endpoints sit well outside the visible area, so no
-   opacity fade is needed to hide the reset either. */
-@keyframes discGlideX {
-  from {
-    transform: translateX(-150px);
+/* Bag loader (components/BagLoader.tsx): a disc with the Spor pixel trail
+   thrown into a basket. x and y run on nested elements so each can keep its
+   own easing: x at constant speed until the chains, y easing out on the way
+   up and in on the way down, which together trace a smooth arc. Every
+   animation here is 2.6 s, the same as the step text under the heading. */
+@keyframes ddBagX {
+  0% {
+    transform: translateX(0);
   }
-  to {
-    transform: translateX(150px);
+  60% {
+    transform: translateX(230px);
+  }
+  72%,
+  100% {
+    transform: translateX(236px);
   }
 }
-
-@keyframes discBobY {
+@keyframes ddBagY {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+    animation-timing-function: ease-out;
+  }
+  5% {
+    opacity: 1;
+  }
+  30% {
+    transform: translateY(-70px);
+    animation-timing-function: ease-in;
+  }
+  60% {
+    transform: translateY(-14px);
+    animation-timing-function: ease-in;
+  }
+  72% {
+    opacity: 1;
+    transform: translateY(7px);
+  }
+  84%,
+  100% {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+}
+@keyframes ddBagChains {
+  0%,
+  59%,
+  84%,
+  100% {
+    transform: rotate(0deg);
+  }
+  63% {
+    transform: rotate(4deg);
+  }
+  69% {
+    transform: rotate(-3deg);
+  }
+  75% {
+    transform: rotate(1.5deg);
+  }
+}
+@keyframes ddBagPx {
   0%,
   100% {
-    transform: translateY(0) rotate(-2deg);
+    transform: translate(0, 0) scale(1);
   }
   50% {
-    transform: translateY(-12px) rotate(2deg);
+    transform: translate(-3px, 1px) scale(0.6);
   }
 }
-
-/* Wind streak lines behind the disc — travel right-to-left, opposite the
-   disc's left-to-right glide, so they read as air rushing backward past
-   a forward-moving object instead of a same-direction motion trail. */
-@keyframes windStreak {
-  0% {
-    transform: translateX(60px);
+@keyframes ddBagStep {
+  from {
     opacity: 0;
+    transform: translateY(4px);
   }
-  15% {
-    opacity: 0.6;
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
-  85% {
-    opacity: 0.6;
+}
+.dd-bagloader-x {
+  animation: ddBagX 2.6s linear infinite;
+}
+.dd-bagloader-y {
+  animation: ddBagY 2.6s infinite;
+}
+.dd-bagloader-chains {
+  transform-box: view-box;
+  transform-origin: 260px 44px;
+  animation: ddBagChains 2.6s ease-in-out infinite;
+}
+.dd-bagloader-px {
+  animation: ddBagPx 0.6s ease-in-out infinite;
+}
+.dd-bagloader-step {
+  animation: ddBagStep 0.4s ease-out;
+}
+@media (prefers-reduced-motion: reduce) {
+  .dd-bagloader-x,
+  .dd-bagloader-y,
+  .dd-bagloader-chains,
+  .dd-bagloader-px,
+  .dd-bagloader-step {
+    animation: none;
   }
-  100% {
-    transform: translateX(-60px);
-    opacity: 0;
+  .dd-bagloader-x {
+    transform: translateX(120px);
+  }
+  .dd-bagloader-y {
+    transform: translateY(-60px);
   }
 }
 
