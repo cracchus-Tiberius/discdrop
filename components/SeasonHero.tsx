@@ -58,28 +58,43 @@ export function SeasonHero({ season, storeCount }: { season: Season; storeCount:
             decoding="async"
             className="absolute inset-0 h-full w-full object-cover"
           />
-          {TRAIL.map((p, i) => (
-            <span
-              key={i}
-              aria-hidden
-              className="dd-trail absolute"
-              style={
-                {
-                  left: `${p.x}%`,
-                  top: `${p.y}%`,
-                  // Grows with the photo on wide screens (0.07 % of its width
-                  // per px of size), never below the px size on a phone.
-                  width: `max(${p.size}px, ${r2(p.size * 0.07)}%)`,
-                  aspectRatio: "1",
-                  background: look.trail,
-                  boxShadow: `0 0 ${p.size}px ${look.trail}`,
-                  "--dd-o": p.opacity,
-                  "--dd-d": `${p.duration}s`,
-                  "--dd-delay": `${p.delay}s`,
-                } as CSSProperties
-              }
-            />
-          ))}
+          {/* The hot streak right behind the disc's rim, under the pixels. */}
+          <span
+            aria-hidden
+            className="dd-trail-glow absolute"
+            style={{
+              left: "47%",
+              top: "31.5%",
+              width: "14%",
+              height: "5.5%",
+              background: `radial-gradient(ellipse at 85% 55%, color-mix(in srgb, ${look.trail} 55%, white) 0%, ${look.trail} 30%, transparent 72%)`,
+            }}
+          />
+          {TRAIL.map((p, i) => {
+            const color = p.hot ? `color-mix(in srgb, ${look.trail} 45%, white)` : look.trail;
+            return (
+              <span
+                key={i}
+                aria-hidden
+                className="dd-trail absolute"
+                style={
+                  {
+                    left: `${p.x}%`,
+                    top: `${p.y}%`,
+                    // Grows with the photo on wide screens (0.07 % of its width
+                    // per px of size), never below the px size on a phone.
+                    width: `max(${p.size}px, ${r2(p.size * 0.07)}%)`,
+                    aspectRatio: "1",
+                    background: color,
+                    boxShadow: `0 0 ${Math.round(p.size * 0.6)}px ${look.trail}`,
+                    "--dd-o": p.opacity,
+                    "--dd-d": `${p.duration}s`,
+                    "--dd-delay": `${p.delay}s`,
+                  } as CSSProperties
+                }
+              />
+            );
+          })}
         </div>
 
         <div className="dd-weather absolute inset-0" aria-hidden>
