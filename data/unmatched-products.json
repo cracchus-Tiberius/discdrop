@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T13:30:13.912Z",
+  "lastUpdated": "2026-11-29T15:02:36.734Z",
   "products": [
     {
       "store": "discsport",
@@ -482,55 +482,6 @@
       "rawName": "NEW Lucid Cavalry - First Run",
       "price": 183,
       "url": "https://discsport.se/discar/mold/cavalry",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Prodigy BP-4 Backpack",
-      "price": 267,
-      "url": "https://discaceofsweden.com/produkt/prodigy-bp-4-backpack/",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Innova Discover Backpack",
-      "price": 286,
-      "url": "https://discaceofsweden.com/produkt/innova-discover-backpack/",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Discmania Active Magican",
-      "price": 104,
-      "url": "https://discaceofsweden.com/produkt/discmania-active-magican/",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Discace of Sweden Patch 10x6cm",
-      "price": 56,
-      "url": "https://discaceofsweden.com/produkt/discace-of-sweden-patch-10x6cm/",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Evolvent Discs Readiness Apex-80",
-      "price": 229,
-      "url": "https://discaceofsweden.com/produkt/evolvent-discs-readiness-apex-80/",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Innova Excursion Pack",
-      "price": 765,
-      "url": "https://discaceofsweden.com/produkt/innova-excursion-pack/",
-      "inStock": true
-    },
-    {
-      "store": "discace",
-      "rawName": "Clash Discs Berry Special Blend",
-      "price": 229,
-      "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/",
       "inStock": true
     },
     {
@@ -6303,9 +6254,23 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "Kasta Set Moomin",
-      "price": 539,
-      "url": "https://frisbeebutikken.no/products/kasta-set-moomin",
+      "rawName": "BT Soft Swan",
+      "price": 134,
+      "url": "https://frisbeebutikken.no/products/bt-soft-swan32",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Electron Autopilot - Eagle McMahon",
+      "price": 161,
+      "url": "https://frisbeebutikken.no/products/electron-autopilot-eagle-mcmahon",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Electron Autopilot Soft - Eagle McMahon",
+      "price": 161,
+      "url": "https://frisbeebutikken.no/products/electron-autopilot-eagle-mcmahon-2",
       "inStock": true
     },
     {
@@ -6313,34 +6278,6 @@
       "rawName": "ESP Hallux First Run",
       "price": 224,
       "url": "https://frisbeebutikken.no/products/esp-hallux-first-run",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Driver",
-      "price": 159,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-driver",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Midrange",
-      "price": 179,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-midrange",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Putter",
-      "price": 169,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-putter",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Starter Kit",
-      "price": 494,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-starter-kit",
       "inStock": true
     },
     {
@@ -6387,6 +6324,20 @@
     },
     {
       "store": "frisbeebutikken",
+      "rawName": "Lux Vapor Function - Special Edition",
+      "price": 206,
+      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "NEO Function",
+      "price": 197,
+      "url": "https://frisbeebutikken.no/products/neo-function",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
       "rawName": "Ultrium Amulet",
       "price": 130,
       "url": "https://frisbeebutikken.no/products/ultrium-amulet",
@@ -6415,23 +6366,16 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "Lux Vapor Function - Special Edition",
-      "price": 206,
-      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NEO Function",
-      "price": 197,
-      "url": "https://frisbeebutikken.no/products/neo-function",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "K1 Grind Älva",
       "price": 197,
       "url": "https://frisbeebutikken.no/products/k1-grind-alva",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Kasta Set Moomin",
+      "price": 539,
+      "url": "https://frisbeebutikken.no/products/kasta-set-moomin",
       "inStock": true
     },
     {
@@ -16379,6 +16323,55 @@
       "rawName": "Ugglans Handduk med karbinhake",
       "price": 133,
       "url": "https://ugglansdiscgolf.se/products/ugglans-handuk",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Prodigy BP-4 Backpack",
+      "price": 266,
+      "url": "https://discaceofsweden.com/produkt/prodigy-bp-4-backpack/",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Innova Discover Backpack",
+      "price": 285,
+      "url": "https://discaceofsweden.com/produkt/innova-discover-backpack/",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Discmania Active Magican",
+      "price": 104,
+      "url": "https://discaceofsweden.com/produkt/discmania-active-magican/",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Discace of Sweden Patch 10x6cm",
+      "price": 56,
+      "url": "https://discaceofsweden.com/produkt/discace-of-sweden-patch-10x6cm/",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Evolvent Discs Readiness Apex-80",
+      "price": 228,
+      "url": "https://discaceofsweden.com/produkt/evolvent-discs-readiness-apex-80/",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Innova Excursion Pack",
+      "price": 763,
+      "url": "https://discaceofsweden.com/produkt/innova-excursion-pack/",
+      "inStock": true
+    },
+    {
+      "store": "discace",
+      "rawName": "Clash Discs Berry Special Blend",
+      "price": 228,
+      "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/",
       "inStock": true
     }
   ]
