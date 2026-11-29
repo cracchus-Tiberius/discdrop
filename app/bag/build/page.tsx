@@ -52,9 +52,9 @@ function StepIndicator({ step }: { step: number }) {
   return (
     <div className="relative mb-8">
       {/* Track */}
-      <div className="absolute left-4 right-4 top-4 h-0.5 bg-[#F1EFE6]">
+      <div className="absolute left-4 right-4 top-4 h-0.5 bg-dd-dune">
         <div
-          className="h-full bg-[#101C14] transition-all duration-500 ease-out"
+          className="h-full bg-dd-ink transition-all duration-500 ease-out"
           style={{ width: `${((step - 1) / 3) * 100}%` }}
         />
       </div>
@@ -68,10 +68,10 @@ function StepIndicator({ step }: { step: number }) {
               <div
                 className={`flex h-8 w-8 items-center justify-center rounded-full text-sm font-bold transition-all duration-300 ${
                   done
-                    ? "bg-[#101C14] text-[#B8E04A]"
+                    ? "bg-dd-ink text-dd-flame"
                     : active
-                    ? "bg-[#101C14] text-[#B8E04A] shadow-[3px_3px_0_#B8E04A]"
-                    : "border-2 border-[#101C14] bg-[#F1EFE6] text-[#101C1477]"
+                    ? "bg-dd-ink text-dd-flame"
+                    : " bg-dd-dune text-[#231C1677]"
                 }`}
               >
                 {done ? (
@@ -84,7 +84,7 @@ function StepIndicator({ step }: { step: number }) {
               </div>
               <span
                 className={`text-[10px] font-bold leading-none ${
-                  step >= s.num ? "text-[#101C14]" : "text-[#101C1477]"
+                  step >= s.num ? "text-dd-ink" : "text-[#231C1677]"
                 }`}
               >
                 {s.label}
@@ -136,7 +136,7 @@ function Pill({
     <button
       type="button"
       onClick={onClick}
-      className={`dd-selectable min-h-[44px] rounded-full bg-[#F1EFE6] px-4 py-2 text-sm font-semibold text-[#101C14] ${
+      className={`dd-selectable min-h-[44px] rounded-full bg-dd-dune px-4 py-2 text-sm font-semibold text-dd-ink ${
         selected ? "dd-active" : ""
       }`}
     >
@@ -152,7 +152,7 @@ function BackBtn({ onClick }: { onClick: () => void }) {
     <button
       type="button"
       onClick={onClick}
-      className="flex items-center gap-1.5 text-sm font-semibold text-[#101C1499] transition-colors hover:text-[#101C14]"
+      className="flex items-center gap-1.5 text-sm font-semibold text-[#231C1699] transition-colors hover:text-dd-ink"
     >
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden>
         <path d="M19 12H5M12 5l-7 7 7 7" />
@@ -297,30 +297,30 @@ export default function BuildBagPage() {
 
   if (isLoading) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center bg-[#FFFDF6]">
+      <div className="flex min-h-screen flex-col items-center justify-center bg-dd-sand">
         <div className="flex flex-col items-center gap-6">
           <DiscFlyLoader />
-          <p className="text-2xl font-extrabold text-[#101C14]">Bygger din bag...</p>
-          <p className="text-sm text-[#101C1499]">Dette tar noen sekunder</p>
+          <p className="text-2xl font-bold text-dd-ink">Bygger din bag...</p>
+          <p className="text-sm text-[#231C1699]">Dette tar noen sekunder</p>
         </div>
       </div>
     );
   }
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#FFFDF6]">
+    <div className="flex min-h-screen flex-col bg-dd-sand">
       <SiteHeader />
       <main className="flex flex-1 items-start justify-center px-4 py-12">
-        <div className="w-full max-w-xl rounded-2xl border-2 border-[#101C14] bg-white p-8 shadow-[5px_5px_0_#B8E04A]">
+        <div className="w-full max-w-xl rounded-3xl bg-white p-8">
           <StepIndicator step={step} />
 
           {/* ── Step 1: Nivå ── */}
           {step === 1 && (
             <div key={1} style={{ animation: "fadeIn 250ms ease forwards" }}>
-              <h2 className="mb-1.5 text-2xl font-extrabold text-[#101C14]">
+              <h2 className="mb-1.5 text-2xl font-bold text-dd-ink">
                 Hva er ditt spillnivå?
               </h2>
-              <p className="mb-6 text-sm text-[#101C1499]">
+              <p className="mb-6 text-sm text-[#231C1699]">
                 Vær ærlig — riktige disker for ditt nivå utgjør en enorm forskjell.
               </p>
               <div className="grid grid-cols-2 gap-3">
@@ -354,10 +354,10 @@ export default function BuildBagPage() {
               <div className="mb-5">
                 <BackBtn onClick={back} />
               </div>
-              <h2 className="mb-1.5 text-2xl font-extrabold text-[#101C14]">
+              <h2 className="mb-1.5 text-2xl font-bold text-dd-ink">
                 Hva er din kastestil?
               </h2>
-              <p className="mb-6 text-sm text-[#101C1499]">
+              <p className="mb-6 text-sm text-[#231C1699]">
                 Dette påvirker hvilke disker som passer din teknikk.
               </p>
               <div className="grid grid-cols-2 gap-3">
@@ -393,10 +393,10 @@ export default function BuildBagPage() {
               <div className="mb-5">
                 <BackBtn onClick={back} />
               </div>
-              <h2 className="mb-1.5 text-2xl font-extrabold text-[#101C14]">
+              <h2 className="mb-1.5 text-2xl font-bold text-dd-ink">
                 Hva trenger du?
               </h2>
-              <p className="mb-6 text-sm text-[#101C1499]">
+              <p className="mb-6 text-sm text-[#231C1699]">
                 Velg ett eller flere områder du vil forbedre.
               </p>
               <div className="flex flex-wrap gap-2">
@@ -431,16 +431,16 @@ export default function BuildBagPage() {
               <div className="mb-5">
                 <BackBtn onClick={back} />
               </div>
-              <h2 className="mb-1.5 text-2xl font-extrabold text-[#101C14]">
+              <h2 className="mb-1.5 text-2xl font-bold text-dd-ink">
                 Noen siste preferanser?
               </h2>
-              <p className="mb-6 text-sm text-[#101C1499]">
+              <p className="mb-6 text-sm text-[#231C1699]">
                 Valgfritt — hjelper oss å gi bedre forslag.
               </p>
 
               {/* Budget */}
               <div className="mb-6">
-                <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Budsjett</p>
+                <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Budsjett</p>
                 <div className="flex flex-wrap gap-2">
                   {(
                     [
@@ -459,7 +459,7 @@ export default function BuildBagPage() {
 
               {/* Favorittmerke */}
               <div className="mb-6">
-                <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Favorittmerke</p>
+                <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Favorittmerke</p>
                 <div className="flex flex-wrap gap-2">
                   {(
                     [
@@ -481,7 +481,7 @@ export default function BuildBagPage() {
 
               {/* Antall disker */}
               <div className="mb-8">
-                <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#101C1499]">Antall disker</p>
+                <p className="mb-2.5 text-xs font-semibold uppercase tracking-wider text-[#231C1699]">Antall disker</p>
                 <div className="flex flex-wrap gap-2">
                   {(
                     [
@@ -506,12 +506,12 @@ export default function BuildBagPage() {
               </button>
 
               {buildError && (
-                <div className="mt-4 flex items-center justify-between gap-3 rounded-xl border border-[#E8704A]/30 bg-[#fdf4f1] px-4 py-3">
-                  <p className="text-sm text-[#E8704A]">{buildError}</p>
+                <div className="mt-4 flex items-center justify-between gap-3 rounded-xl border border-dd-flame/30 bg-[#fdf4f1] px-4 py-3">
+                  <p className="text-sm text-dd-flame">{buildError}</p>
                   <button
                     type="button"
                     onClick={handleBuild}
-                    className="shrink-0 text-sm font-medium text-[#E8704A] underline"
+                    className="shrink-0 text-sm font-medium text-dd-flame underline"
                   >
                     Prøv igjen
                   </button>

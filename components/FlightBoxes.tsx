@@ -32,14 +32,14 @@ export function FlightBoxes({
           key={label}
           className={
             size === "lg"
-              ? "flex flex-1 flex-col items-center gap-0.5 rounded-xl bg-[#F1EFE6] py-2"
-              : "flex-1 rounded-lg bg-[#F1EFE6] py-1.5 text-center"
+              ? "flex flex-1 flex-col items-center gap-0.5 rounded-xl bg-dd-dune py-2"
+              : "flex-1 rounded-lg bg-dd-dune py-1.5 text-center"
           }
         >
-          <div className={`font-extrabold text-[#101C14] ${size === "lg" ? "text-lg" : "text-sm"}`}>
+          <div className={`font-bold text-dd-ink ${size === "lg" ? "text-lg" : "text-sm"}`}>
             {value}
           </div>
-          <div className="text-[9px] font-semibold uppercase tracking-wider text-[#101C1488]">
+          <div className="text-[9px] font-semibold uppercase tracking-wider text-[#231C1688]">
             {label}
           </div>
         </div>

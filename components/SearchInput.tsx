@@ -16,7 +16,7 @@ function Highlighted({ text, start, length }: { text: string; start: number; len
   return (
     <Fragment>
       {text.slice(0, start)}
-      <mark className="rounded-[2px] bg-[#B8E04A]/60 text-inherit">{text.slice(start, start + length)}</mark>
+      <mark className="rounded-[2px] bg-dd-flame/60 text-inherit">{text.slice(start, start + length)}</mark>
       {text.slice(start + length)}
     </Fragment>
   );
@@ -201,11 +201,11 @@ export function SearchInput({
         className={
           variant === "soft"
             ? "flex h-[58px] items-center gap-3 rounded-[18px] bg-dd-paper pl-[18px] pr-2 text-dd-ink shadow-[0_12px_30px_rgba(80,40,10,0.18)] transition-shadow duration-150 focus-within:shadow-[0_0_0_3px_var(--color-dd-flame),0_12px_30px_rgba(80,40,10,0.18)]"
-            : "flex items-center gap-3 rounded-2xl border-2 border-[#101C14] bg-white px-5 py-4 shadow-[3px_3px_0_#101C14] transition-all duration-150 focus-within:-translate-x-0.5 focus-within:-translate-y-0.5 focus-within:shadow-[5px_5px_0_#101C14]"
+            : "flex items-center gap-3 rounded-3xl bg-white px-5 py-4 transition-all duration-150 focus-within:-translate-x-0.5 focus-within:-translate-y-0.5"
         }
       >
         <svg
-          className="shrink-0 text-[#101C1477]"
+          className="shrink-0 text-[#231C1677]"
           width="18" height="18" viewBox="0 0 24 24"
           fill="none" stroke="currentColor" strokeWidth="2" aria-hidden
         >
@@ -217,7 +217,7 @@ export function SearchInput({
         {hasActiveFilter && (
           <div className="flex shrink-0 items-center gap-1.5">
             {quickType && (
-              <span className="flex items-center gap-1 rounded-full bg-[#101C14] pl-2.5 pr-1.5 py-1 text-xs font-semibold text-[#FFFDF6]">
+              <span className="flex items-center gap-1 rounded-full bg-dd-ink pl-2.5 pr-1.5 py-1 text-xs font-semibold text-dd-paper">
                 {TYPE_CHIPS.find((t) => t.id === quickType)?.label ?? quickType}
                 <button type="button" onClick={() => setQuickType(null)} className="rounded-full p-0.5 hover:bg-white/20">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden><path d="M18 6 6 18M6 6l12 12" /></svg>
@@ -225,7 +225,7 @@ export function SearchInput({
               </span>
             )}
             {quickBrand && (
-              <span className="flex items-center gap-1 rounded-full bg-[#101C14] pl-2.5 pr-1.5 py-1 text-xs font-semibold text-[#FFFDF6]">
+              <span className="flex items-center gap-1 rounded-full bg-dd-ink pl-2.5 pr-1.5 py-1 text-xs font-semibold text-dd-paper">
                 {quickBrand}
                 <button type="button" onClick={() => setQuickBrand(null)} className="rounded-full p-0.5 hover:bg-white/20">
                   <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden><path d="M18 6 6 18M6 6l12 12" /></svg>
@@ -245,7 +245,7 @@ export function SearchInput({
           aria-label={placeholder}
           enterKeyHint="search"
           className={`min-w-0 flex-1 bg-transparent text-base outline-none ${
-            variant === "soft" ? "font-body text-dd-ink placeholder:text-dd-muted" : "text-[#101C14] placeholder:text-[#101C1477]"
+            variant === "soft" ? "font-body text-dd-ink placeholder:text-dd-muted" : "text-dd-ink placeholder:text-[#231C1677]"
           }`}
         />
         {(value || hasActiveFilter) && (
@@ -253,7 +253,7 @@ export function SearchInput({
             type="button"
             onClick={handleClear}
             aria-label="Tøm søk"
-            className="shrink-0 rounded-full p-1 text-[#101C1477] transition-colors hover:bg-[#F1EFE6] hover:text-[#101C14]"
+            className="shrink-0 rounded-full p-1 text-[#231C1677] transition-colors hover:bg-dd-dune hover:text-dd-ink"
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" aria-hidden>
               <path d="M18 6 6 18M6 6l12 12" />
@@ -276,7 +276,7 @@ export function SearchInput({
           className={
             variant === "soft"
               ? "absolute left-0 right-0 top-full z-50 mt-2 max-h-[50vh] overflow-y-auto rounded-[18px] bg-dd-paper text-dd-ink shadow-[0_16px_40px_rgba(35,28,22,0.28)]"
-              : "absolute left-0 right-0 top-full z-50 mt-2 max-h-[50vh] overflow-y-auto rounded-2xl border-2 border-[#101C14] bg-white shadow-[4px_4px_0_#101C14]"
+              : "absolute left-0 right-0 top-full z-50 mt-2 max-h-[50vh] overflow-y-auto rounded-3xl bg-white"
           }
         >
 
@@ -284,7 +284,7 @@ export function SearchInput({
           {showPanel && (
             <div className="px-4 py-4">
               {/* Category */}
-              <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-[#101C1477]">
+              <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-[#231C1677]">
                 Kategori
               </div>
               <div className="mb-4 flex flex-wrap gap-2">
@@ -293,7 +293,7 @@ export function SearchInput({
                     key={chip.id}
                     type="button"
                     onClick={() => setQuickType(chip.id)}
-                    className="dd-selectable rounded-full bg-[#F1EFE6] px-3.5 py-1.5 text-sm font-semibold text-[#101C14]"
+                    className="dd-selectable rounded-full bg-dd-dune px-3.5 py-1.5 text-sm font-semibold text-dd-ink"
                   >
                     {chip.label}
                   </button>
@@ -301,7 +301,7 @@ export function SearchInput({
               </div>
 
               {/* Brand */}
-              <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-[#101C1477]">
+              <div className="mb-1 text-[11px] font-semibold uppercase tracking-wider text-[#231C1677]">
                 Merke
               </div>
               <div className="flex flex-wrap gap-2">
@@ -310,7 +310,7 @@ export function SearchInput({
                     key={brand}
                     type="button"
                     onClick={() => setQuickBrand(brand)}
-                    className="dd-selectable rounded-full bg-[#F1EFE6] px-3.5 py-1.5 text-sm font-semibold text-[#101C14]"
+                    className="dd-selectable rounded-full bg-dd-dune px-3.5 py-1.5 text-sm font-semibold text-dd-ink"
                   >
                     {brand}
                   </button>
@@ -319,7 +319,7 @@ export function SearchInput({
                   <button
                     type="button"
                     onClick={() => setShowAllBrands(true)}
-                    className="rounded-full border-2 border-dashed border-[#101C1444] px-3.5 py-1.5 text-sm font-semibold text-[#101C1477] transition-colors hover:border-[#101C14] hover:text-[#101C14]"
+                    className="rounded-full border-2 border-dashed border-[#231C1644] px-3.5 py-1.5 text-sm font-semibold text-[#231C1677] transition-colors hover:border-dd-ink hover:text-dd-ink"
                   >
                     Alle merker →
                   </button>
@@ -332,7 +332,7 @@ export function SearchInput({
           {(showResults || (focused && hasActiveFilter && results.length > 0)) && (
             <>
               {hasActiveFilter && (
-                <div className="border-t-2 border-[#F1EFE6] px-4 py-2 text-[11px] font-semibold text-[#101C1477]">
+                <div className="border-t border-dd-dune px-4 py-2 text-[11px] font-semibold text-[#231C1677]">
                   {results.length} disk{results.length !== 1 ? "er" : ""} funnet
                   {quickType && ` · ${TYPE_CHIPS.find((t) => t.id === quickType)?.label}`}
                   {quickBrand && ` · ${quickBrand}`}
@@ -345,11 +345,11 @@ export function SearchInput({
                     key={d.id}
                     href={`/disc/${d.id}`}
                     onClick={handleSelect}
-                    className="flex cursor-pointer items-center justify-between border-b-2 border-[#F1EFE6] px-5 py-3 transition-colors last:border-0 hover:bg-[#F1EFE6]"
+                    className="flex cursor-pointer items-center justify-between border-b border-dd-dune px-5 py-3 transition-colors last:border-0 hover:bg-dd-dune"
                   >
                     <div className="flex min-w-0 items-center gap-3">
                       <div
-                        className="flex shrink-0 items-center justify-center rounded-lg bg-[#F1EFE6]"
+                        className="flex shrink-0 items-center justify-center rounded-lg bg-dd-dune"
                         style={{ width: 36, height: 36 }}
                       >
                         <DiscImage
@@ -361,14 +361,14 @@ export function SearchInput({
                         />
                       </div>
                       <div className="min-w-0">
-                        <span className="block truncate font-semibold text-[#101C14]">
+                        <span className="block truncate font-semibold text-dd-ink">
                           {matchedField === "name" ? (
                             <Highlighted text={d.name} start={matchStart} length={matchLength} />
                           ) : (
                             d.name
                           )}
                         </span>
-                        <span className="block truncate text-xs text-[#101C1499]">
+                        <span className="block truncate text-xs text-[#231C1699]">
                           {matchedField === "brand" ? (
                             <Highlighted text={d.brand} start={matchStart} length={matchLength} />
                           ) : (
@@ -389,11 +389,11 @@ export function SearchInput({
                       </div>
                     </div>
                     <div className="ml-3 flex shrink-0 items-center gap-3">
-                      <span className="hidden rounded-full bg-[#F1EFE6] px-2.5 py-1 text-xs font-semibold text-[#101C1499] sm:inline">
+                      <span className="hidden rounded-full bg-dd-dune px-2.5 py-1 text-xs font-semibold text-[#231C1699] sm:inline">
                         {TYPE_LABEL[d.type] ?? d.type}
                       </span>
                       {price != null && (
-                        <span className="text-sm font-extrabold text-[#101C14]">fra kr {price}</span>
+                        <span className="text-sm font-bold text-dd-ink">fra kr {price}</span>
                       )}
                     </div>
                   </Link>
@@ -404,18 +404,18 @@ export function SearchInput({
 
           {/* Empty state */}
           {showEmpty && (
-            <div className="px-5 py-4 text-sm text-[#101C1477]">
+            <div className="px-5 py-4 text-sm text-[#231C1677]">
               <div>Ingen resultater for &ldquo;{value}&rdquo;</div>
               {suggestions.length > 0 && (
-                <div className="mt-2 text-[#101C14]">
+                <div className="mt-2 text-dd-ink">
                   Mente du:{" "}
                   {suggestions.map((name, i) => (
                     <span key={name}>
-                      {i > 0 && <span className="text-[#101C1477]"> · </span>}
+                      {i > 0 && <span className="text-[#231C1677]"> · </span>}
                       <button
                         type="button"
                         onMouseDown={(e) => { e.preventDefault(); onChange(name); }}
-                        className="font-semibold underline decoration-dotted underline-offset-2 hover:text-[#2D6A4F]"
+                        className="font-semibold underline decoration-dotted underline-offset-2 hover:text-dd-drop"
                       >
                         {name}
                       </button>

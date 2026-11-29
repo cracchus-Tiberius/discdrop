@@ -27,20 +27,20 @@ export function PriceSparkline({ history }: { history: number[] }) {
   const last = points[points.length - 1];
 
   return (
-    <div className="rounded-xl bg-[#F1EFE6] px-[11px] pb-[7px] pt-[9px]">
+    <div className="rounded-xl bg-dd-dune px-[11px] pb-[7px] pt-[9px]">
       <svg viewBox={`0 0 ${VIEW_WIDTH} ${VIEW_HEIGHT}`} width="100%" height={36} preserveAspectRatio="none" aria-hidden>
         <polyline
           points={points.map((p) => `${p.x},${p.y}`).join(" ")}
           fill="none"
-          stroke="#101C14"
+          stroke="#231C16"
           strokeOpacity={0.4}
           strokeWidth={2.5}
           strokeLinejoin="round"
           strokeLinecap="round"
         />
-        <circle cx={last.x} cy={last.y} r={5} fill="#B8E04A" stroke="#101C14" strokeWidth={2} />
+        <circle cx={last.x} cy={last.y} r={5} fill="#F26A1B" stroke="#231C16" strokeWidth={2} />
       </svg>
-      <div className="flex justify-between text-[9px] font-semibold tracking-[0.08em] text-[#101C1488]">
+      <div className="flex justify-between text-[9px] font-semibold tracking-[0.08em] text-[#231C1688]">
         <span>7 DAGER SIDEN</span>
         <span>I DAG</span>
       </div>

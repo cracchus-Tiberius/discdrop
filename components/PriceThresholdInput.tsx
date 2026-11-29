@@ -31,18 +31,18 @@ const VARIANT_STYLES: Record<Variant, { wrap: string; input: string; unit: strin
   // Solid cream pill on a dark card — components/PriceAlertInline.tsx's own
   // existing treatment (matches its disc <select> next to it).
   light: {
-    wrap: "bg-[#FFFDF6]",
-    input: "text-[#101C14] placeholder:text-[#101C1477]",
-    unit: "text-[#101C1499]",
-    label: "text-[#FFFDF6]/70",
+    wrap: "bg-dd-paper",
+    input: "text-dd-ink placeholder:text-[#231C1677]",
+    unit: "text-[#231C1699]",
+    label: "text-dd-paper/70",
   },
   // Translucent white on a dark card — DiscDetailClient's PriceAlertSignup
   // treatment, matching its email input next to it.
   dark: {
-    wrap: "border border-white/10 bg-white/10 focus-within:border-[#B8E04A]/60",
-    input: "text-[#FFFDF6] placeholder:text-[#FFFDF6]/40",
-    unit: "text-[#FFFDF6]/60",
-    label: "text-[#FFFDF6]/70",
+    wrap: "border border-white/10 bg-white/10 focus-within:border-dd-flame/60",
+    input: "text-dd-paper placeholder:text-dd-paper/40",
+    unit: "text-dd-paper/60",
+    label: "text-dd-paper/70",
   },
 };
 
@@ -74,7 +74,7 @@ export function PriceThresholdInput({
       </label>
       <div
         className={`flex min-h-[44px] items-center gap-1.5 rounded-xl px-4 py-[11px] ${styles.wrap} ${
-          error ? "outline outline-2 outline-[#E8704A]" : ""
+          error ? "outline outline-2 outline-dd-flame" : ""
         }`}
       >
         <input
@@ -90,12 +90,12 @@ export function PriceThresholdInput({
           placeholder="f.eks. 180"
           aria-invalid={error != null}
           aria-describedby={error ? `${inputId}-error` : undefined}
-          className={`w-full min-w-0 flex-1 bg-transparent text-[15px] font-extrabold outline-none ${styles.input}`}
+          className={`w-full min-w-0 flex-1 bg-transparent text-[15px] font-bold outline-none ${styles.input}`}
         />
         <span className={`shrink-0 text-sm font-semibold ${styles.unit}`}>kr</span>
       </div>
       {error && (
-        <p id={`${inputId}-error`} className="mt-1 text-xs text-[#E8704A]">
+        <p id={`${inputId}-error`} className="mt-1 text-xs text-dd-flame">
           {error}
         </p>
       )}

@@ -75,9 +75,9 @@ export function PriceAlertInline({ discs }: { discs: AlertDiscOption[] }) {
 
   if (submitted) {
     return (
-      <div className="mt-5 flex items-center gap-4 rounded-2xl border-2 border-[#101C14] bg-[#101C14] px-5 py-4 shadow-[4px_4px_0_#B8E04A]">
+      <div className="mt-5 flex items-center gap-4 rounded-3xl bg-dd-ink px-5 py-4">
         <span className="dd-sticker shrink-0">Varsel er på ✓</span>
-        <p className="text-sm text-[#FFFDF6]/80">
+        <p className="text-sm text-dd-paper/80">
           {threshold
             ? `Vi sier fra når ${selected.name} er under ${threshold} kr.`
             : `Vi sier fra så snart ${selected.name} er tilgjengelig, uansett pris.`}
@@ -89,18 +89,18 @@ export function PriceAlertInline({ discs }: { discs: AlertDiscOption[] }) {
   return (
     <form
       onSubmit={handleSubmit}
-      className="mt-5 flex flex-col gap-4 rounded-2xl border-2 border-[#101C14] bg-[#101C14] px-5 py-4 text-[#FFFDF6] shadow-[4px_4px_0_#B8E04A] md:flex-row md:items-center md:gap-5"
+      className="mt-5 flex flex-col gap-4 rounded-3xl bg-dd-ink px-5 py-4 text-dd-paper md:flex-row md:items-center md:gap-5"
     >
       <div className="flex items-center gap-3.5">
-        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#1E3D2F]">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#B8E04A" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
+        <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-dd-ink">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F26A1B" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>
             <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
             <path d="M13.73 21a2 2 0 0 1-3.46 0" />
           </svg>
         </div>
         <div>
-          <p className="text-[17px] font-extrabold tracking-[-0.02em]">Varsle meg når</p>
-          <p className="text-xs text-[#FFFDF6]/50">Vi sender én e-post. Ingen nyhetsbrev, ingen konto.</p>
+          <p className="text-[17px] font-bold tracking-[-0.02em]">Varsle meg når</p>
+          <p className="text-xs text-dd-paper/50">Vi sender én e-post. Ingen nyhetsbrev, ingen konto.</p>
         </div>
       </div>
 
@@ -108,7 +108,7 @@ export function PriceAlertInline({ discs }: { discs: AlertDiscOption[] }) {
         <select
           value={discId}
           onChange={(e) => handleDiscChange(e.target.value)}
-          className="min-h-[44px] flex-1 rounded-xl bg-[#FFFDF6] px-3.5 py-[11px] text-[15px] font-bold text-[#101C14] outline-none sm:flex-none sm:min-w-[180px]"
+          className="min-h-[44px] flex-1 rounded-xl bg-dd-paper px-3.5 py-[11px] text-[15px] font-bold text-dd-ink outline-none sm:flex-none sm:min-w-[180px]"
         >
           {discs.map((d) => (
             <option key={d.discId} value={d.discId}>
@@ -118,7 +118,7 @@ export function PriceAlertInline({ discs }: { discs: AlertDiscOption[] }) {
         </select>
 
         <div className="flex items-center gap-2.5">
-          <span className="text-[15px] font-bold text-[#FFFDF6]/80">er under</span>
+          <span className="text-[15px] font-bold text-dd-paper/80">er under</span>
           {/* Label hidden visually (still present for screen readers) — the
               surrounding "Varsle meg når [disk] er under [___] kr" sentence
               already reads as its own label. */}
@@ -134,18 +134,18 @@ export function PriceAlertInline({ discs }: { discs: AlertDiscOption[] }) {
               placeholder="din@epost.no"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
-              className="min-h-[44px] flex-1 rounded-xl border border-white/10 bg-white/10 px-4 py-[11px] text-sm text-[#FFFDF6] placeholder:text-[#FFFDF6]/50 outline-none focus:border-[#B8E04A]/60"
+              className="min-h-[44px] flex-1 rounded-xl border border-white/10 bg-white/10 px-4 py-[11px] text-sm text-dd-paper placeholder:text-dd-paper/50 outline-none focus:border-dd-flame/60"
             />
-            <label className="flex shrink-0 cursor-pointer items-start gap-2 text-[11px] leading-snug text-[#FFFDF6]/60">
+            <label className="flex shrink-0 cursor-pointer items-start gap-2 text-[11px] leading-snug text-dd-paper/60">
               <input
                 type="checkbox"
                 required
                 checked={consent}
                 onChange={(e) => setConsent(e.target.checked)}
-                className="mt-0.5 h-3.5 w-3.5 shrink-0 accent-[#B8E04A]"
+                className="mt-0.5 h-3.5 w-3.5 shrink-0 accent-dd-flame"
               />
               <span>
-                Godtar <a href="/personvern" className="underline underline-offset-2 hover:text-[#B8E04A]">personvernserklæringen</a>
+                Godtar <a href="/personvern" className="underline underline-offset-2 hover:text-dd-flame">personvernserklæringen</a>
               </span>
             </label>
           </div>
@@ -156,7 +156,7 @@ export function PriceAlertInline({ discs }: { discs: AlertDiscOption[] }) {
         {loading ? "Lagrer…" : "Slå på"}
       </button>
 
-      {error && <p className="text-xs text-[#E8704A] sm:basis-full">{error}</p>}
+      {error && <p className="text-xs text-dd-flame sm:basis-full">{error}</p>}
     </form>
   );
 }

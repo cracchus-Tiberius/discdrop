@@ -88,8 +88,12 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
 ## Design System
 Redesign underway (2026-11-28): "Varm kvalitet med pikselkrydder". Mockups
 live in the Claude Design canvas "DiscDrop – ny visuell retning" (Runde 2).
-Shipped page by page, so below the header most pages still use the old look
-(Bricolage, #FFFDF6, lime #B8E04A) until their PR lands.
+Shipped page by page, but since 2026-11-29 no page keeps the old look: the
+old palette (lime #B8E04A, ink #101C14, cream #FFFDF6, hard offset "pop"
+shadows, black outlines) was swapped for the dd- tokens everywhere in one
+pass, and the old token names (accent, ink, surface, muted-bg) now point at
+the new colours. Pages not yet rebuilt keep their old LAYOUT in the new
+colours and fonts. Never reintroduce lime or a hard offset shadow.
 - The compass (Tobba, 2026-11-28): the visitor is someone looking for a
   disc. They want three answers, in this order: which disc, where is it
   cheapest (landed, with shipping), and when can I have it. Everything else
@@ -114,8 +118,9 @@ Shipped page by page, so below the header most pages still use the old look
   the `label-caps` utility; prices and tables use tabular-nums. No pixel
   typeface: Pixelify Sans (and Doto, Jersey 15, Handjet, Tiny5, DotGothic16,
   compared side by side) was dropped 2026-11-28 — Tobba: too hard to read.
-  They are preload: false until pages use them. Bricolage stays the site
-  font until the last page moves. Never switch to next/font/google: on
+  They are the site fonts on every page since 2026-11-29 (--font-sans and
+  --font-heading point at them) and preload; Bricolage is preload: false and
+  referenced by nothing. Never switch to next/font/google: on
   2026-11-13 its build-time fetch from Google failed and took the daily
   build down with it.
 - Logo "Spor": a disc with a three-pixel trail, components/brand/SporLogo.tsx,
@@ -200,7 +205,9 @@ Shipped page by page, so below the header most pages still use the old look
   through today's scraped URLs, never by title, so gift cards and towels drop
   out on their own. Equal weight per store, on at least 2 stores' lists;
   fewer than 8 stores answering keeps yesterday's file. Platform bestseller
-  orders count lifetime sales, so `prevRank` is what shows movement. Why it
+  orders count lifetime sales, so `prevRank` is what shows movement. We get
+  the ORDER, never sales numbers, so copy must not claim more: "de mest
+  solgte hos N butikker", not "mest solgt akkurat nå". Why it
   exists: DiscDrop's own traffic is too thin to say what Norwegians buy.
 - top-sellers.json — the older "Populære disker" source, now the fallback. Refreshed every
   ~14 days by scripts/scrape-top-sellers.js (.github/workflows/refresh-top-sellers.yml,
