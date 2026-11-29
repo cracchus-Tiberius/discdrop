@@ -1,6 +1,6 @@
 # Cuts disc photos out of their white backgrounds (scripts/build-disc-cutouts.js)
-# and commits the cutouts, data/disc-cutouts.json and the review sheets back to
-# the branch it ran on. Runs on a PR that changes the script, or by hand
+# and commits the cutouts and data/disc-cutouts.json back to the branch it ran
+# on; the review sheets and report are uploaded as the run's artifact. Runs on a PR that changes the script, or by hand
 # (workflow_dispatch; tick "all" to redo every disc, otherwise only discs that
 # have no cutout yet). Runs on a GitHub runner because the stores' image hosts
 # are not reachable from every network.
@@ -40,11 +40,17 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq imagemagick fonts-dejavu-core
         timeout-minutes: 6
       - run: node scripts/build-disc-cutouts.js ${{ inputs.all && '--all' || '' }}
+      # The review sheets and report are for looking at, not for the repo.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: disc-cutouts-review
+          path: design-review/disc-cutouts/
+          if-no-files-found: ignore
       - name: Commit the cutouts to this branch
         run: |
           git config user.name "DiscDrop Bot"
           git config user.email "bot@discdrop.net"
-          git add public/images/discs-cut data/disc-cutouts.json design-review/
+          git add public/images/discs-cut data/disc-cutouts.json
           git diff --staged --quiet || git commit -m "chore(images): disc cutouts"
           git pull --rebase --autostash
           git push
