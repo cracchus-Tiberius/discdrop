@@ -259,13 +259,44 @@
       "plastic": "R-Pro",
       "edition": null,
       "firstSeenMs": 1795426149147,
-      "price": 229,
+      "price": 238,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 229,
+          "price": 238,
           "url": "https://frisbeebutikken.no/products/r-pro-proto-glow-sync"
+        }
+      ]
+    },
+    {
+      "discId": "westside-harp",
+      "name": "Harp",
+      "brand": "Westside Discs",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Elasto",
+      "edition": null,
+      "firstSeenMs": 1795425756756,
+      "price": 274,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 284,
+          "url": "https://wearediscgolf.no/produkt/elasto-moonshine-harp/"
+        },
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 288,
+          "url": "https://frisbeebutikken.no/products/elasto-moonshine-harp"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 274,
+          "url": "https://www.krokholdgs.no/products/elasto-moonshine-glow-harp"
         }
       ]
     },
@@ -329,6 +360,25 @@
           "storeName": "Starframe",
           "price": 329,
           "url": "https://www.starframe.no/products/clear-moonshine-peak"
+        }
+      ]
+    },
+    {
+      "discId": "kastaplast-reko",
+      "name": "Reko",
+      "brand": "Kastaplast",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "K3 Glow",
+      "edition": null,
+      "firstSeenMs": 1795684965182,
+      "price": 249,
+      "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/k3-glow-reko-moomin-reko-fans"
         }
       ]
     },
@@ -474,12 +524,12 @@
       "plastic": "Z",
       "edition": "Anthony Barela",
       "firstSeenMs": 1795581655001,
-      "price": 255,
+      "price": 278,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 255,
+          "price": 278,
           "url": "https://frisbeebutikken.no/products/z-cigarra-anthony-barela"
         }
       ]
@@ -493,12 +543,12 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1795581655001,
-      "price": 273,
+      "price": 298,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 273,
+          "price": 298,
           "url": "https://frisbeebutikken.no/products/eclipse-servo"
         }
       ]
@@ -512,12 +562,12 @@
       "plastic": "K1 Glow",
       "edition": null,
       "firstSeenMs": 1795581655001,
-      "price": 264,
+      "price": 288,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 264,
+          "price": 288,
           "url": "https://frisbeebutikken.no/products/k1-glow-falk"
         }
       ]
@@ -550,12 +600,12 @@
       "plastic": "Champion",
       "edition": null,
       "firstSeenMs": 1795581655001,
-      "price": 255,
+      "price": 278,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 255,
+          "price": 278,
           "url": "https://frisbeebutikken.no/products/champion-proto-glow-tern"
         }
       ]
@@ -694,12 +744,12 @@
       "plastic": "Opto",
       "edition": null,
       "firstSeenMs": 1795426149147,
-      "price": 273,
+      "price": 298,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 273,
+          "price": 298,
           "url": "https://frisbeebutikken.no/products/opto-moonshine-explorer"
         }
       ]
@@ -713,12 +763,12 @@
       "plastic": "DX",
       "edition": null,
       "firstSeenMs": 1795426149147,
-      "price": 210,
+      "price": 218,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 210,
+          "price": 218,
           "url": "https://frisbeebutikken.no/products/dx-proto-glow-dragon"
         }
       ]
@@ -732,12 +782,12 @@
       "plastic": "Grand",
       "edition": null,
       "firstSeenMs": 1795426149147,
-      "price": 291,
+      "price": 318,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 291,
+          "price": 318,
           "url": "https://frisbeebutikken.no/products/grand-sweep"
         }
       ]
@@ -762,6 +812,6 @@
       ]
     }
   ],
-  "frozen": false,
-  "generated": "2026-11-29T20:02:22.972Z"
+  "frozen": true,
+  "generated": "2026-11-30T04:54:43.305Z"
 }
