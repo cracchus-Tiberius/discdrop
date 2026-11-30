@@ -5,6 +5,7 @@
 import { useState } from "react";
 import { type RichStoreEntry } from "@/lib/disc-utils";
 import { PriceThresholdInput, validatePriceThreshold } from "@/components/PriceThresholdInput";
+import { ARMS, flightFor, type Arm, type FlightNumbers } from "@/lib/flight-path";
 
 /**
  * One row per store, preferring an in-stock listing and then the cheaper one.
@@ -26,50 +27,40 @@ export function dedupeByStore(entries: RichStoreEntry[]): RichStoreEntry[] {
   return [...byStore.values()];
 }
 
-type FlightNumbers = { speed: number; glide: number; turn: number; fade: number };
-
 // ── Flight Path SVG (inline, no section wrapper) ─────────────────────────────
+// The physics is lib/flight-path.ts; this only draws it. Each arm's path is a
+// cubic: straight off the tee, out to its widest turn at ~65 % of the flight,
+// then the fade back across to where it lands.
 
 export function FlightPathSVG({ flight }: { flight: FlightNumbers }) {
   const [isForehand, setIsForehand] = useState(false);
 
-  const W = 340, H = 440;
-  const padL = 52, padR = 12, padT = 28, padB = 20;
+  const W = 340, H = 400;
+  const padL = 40, padR = 12, padT = 14, padB = 20;
   const chartW = W - padL - padR;
-  const chartH = 300;
+  const chartH = 310;
   const cx = padL + chartW / 2;
   const baseY = padT + chartH;
-  const scale = 2.0;
+  const scale = chartH / 150; // 150 m fills the chart
   const dir = isForehand ? -1 : 1;
 
-  const baseM = 25 + flight.speed * 6 + flight.glide * 8;
-
-  const arms = [
-    { id: "slow",   label: "Sakte",   sub: "< 60 km/h",  color: "#4FD1A8", distF: 0.78, turnF: 0.15, fadeF: 0.75 },
-    { id: "medium", label: "Medium",  sub: "60–80 km/h", color: "#E8A838", distF: 0.92, turnF: 0.60, fadeF: 0.90 },
-    { id: "fast",   label: "Rask",    sub: "80+ km/h",   color: "#F26A1B", distF: 1.00, turnF: 1.00, fadeF: 1.00 },
-  ] as const;
-
-  function calcCurve(arm: (typeof arms)[number]) {
-    const distM = Math.min(baseM * arm.distF, 150);
-    const turnM  = dir * (-flight.turn * 7 * arm.turnF);
-    const fadeM  = dir * (-flight.fade * 5 * arm.fadeF);
-    const endLat = turnM + fadeM;
-    const peakTurn = turnM * 1.5;
-    const p0x = cx, p0y = baseY;
-    const p1x = cx, p1y = baseY - distM * scale * 0.35;
-    const p2x = cx + peakTurn * scale, p2y = baseY - distM * scale * 0.65;
-    const p3x = cx + endLat * scale,   p3y = baseY - distM * scale;
-    return { d: `M ${p0x} ${p0y} C ${p1x} ${p1y} ${p2x} ${p2y} ${p3x} ${p3y}`, endX: p3x, endY: p3y };
+  function curve(arm: Arm) {
+    const { distM, turnM, fadeM } = flightFor(flight, arm);
+    const t = dir * turnM;
+    const end = dir * (turnM + fadeM);
+    const p1y = baseY - distM * scale * 0.35;
+    const p2x = cx + t * 1.5 * scale, p2y = baseY - distM * scale * 0.65;
+    const p3x = cx + end * scale, p3y = baseY - distM * scale;
+    return { d: `M ${cx} ${baseY} C ${cx} ${p1y} ${p2x} ${p2y} ${p3x} ${p3y}`, endX: p3x, endY: p3y };
   }
 
   const yTicks = [50, 100, 150];
   const xTicks = [-60, -40, -20, 0, 20, 40, 60];
-  const legendY = baseY + padB + 22;
+  const legendY = baseY + padB + 14;
   const legendItemW = chartW / 3;
 
   // Corner labels flip with throw direction
-  const leftLabel  = isForehand ? "← Turn" : "← Fade";
+  const leftLabel = isForehand ? "← Turn" : "← Fade";
   const rightLabel = isForehand ? "Fade →" : "Turn →";
 
   return (
@@ -79,70 +70,76 @@ export function FlightPathSVG({ flight }: { flight: FlightNumbers }) {
         <button
           type="button"
           onClick={() => setIsForehand(false)}
-          className={`rounded-full px-3 py-1 transition-colors ${!isForehand ? "bg-dd-ink text-dd-flame" : "text-[#231C1699] hover:text-dd-ink"}`}
+          aria-pressed={!isForehand}
+          className={`rounded-full px-3 py-1 transition-colors ${!isForehand ? "bg-dd-ink text-dd-paper" : "text-dd-muted hover:text-dd-ink"}`}
         >
-          BH
+          Backhand
         </button>
         <button
           type="button"
           onClick={() => setIsForehand(true)}
-          className={`rounded-full px-3 py-1 transition-colors ${isForehand ? "bg-dd-ink text-dd-flame" : "text-[#231C1699] hover:text-dd-ink"}`}
+          aria-pressed={isForehand}
+          className={`rounded-full px-3 py-1 transition-colors ${isForehand ? "bg-dd-ink text-dd-paper" : "text-dd-muted hover:text-dd-ink"}`}
         >
-          FH
+          Forehand
         </button>
       </div>
 
-      <svg viewBox={`0 0 ${W} ${H}`} style={{ maxWidth: 340, width: "100%" }} aria-label="Disc flight path chart">
-        <rect width={W} height={H} fill="#FFFAF3" rx="12" stroke="#231C16" strokeWidth="2" />
-        <rect x={padL} y={padT} width={chartW} height={chartH} fill="white" rx="6" stroke="#231C16" strokeWidth="1.5" />
+      <svg
+        viewBox={`0 0 ${W} ${H}`}
+        style={{ maxWidth: 340, width: "100%", fontFamily: "inherit" }}
+        role="img"
+        aria-label={`Flybane for høyrehendt ${isForehand ? "forehand" : "backhand"} med sakte, medium og rask arm`}
+      >
+        <rect x={padL} y={padT} width={chartW} height={chartH} fill="#F6EDE2" rx="10" />
         {yTicks.map((m) => {
           const y = baseY - m * scale;
           return (
             <g key={`y-${m}`}>
-              <line x1={padL} y1={y} x2={padL + chartW} y2={y} stroke="#231C16" strokeWidth="0.5" strokeOpacity="0.15" />
-              <text x={padL - 5} y={y + 4} textAnchor="end" fontSize="9" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.6">{m}m</text>
+              <line x1={padL} y1={y} x2={padL + chartW} y2={y} stroke="#D9C7B2" strokeWidth="0.75" />
+              <text x={padL - 6} y={y + 4} textAnchor="end" fontSize="10" fill="#6E625A">{m} m</text>
             </g>
           );
         })}
-        <text x={padL - 5} y={baseY + 4} textAnchor="end" fontSize="9" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.6">0m</text>
         {xTicks.map((m) => {
           const x = cx + m * scale;
           const isCenter = m === 0;
           return (
-            <g key={`x-${m}`}>
-              <line x1={x} y1={padT} x2={x} y2={baseY} stroke="#231C16"
-                strokeWidth={isCenter ? 1.0 : 0.5} strokeOpacity={isCenter ? 0.3 : 0.1}
-                strokeDasharray={isCenter ? undefined : "3 3"} />
-            </g>
+            <line
+              key={`x-${m}`}
+              x1={x} y1={padT} x2={x} y2={baseY}
+              stroke="#D9C7B2"
+              strokeWidth={isCenter ? 1.25 : 0.75}
+              strokeDasharray={isCenter ? undefined : "3 4"}
+            />
           );
         })}
-        <text x={padL + 5} y={padT + 15} fontSize="8" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.5">{leftLabel}</text>
-        <text x={padL + chartW - 5} y={padT + 15} fontSize="8" fill="#231C16" fontFamily="system-ui,sans-serif" opacity="0.5" textAnchor="end">{rightLabel}</text>
-        {arms.map((arm) => {
-          const { d, endX, endY } = calcCurve(arm);
+        <text x={padL + 8} y={padT + 16} fontSize="10" fill="#6E625A">{leftLabel}</text>
+        <text x={padL + chartW - 8} y={padT + 16} fontSize="10" fill="#6E625A" textAnchor="end">{rightLabel}</text>
+        {ARMS.map((arm) => {
+          const { d, endX, endY } = curve(arm);
           return (
             <g key={arm.id}>
-              <path d={d} fill="none" stroke={arm.color} strokeWidth="2.5" strokeLinecap="round" />
-              <circle cx={endX} cy={endY} r="3.5" fill={arm.color} />
+              <path d={d} fill="none" stroke={arm.color} strokeWidth="3" strokeLinecap="round" />
+              <circle cx={endX} cy={endY} r="4" fill={arm.color} />
             </g>
           );
         })}
-        <circle cx={cx} cy={baseY} r="5" fill="#231C16" opacity="0.15" />
-        <circle cx={cx} cy={baseY} r="3" fill="#231C16" />
-        <circle cx={cx} cy={baseY} r="1.5" fill="#FFFAF3" />
-        {arms.map((arm, i) => {
-          const lx = padL + i * legendItemW + 6;
-          const ly = legendY;
+        <circle cx={cx} cy={baseY} r="4" fill="#231C16" />
+        {ARMS.map((arm, i) => {
+          const lx = padL + i * legendItemW + 4;
           return (
             <g key={`legend-${arm.id}`}>
-              <line x1={lx} y1={ly + 5} x2={lx + 18} y2={ly + 5} stroke={arm.color} strokeWidth="2.5" strokeLinecap="round" />
-              <circle cx={lx + 18} cy={ly + 5} r="3" fill={arm.color} />
-              <text x={lx + 25} y={ly + 9} fontSize="9" fill="#231C16" fontFamily="system-ui,sans-serif" fontWeight="700">{arm.label}</text>
-              <text x={lx + 25} y={ly + 21} fontSize="8" fill="#231C1699" fontFamily="system-ui,sans-serif">{arm.sub}</text>
+              <line x1={lx} y1={legendY + 5} x2={lx + 16} y2={legendY + 5} stroke={arm.color} strokeWidth="3" strokeLinecap="round" />
+              <text x={lx + 22} y={legendY + 9} fontSize="11" fill="#231C16" fontWeight="700">{arm.label}</text>
+              <text x={lx + 22} y={legendY + 23} fontSize="10" fill="#6E625A">{arm.sub}</text>
             </g>
           );
         })}
       </svg>
+      <p className="text-center text-xs text-dd-muted">
+        Høyrehendt kast. Med en sakte arm flyr raske disker kortere og faller tidligere av {isForehand ? "til høyre" : "til venstre"}.
+      </p>
     </div>
   );
 }
