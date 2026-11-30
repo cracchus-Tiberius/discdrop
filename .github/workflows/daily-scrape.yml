@@ -73,6 +73,11 @@ jobs:
     # the newer image — and do that upgrade on its own, since DiscShopen
     # scrapes through Playwright and a new Chromium is a change worth testing.
     runs-on: ubuntu-24.04
+    # Shared with deploy.yml, so a merge's deploy and the daily one never run
+    # wrangler at the same time; the later one waits for the other to finish.
+    concurrency:
+      group: deploy-discdrop
+      cancel-in-progress: false
     # No job-level timeout means GitHub's default of 360 minutes (6 hours) —
     # confirmed in production 2026-08-19: "Install Playwright browsers" hung
     # silently twice in one morning (no error, no log output, just stuck) with
