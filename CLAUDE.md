@@ -511,7 +511,13 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   Route Handlers under app/api/ never ship. All server-side endpoints are Cloudflare
   Pages Functions under functions/api/, using env.* bindings, not process.env.
 - functions/api/bag/generate.js — AI bag builder, calls Anthropic API directly via fetch
-  (not the SDK, for Workers-runtime compatibility). Model: claude-sonnet-5.
+  (not the SDK, for Workers-runtime compatibility). Model: claude-haiku-5-5
+  (since 2026-11-30, ~20x cheaper than Sonnet 5; the model only picks discs
+  and writes a line each — catalogue match, flight numbers, landed price and
+  link all come from our own data). Its getScrapedPrice() is a copy of the
+  site's and must apply the same rules: price bounds, landed shipping, and
+  the 7-day freshness rule from lib/price-freshness.ts (missing until
+  2026-11-30, when it priced 72 discs from September Discsport entries).
   Key: env.ANTHROPIC_API_KEY (set as a Cloudflare Pages environment variable/secret).
 - functions/api/alerts/ — price/back-in-stock alerts, reads/writes the `DB` D1 binding.
 - scripts/check-alerts.js reports three numbers (matched / delivered / failed)

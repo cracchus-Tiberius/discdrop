@@ -235,7 +235,9 @@ function FlightCoverageChart({ discs }: { discs: GeneratedDisc[] }) {
   const chartW = W - padL - padR;
   const chartH = H - padT - padB;
 
-  const xMin = -3, xMax = 7;
+  // Stability = turn + fade: negative is understable, positive overstable.
+  // The catalogue spans -4 (Sidewinder-type) to +6, so the axis does too.
+  const xMin = -5, xMax = 7;
   const yMin = 0, yMax = 14;
 
   function xPos(stability: number) {
@@ -245,16 +247,31 @@ function FlightCoverageChart({ discs }: { discs: GeneratedDisc[] }) {
     return padT + chartH - ((speed - yMin) / (yMax - yMin)) * chartH;
   }
 
-  const xTicks = [-2, 0, 2, 4, 6];
+  const xTicks = [-4, -2, 0, 2, 4, 6];
   const yTicks = [2, 4, 6, 8, 10, 12, 14];
 
+  // turn + fade, not fade - turn: a turn of -3 makes a disc understable, and
+  // subtracting it put the Sidewinder (9/5/-3/1, stability -2) at +4, among
+  // the overstable drivers (Tobba, 2026-11-30).
+  const stabilityOf = (d: GeneratedDisc) => d.flight.turn + d.flight.fade;
   const plotted = discs.map((d) => ({
     disc: d,
-    stability: d.flight.fade - d.flight.turn,
-    x: xPos(d.flight.fade - d.flight.turn),
+    stability: stabilityOf(d),
+    x: xPos(Math.min(xMax - 0.5, Math.max(xMin + 0.5, stabilityOf(d)))),
     y: yPos(d.flight.speed),
     color: CATEGORY_COLORS[d.category],
   }));
+
+  // Discs with the same speed and stability (Buzzz and Mako3 are both 5 / 0)
+  // landed on the same spot and the later one hid the earlier. Fan them out
+  // sideways by a dot's width, alternating right and left, so each shows.
+  const seen: Record<string, number> = {};
+  for (const p of plotted) {
+    const key = `${p.stability}|${p.disc.flight.speed}`;
+    const n = seen[key] ?? 0;
+    seen[key] = n + 1;
+    if (n > 0) p.x += (n % 2 === 1 ? 1 : -1) * Math.ceil(n / 2) * 19;
+  }
 
   return (
     <section className="w-full bg-dd-sand px-4 py-10 sm:px-8">

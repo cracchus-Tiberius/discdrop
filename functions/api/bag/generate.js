@@ -24,12 +24,33 @@ function entryLandedNOK(entry, meta) {
   return entry.price + (meta.shipping ?? 0);
 }
 
+// Mirrors lib/price-freshness.ts — keep both in sync. Entries not scraped in
+// the 7 days before the snapshot's own lastUpdated are not shown anywhere on
+// the site; this endpoint used to skip that rule and on 2026-11-30 priced 72
+// discs from Discsport entries last scraped in September (the store blocks
+// GitHub's runners). A missing or unparseable lastScraped is kept: unknown is
+// not old.
+const MAX_PRICE_AGE_DAYS = 7;
+const DAY_MS = 86_400_000;
+const REFERENCE_MS = new Date(scrapedPrices.lastUpdated).getTime();
+
+function isEntryCurrent(entry) {
+  if (!entry.lastScraped || Number.isNaN(REFERENCE_MS)) return true;
+  const scrapedMs = new Date(entry.lastScraped).getTime();
+  if (Number.isNaN(scrapedMs)) return true;
+  return REFERENCE_MS - scrapedMs <= MAX_PRICE_AGE_DAYS * DAY_MS;
+}
+
 function getScrapedPrice(discId) {
   const scraped = scrapedPrices.prices[discId];
   if (!scraped || scraped.length === 0) return null;
   const storeMeta = scrapedPrices.stores;
   const inStock = scraped.filter(
-    (s) => s.inStock && s.price >= MIN_VALID_PRICE_NOK && s.price <= MAX_VALID_PRICE_NOK
+    (s) =>
+      s.inStock &&
+      s.price >= MIN_VALID_PRICE_NOK &&
+      s.price <= MAX_VALID_PRICE_NOK &&
+      isEntryCurrent(s)
   );
   if (inStock.length === 0) return null;
   return Math.min(...inStock.map((s) => entryLandedNOK(s, storeMeta[s.store])));
