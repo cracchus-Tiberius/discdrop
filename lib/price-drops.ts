@@ -115,6 +115,11 @@ export function getPriceDropRows(period: PriceChangePeriod): PriceDropRow[] {
   return period === "day" ? rowsForBuckets(["today"]) : rowsForBuckets(["today", "yesterday", "earlier-this-week"]);
 }
 
+/** Last calendar week's drops — the ticker's fallback early in a week. */
+export function getLastWeekDropRows(): PriceDropRow[] {
+  return rowsForBuckets(["last-week"]);
+}
+
 // Same greedy max-per-brand pattern as buildHotDropRows()/buildLatestDropRows()
 // in app/disc-drop-home.tsx. A display-selection concern for the homepage's
 // 6-card grid — the ranked /prisfall list uses the full uncapped rows instead.
