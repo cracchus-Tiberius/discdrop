@@ -169,6 +169,14 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   plastic. A chip's number is the cheapest LANDED price for that plastic,
   never a count — "K3 fra 150 kr · 3" was read as nonsense and the count
   went.
+- Flight chart on the disc page ("Slik flyr den"): the physics is
+  lib/flight-path.ts, the drawing FlightPathSVG. Arm speed is weighed against
+  the disc's speed — slow/medium/fast arms power discs up to speed 6/9/13 and
+  throw at most 55/90/150 m — so an underpowered disc flies shorter, turns
+  less and fades harder, and only a fast arm overpowers a putter into turning.
+  Before 2026-11-30 every disc got the same three factors: a slow arm threw a
+  Destroyer 107 m and faded it less than a fast arm did. Right-hand frame:
+  negative turn drifts right on backhand, fade hooks left; forehand mirrors.
 - Names: "Hot Drops" and "Siste drops" are gone — users couldn't tell them
   apart. Special editions become a badge instead.
 
