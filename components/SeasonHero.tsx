@@ -131,23 +131,26 @@ export function SeasonHero({ season }: { season: Season }) {
 
       <SiteHeader overPhoto />
 
-      {/* Left edge = the logo glyph's (header px-8 + pill padding 14px), so
-          text, search and logo share one line on wide screens. */}
       {/* On a phone the text stacks at the bottom, over the search: the crop
           puts the disc right where a top-aligned headline would be. */}
       {/* z-20, not z-10: the search's suggestion list opens downward over
           the price ticker below the hero, whose "Prisfall" label is z-10 and
           comes later in the page, so at an equal z it painted over the list.
           Still under the header (z-30). */}
-      <div className="relative z-20 flex h-full flex-col justify-end px-4 pb-5 pt-[84px] md:justify-center md:pb-10 md:pl-[46px] md:pr-8 md:pt-24">
-        <div className={`flex flex-col gap-2 md:max-w-[min(46%,820px)] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
-          <h1 className="font-display max-w-[250px] text-[46px] font-bold leading-[0.95] tracking-[-0.045em] md:max-w-none md:text-[clamp(56px,5.4vw,112px)] md:leading-[0.92] md:tracking-[-0.05em]">
+      {/* Same centred column as the header and the sections below
+          (max-w-6xl, px-10), so on a wide screen the headline and search
+          line up with "Populære disker" instead of hugging the left edge
+          (Tobba, 2026-11-30). */}
+      <div className="relative z-20 flex h-full flex-col justify-end px-4 pb-5 pt-[84px] md:justify-center md:px-10 md:pb-10 md:pt-24">
+        <div className="mx-auto w-full max-w-6xl">
+        <div className={`flex flex-col gap-2 md:max-w-[min(60%,820px)] md:gap-3.5 ${onDarkSky ? "hero-text-on-dark" : "hero-text-on-light"}`}>
+          <h1 className="font-display max-w-[250px] text-[46px] font-bold leading-[0.95] tracking-[-0.045em] md:max-w-none md:text-[clamp(56px,5.4vw,96px)] md:leading-[0.92] md:tracking-[-0.05em]">
             <span className="block">Riktig disk.</span>
             <span className="block">Riktig pris.</span>
           </h1>
         </div>
 
-        <div className="mt-4 flex flex-col gap-2.5 md:mt-8 md:w-[clamp(480px,40vw,700px)]">
+        <div className="mt-4 flex flex-col gap-2.5 md:mt-8 md:w-[min(100%,clamp(480px,40vw,620px))]">
           <SearchInput
             value={query}
             onChange={setQuery}
@@ -167,6 +170,7 @@ export function SeasonHero({ season }: { season: Season }) {
               </Link>
             ))}
           </div>
+        </div>
         </div>
       </div>
     </section>

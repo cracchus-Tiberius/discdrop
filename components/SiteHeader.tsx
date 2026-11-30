@@ -68,10 +68,13 @@ export function SiteHeader({ overPhoto = false, bottomNav = true }: { overPhoto?
         aria-label="Hovedmeny"
         className={
           overPhoto
-            ? "absolute inset-x-0 top-0 z-30 flex items-center justify-between px-4 pt-3 md:px-8 md:pt-5"
-            : "sticky top-0 z-50 flex w-full items-center justify-between border-b border-dd-line bg-dd-sand/90 px-4 py-2.5 backdrop-blur-md md:px-8"
+            ? "absolute inset-x-0 top-0 z-30 px-4 pt-3 md:px-10 md:pt-5"
+            : "sticky top-0 z-50 w-full border-b border-dd-line bg-dd-sand/90 px-4 py-2.5 backdrop-blur-md md:px-10"
         }
       >
+        {/* The page's centred column (max-w-6xl), so logo and menu line up
+            with the content under them on a wide screen. */}
+        <div className="mx-auto flex w-full max-w-6xl items-center justify-between">
         <Link
           href="/"
           aria-label="DiscDrop – til forsiden"
@@ -107,6 +110,7 @@ export function SiteHeader({ overPhoto = false, bottomNav = true }: { overPhoto?
         >
           <MenuIcon />
         </button>
+        </div>
       </nav>
 
       {menuOpen && (

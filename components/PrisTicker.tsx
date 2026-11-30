@@ -1,12 +1,23 @@
 import Link from "next/link";
-import { capPerBrand, getPriceDropRows, hasPriceDropsData, type PriceDropRow } from "@/lib/price-drops";
+import { capPerBrand, getLastWeekDropRows, getPriceDropRows, hasPriceDropsData, type PriceDropRow } from "@/lib/price-drops";
 
 const MAX_ITEMS = 12;
+/** Below this many drops this week, last week's fill the band. */
+const MIN_ITEMS = 6;
 
+/**
+ * This week's biggest drops; early in the week, topped up with last week's.
+ * "This week" is the calendar week, so on a Monday morning every drop sits in
+ * last-week and the band used to vanish entirely (seen 2026-11-30: 102 drops,
+ * all last-week, no ticker).
+ */
 export function tickerRows(): PriceDropRow[] {
-  return capPerBrand(getPriceDropRows("week"))
-    .sort((a, b) => a.pct - b.pct)
-    .slice(0, MAX_ITEMS);
+  const byCut = (a: PriceDropRow, b: PriceDropRow) => a.pct - b.pct;
+  const thisWeek = capPerBrand(getPriceDropRows("week")).sort(byCut);
+  if (thisWeek.length >= MIN_ITEMS) return thisWeek.slice(0, MAX_ITEMS);
+  const seen = new Set(thisWeek.map((r) => r.discId));
+  const lastWeek = capPerBrand(getLastWeekDropRows().filter((r) => !seen.has(r.discId))).sort(byCut);
+  return [...thisWeek, ...lastWeek].slice(0, MAX_ITEMS);
 }
 
 function Item({ row, hidden }: { row: PriceDropRow; hidden?: boolean }) {
