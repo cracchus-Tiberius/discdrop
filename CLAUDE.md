@@ -561,5 +561,11 @@ delete this section.
 
 ## Deploy
 npx wrangler pages deploy out --project-name=discdrop --commit-dirty=true
-Automated via GitHub Actions after each daily scrape.
-Manual deploy still works for hotfixes.
+Automated two ways, both GitHub Actions: .github/workflows/deploy.yml builds
+and deploys main on every merge (~3 min, no scraping; since 2026-11-30, before
+that a front-end change waited ~25 min behind a full scrape), and
+daily-scrape.yml deploys after committing fresh prices. They share the
+`deploy-discdrop` concurrency group so wrangler never runs twice at once, and
+deploy.yml checks out main at job start, so a queued run ships the newest
+main. A merge to main therefore goes live on its own: merging IS deploying.
+deploy.yml can also be run by hand (workflow_dispatch) for a hotfix.
