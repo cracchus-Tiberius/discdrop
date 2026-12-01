@@ -9,6 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { PLASTIC_TYPES, PLAYER_NAMES, EDITION_KEYWORDS, parseProductName, isUsedDisc, isMiniDisc, isNonDiscProduct } = require('./plastic-types.js');
 const { discs: SOURCE_DISCS } = require('../data/discs.js');
+const BRAND_CHECKED_MOLDS = require('../data/brand-checked-molds.json');
 const { SHIPPING_RATES } = require('../data/shipping-rates.js');
 const { loadLedger, saveLedger, earliest, resolveFirstSeen, recordSeen, pruneLedger } = require('./lib/first-seen-ledger.js');
 
@@ -421,6 +422,9 @@ function matchDiscCandidate(rawProductName) {
       const REQUIRES_BRAND_CHECK = new Set([
         'berserker', 'phenom', 'viking', 'motion', 'flow', 'dragon', 'function', 'crush', 'astronaut', 'shield',
         'ozone', 'canyon', 'dune', 'intent', 'cavalry', 'persona', 'mellow', 'snoopy', 'butter', 'birdie',
+        // Word-named molds the catalogue scout (scripts/catalog-scout.js) has
+        // added since, as approved in its report PRs.
+        ...BRAND_CHECKED_MOLDS,
       ]);
       if (discName.length <= 3 || REQUIRES_BRAND_CHECK.has(discName)) {
         const brandNorm = norm(disc.brand);

@@ -1,0 +1,138 @@
+name: Katalog-speider
+
+# After each daily scrape: find molds the stores sell that data/discs.js does
+# not know, research them (scripts/catalog-scout.js), and open the result as a
+# pull request whose description is the report. Tobba reads it in the GitHub
+# app and taps Approve; catalog-approve.yml then merges it and starts a scrape
+# so the new discs get their prices. Closing the PR rejects them for good.
+#
+# Why: the catalogue sat at 702 discs from 2026-09-07 to 2026-12-01 while new
+# releases piled up in data/unmatched-products.json, where nobody saw them.
+#
+# The PR is opened with GITHUB_TOKEN, which needs the repository setting
+# Settings → Actions → General → "Allow GitHub Actions to create and approve
+# pull requests". Without it the "Open the report" step fails with a 403 that
+# says so.
+#
+# One report at a time: while one is open, the scout does not run, and the
+# candidates wait for the next day. That keeps two reports from editing the
+# same lines of data/discs.js.
+on:
+  workflow_run:
+    workflows: ['Daily Scrape & Deploy']
+    types: [completed]
+  workflow_dispatch:
+  # A change to the scout itself runs it once in dry-run on the PR: real
+  # Claude calls (capped at two researched molds), no files kept, no PR opened.
+  pull_request:
+    paths:
+      - scripts/catalog-scout.js
+      - scripts/lib/catalog-candidates.js
+      - scripts/lib/catalog-verify.js
+      - .github/workflows/catalog-scout.yml
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: catalog-scout
+  cancel-in-progress: false
+
+jobs:
+  scout:
+    # The catch-up cron's skipped run also "completes"; with nothing new in the
+    # unmatched list the scout finds no candidates and ends without an API call.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      DRY_RUN: ${{ github.event_name == 'pull_request' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          # The scrape just committed today's unmatched list to main.
+          ref: ${{ github.event_name == 'pull_request' && github.head_ref || 'main' }}
+
+      - name: Skip if a report is already open
+        id: open
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then echo "count=0" >> "$GITHUB_OUTPUT"; exit 0; fi
+          COUNT=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" \
+            --jq '[.[] | select(.head.ref | startswith("auto/katalog-"))] | length')
+          echo "Open reports: $COUNT"
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+
+      - name: Install Node.js 22
+        if: steps.open.outputs.count == '0'
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install pnpm
+        if: steps.open.outputs.count == '0'
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Install dependencies
+        if: steps.open.outputs.count == '0'
+        run: pnpm install
+
+      - name: Find and research new molds
+        id: scout
+        if: steps.open.outputs.count == '0'
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            node scripts/catalog-scout.js --report report.md --dry-run --max-research 2
+          else
+            node scripts/catalog-scout.js --report report.md
+          fi
+
+      - name: Test and build
+        if: steps.scout.outputs.added != '' && steps.scout.outputs.added != '0' && env.DRY_RUN != 'true'
+        run: |
+          pnpm test
+          pnpm build
+
+      - name: Open the report
+        if: steps.scout.outputs.added != '' && steps.scout.outputs.added != '0' && env.DRY_RUN != 'true'
+        run: |
+          git config user.name "DiscDrop Bot"
+          git config user.email "bot@discdrop.net"
+          BRANCH="auto/katalog-$(date -u +%Y-%m-%d)"
+          git checkout -b "$BRANCH"
+          git add data/discs.js data/disc-descriptions.json lib/brands.ts scripts/plastic-types.js data/brand-checked-molds.json
+          git commit -m "Katalog: ${{ steps.scout.outputs.added }} nye disker fra butikkene"
+          git push -u origin "$BRANCH"
+          N=${{ steps.scout.outputs.added }}
+          if [ "$N" = "1" ]; then TITLE="Ny disk i butikkene: godkjenn?"; else TITLE="$N nye disker i butikkene: godkjenn?"; fi
+          NUMBER=$(gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" \
+            -f title="$TITLE" -f head="$BRANCH" -f base=main -F body=@report.md --jq .number)
+          echo "Opened #$NUMBER"
+          # A review request is what puts it on Tobba's phone: GitHub pushes
+          # "review requested" even when other repository activity is muted.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pulls/$NUMBER/requested_reviewers" \
+            -f "reviewers[]=$GITHUB_REPOSITORY_OWNER" >/dev/null || echo "::warning::Could not request a review from $GITHUB_REPOSITORY_OWNER"
+          git checkout main
+
+      - name: Remember what was reviewed
+        # On main directly, like the daily scrape's data commit: the list of
+        # bottles and bags already ruled out must survive a report being
+        # closed, and must hold even on a day with nothing to report.
+        if: steps.open.outputs.count == '0' && env.DRY_RUN != 'true'
+        run: |
+          git config user.name "DiscDrop Bot"
+          git config user.email "bot@discdrop.net"
+          git add data/catalog-review.json
+          git diff --staged --quiet && exit 0
+          git commit -m "Katalog-speider: gjennomgåtte kandidater $(date -u +%Y-%m-%d)"
+          for i in 1 2 3 4; do
+            git push origin HEAD:main && exit 0
+            git pull --rebase --autostash origin main
+          done
+          exit 1
