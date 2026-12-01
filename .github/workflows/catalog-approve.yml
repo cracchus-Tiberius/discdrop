@@ -1,0 +1,100 @@
+name: Katalog-godkjenning
+
+# The other half of catalog-scout.yml. Tobba approves a report PR in the
+# GitHub app ("Approve") and this merges it and starts a scrape, so the new
+# discs go live with their prices about half an hour later — no merge button,
+# no command. Closing the report without merging rejects its discs: they are
+# marked in data/catalog-review.json and the scout never proposes them again.
+#
+# Only the scout's own PRs (branch auto/katalog-*, opened by github-actions)
+# and only an approval from the repository owner count. The merge pins the
+# commit that was approved (sha=), so nothing pushed after the review can ride
+# along.
+#
+# A push made with GITHUB_TOKEN does not trigger deploy.yml, so the merge
+# alone would not reach the site. Dispatching daily-scrape.yml does both jobs:
+# it re-matches every store's listings against the new catalogue and deploys.
+on:
+  pull_request_review:
+    types: [submitted]
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+
+jobs:
+  merge:
+    if: >-
+      github.event_name == 'pull_request_review' &&
+      github.event.review.state == 'approved' &&
+      github.event.review.user.login == github.repository_owner &&
+      startsWith(github.event.pull_request.head.ref, 'auto/katalog-') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.pull_request.number }}
+      SHA: ${{ github.event.review.commit_id }}
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+    steps:
+      - name: Merge
+        run: |
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/pulls/$NUMBER/merge" \
+            -f merge_method=squash -f sha="$SHA" --jq .message
+          gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$BRANCH" || true
+
+      - name: Scrape and deploy
+        run: |
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/daily-scrape.yml/dispatches" -f ref=main
+          echo "Started Daily Scrape & Deploy: the new discs are live with prices when it finishes."
+
+  reject:
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.merged == false &&
+      startsWith(github.event.pull_request.head.ref, 'auto/katalog-') &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.user.login == 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BODY: ${{ github.event.pull_request.body }}
+      BRANCH: ${{ github.event.pull_request.head.ref }}
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Mark the report's discs as rejected
+        run: |
+          node -e '
+            const fs = require("fs");
+            const m = (process.env.BODY || "").match(/<!-- katalog-speider (\{.*\}) -->/);
+            if (!m) { console.log("No scout marker in the PR body; nothing to record."); process.exit(0); }
+            const meta = JSON.parse(m[1]);
+            const file = "data/catalog-review.json";
+            const review = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, "utf8")) : {};
+            const today = new Date().toISOString().slice(0, 10);
+            for (const a of meta.added || []) {
+              review[a.key] = { verdict: "rejected", date: today, id: a.id, reason: "report closed without approval" };
+              console.log(`rejected ${a.key} (${a.id})`);
+            }
+            const sorted = Object.fromEntries(Object.entries(review).sort(([a], [b]) => a.localeCompare(b)));
+            fs.writeFileSync(file, JSON.stringify(sorted, null, 2) + "\n");
+          '
+          git config user.name "DiscDrop Bot"
+          git config user.email "bot@discdrop.net"
+          git add data/catalog-review.json
+          if ! git diff --staged --quiet; then
+            git commit -m "Katalog-speider: avviste kandidater"
+            for i in 1 2 3 4; do
+              git push origin HEAD:main && break
+              git pull --rebase --autostash origin main
+            done
+          fi
+          gh api -X DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$BRANCH" || true

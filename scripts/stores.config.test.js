@@ -218,3 +218,29 @@ test('shield is brand-checked, so a stray product cannot take the disc', () => {
   assert.strictEqual(matchDisc('Westside Discs Shield')?.id, 'westside-shield');
   assert.strictEqual(matchDisc('Generic Shield Cover'), null);
 });
+
+// 2026-12-01 catalogue round: new molds whose names are ordinary words are
+// brand-checked, and the shared "Premium" plastic no longer proves Clash.
+test('new word-named molds need a brand or a brand plastic', () => {
+  assert.strictEqual(id('Premium Ozone'), 'trash-panda-ozone');
+  assert.strictEqual(id('Rubber Canyon'), 'trash-panda-canyon');
+  assert.strictEqual(id('Supreme Burst Intent'), 'dynamic-intent');
+  assert.strictEqual(id('Parallel Persona'), 'tsa-persona');
+  assert.strictEqual(id('Crystal Line Snoopy'), 'alfa-snoopy');
+  assert.strictEqual(id('Clash Discs Softy Butter'), 'clash-butter');
+  // A bare word is not enough evidence.
+  assert.strictEqual(id('Ozone'), null);
+  assert.strictEqual(id('Peanut Butter'), null);
+});
+
+test('a Birdie Disc Golf Supply title is not an Innova Birdie', () => {
+  assert.strictEqual(id('Birdie Premium Marvel'), 'clash-marvel');
+  assert.strictEqual(id('DX Birdie'), 'innova-birdie');
+  assert.strictEqual(id('Birdie Spray Natural Insect Repellent'), null);
+});
+
+test('a plastic name inside the title does not steal the mold', () => {
+  // TSA's Vex Breaker plastic used to land on dga-breaker.
+  assert.strictEqual(id('Vex Breaker Requiem'), 'tsa-requiem');
+  assert.strictEqual(id('Dragon Line Putter Gui'), 'yikun-gui');
+});

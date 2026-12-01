@@ -225,11 +225,14 @@ const PLASTIC_TYPES = {
     suffix: [],
   },
   'Clash Discs': {
-    prefix: ['Base Blend', 'Tone', 'Premium', 'Salt', 'Popcorn'],
+    prefix: ['Base Blend', 'Tone', 'Premium', 'Salt', 'Popcorn', 'Hardy', 'Softy'],
     suffix: [],
   },
   'Thought Space Athletics': {
-    prefix: ['Nebula Ethereal', 'Nebula Aura', 'Ethereal', 'Ethos Soft', 'Ethos', 'Aura'],
+    prefix: [
+      'Nebula Ethereal', 'Nebula Aura', 'Shimmer Parallel',
+      'Ethereal', 'Ethos Soft', 'Ethos', 'Aura', 'Parallel', 'Vex', 'Premium',
+    ],
     suffix: [],
   },
   // Keyed 'Dino Discs' to match data/discs.js's brand field, per this file's
@@ -246,7 +249,22 @@ const PLASTIC_TYPES = {
     suffix: [],
   },
   Alfa: {
-    prefix: ['Chrome Line', 'Copper Line', 'Chrome', 'Copper'],
+    prefix: ['Chrome Line', 'Copper Line', 'Crystal Line', 'Chrome', 'Copper', 'Crystal'],
+    suffix: [],
+  },
+  // Three brands added with the 2026-12-01 catalogue round. Only plastics
+  // seen in real store titles: Trash Panda's "Super" and "Phone Case" lines
+  // are left out (one is an ordinary word, the other a NON_DISC phrase).
+  'Trash Panda': {
+    prefix: ['Metal Flake', 'Premium', 'Rubber', 'Glow'],
+    suffix: [],
+  },
+  Yikun: {
+    prefix: ['Dragon Line', 'Phoenix Line'],
+    suffix: [],
+  },
+  'Finish Line Discs': {
+    prefix: ['Forged'],
     suffix: [],
   },
 };
@@ -498,6 +516,9 @@ const NON_DISC_PHRASES = [
   'disc golf set', 'disc golf bag', 'starter set', 'starter bag', 'starter pack',
   'mystery box', 'mystery disc', 'mystery pack', 'mysteri pack', 'distance set',
   'komplett paket',
+  // Innova's Birdie Pro board game and its expansions matched innova-birdie
+  // (the "Pro" in the name reads as Innova plastic), found 2026-12-01.
+  'board game', 'expansion pack', 'expansion course',
   'evolution disc golf', 'advanced startset', 'training set', 'träningspaket',
   // Baskets / targets
   'tävlingskorg', 'throwing net', 'kastnät', 'pro target', 'foldable target',

@@ -9,6 +9,7 @@ const fs = require('fs');
 const path = require('path');
 const { PLASTIC_TYPES, PLAYER_NAMES, EDITION_KEYWORDS, parseProductName, isUsedDisc, isMiniDisc, isNonDiscProduct } = require('./plastic-types.js');
 const { discs: SOURCE_DISCS } = require('../data/discs.js');
+const BRAND_CHECKED_MOLDS = require('../data/brand-checked-molds.json');
 const { SHIPPING_RATES } = require('../data/shipping-rates.js');
 const { loadLedger, saveLedger, earliest, resolveFirstSeen, recordSeen, pruneLedger } = require('./lib/first-seen-ledger.js');
 
@@ -407,7 +408,24 @@ function matchDiscCandidate(rawProductName) {
       // sits earlier in discs.js than Coalesce. Requiring the brand breaks
       // the tie on evidence rather than on file order, and the product then
       // falls through to axiom-coalesce, which is what it actually is.
-      const REQUIRES_BRAND_CHECK = new Set(['berserker', 'phenom', 'viking', 'motion', 'flow', 'dragon', 'function', 'crush', 'astronaut', 'shield']);
+      //
+      // The 2026-12-01 catalogue round adds the new molds whose names are
+      // ordinary words — Trash Panda's Ozone, Canyon and Dune, Dynamic Discs'
+      // Intent and Cavalry, TSA's Persona and Mellow, Alfa's Snoopy, Clash's
+      // Butter. Each would otherwise claim any title that happens to carry the
+      // word in a stamp or edition. The cost is a bare title with neither brand
+      // nor plastic (HyzerShop lists "Ozone", "Canyon", "Dune" and "Butter"
+      // like that): it stays unmatched rather than risk a wrong disc.
+      // 'birdie' rides along: with "Premium" now shared by four brands it no
+      // longer proves Clash, and NyDisk's "Birdie Premium Marvel" (Birdie Disc
+      // Golf Supply's brand word, then its mold) tied innova-birdie on length.
+      const REQUIRES_BRAND_CHECK = new Set([
+        'berserker', 'phenom', 'viking', 'motion', 'flow', 'dragon', 'function', 'crush', 'astronaut', 'shield',
+        'ozone', 'canyon', 'dune', 'intent', 'cavalry', 'persona', 'mellow', 'snoopy', 'butter', 'birdie',
+        // Word-named molds the catalogue scout (scripts/catalog-scout.js) has
+        // added since, as approved in its report PRs.
+        ...BRAND_CHECKED_MOLDS,
+      ]);
       if (discName.length <= 3 || REQUIRES_BRAND_CHECK.has(discName)) {
         const brandNorm = norm(disc.brand);
         const brandPattern = new RegExp('(?:^|\\s)' + brandNorm.replace(/\s+/g, '\\s+') + '(?:\\s|$)', 'i');

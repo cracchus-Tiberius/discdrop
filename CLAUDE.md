@@ -184,7 +184,25 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
 - docs/DiscDrop_Knowledge_Base.md — disc brands, plastic types, player sponsorships, naming conventions, regex patterns for scraper matching. Read when building or updating scraper logic.
 
 ## Data
-- discs.js — source of truth for disc catalogue (685 discs, 22 brands)
+- discs.js — source of truth for disc catalogue (726 discs, 33 brands on 2026-12-01)
+- Katalog-speideren (scripts/catalog-scout.js, .github/workflows/catalog-scout.yml
+  and catalog-approve.yml, since 2026-12-01) keeps the catalogue up with what
+  the stores sell. The catalogue sat at 702 from 2026-09-07 while new releases
+  (Hallux, Fossil, Autopilot, Raketen …) piled up unseen in
+  unmatched-products.json. After each daily scrape it counts leftover words in
+  the in-stock unmatched titles across stores (2+ stores), has Claude triage
+  them (new mold / a disc we have under another spelling / not a disc), and
+  researches the likely new molds with web search: brand, type and flight
+  numbers WITH SOURCES, or nothing goes in. Each addition must then catch the
+  titles it came from in 2+ stores through the real matcher. The result is a
+  PR whose body is the report; Tobba taps Approve in the GitHub app and
+  catalog-approve.yml merges it (owner's approval only, pinned to the approved
+  commit) and dispatches daily-scrape.yml for prices. Closing the PR rejects.
+  data/catalog-review.json remembers every verdict so a bottle is asked about
+  once; "unsure" is retried after 14 days. Word-named molds it adds go into
+  data/brand-checked-molds.json (read into REQUIRES_BRAND_CHECK). It never
+  touches prices, and descriptions come from generate-descriptions.js. Needs
+  the repo setting "Allow GitHub Actions to create and approve pull requests".
 - scraped-prices.json — real store prices, updated by pnpm scrape
 - Only show prices from scraped-prices.json, never mock store data
 - getDiscImage() tries entries whose plastic parsed before those without.
