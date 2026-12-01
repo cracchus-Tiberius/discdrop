@@ -335,7 +335,6 @@ const NORWEGIAN_MONTHS = [
   "januar", "februar", "mars", "april", "mai", "juni",
   "juli", "august", "september", "oktober", "november", "desember",
 ];
-const NORWEGIAN_WEEKDAYS = ["søndag", "mandag", "tirsdag", "onsdag", "torsdag", "fredag", "lørdag"];
 
 /** "17.–23. AUGUST" from a week's ISO startDate/endDate. */
 export function formatWeekDateRange(startDate: string, endDate: string): string {
@@ -346,8 +345,13 @@ export function formatWeekDateRange(startDate: string, endDate: string): string 
 }
 
 /** Uppercase Norwegian weekday name for a firstSeen timestamp, e.g. "TIRSDAG". */
-export function weekdayLabel(ms: number): string {
-  return NORWEGIAN_WEEKDAYS[new Date(ms).getUTCDay()].toUpperCase();
+const SHORT_MONTHS = ["jan", "feb", "mar", "apr", "mai", "jun", "jul", "aug", "sep", "okt", "nov", "des"];
+
+/** "27. nov" — the day a signal was first seen. A date, not a weekday: on an
+ *  archived week a weekday says nothing about when. UTC, like the week itself. */
+export function dayDateLabel(ms: number): string {
+  const d = new Date(ms);
+  return `${d.getUTCDate()}. ${SHORT_MONTHS[d.getUTCMonth()]}`;
 }
 
 /** Fixed hero headline — same on the live week and every archive week page. "DiscDrops" keeps its brand capitalization (capital D twice). */

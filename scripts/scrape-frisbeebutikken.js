@@ -29,7 +29,14 @@ runAsScript({
   categoryUrl: CATEGORY_URL,
   shipping: 45,
   freeShippingOver: 699,
-  // ~100 products per page. This part of the site was NOT changed by the 2026
+  // ~100 products per page, in the store's DEFAULT order — no /sort-by/N/.
+  // That order shifts now and then while we page through it; mystore.js
+  // notices (a product on two pages of one pass) and paginates again until a
+  // pass reads cleanly. A fixed sort looks steadier but is worse: every
+  // /sort-by/N/ here overlaps its own pages, the same products hidden on every
+  // pass, so a re-read cannot get them back. /sort-by/1/ was pinned
+  // 2026-11-28 and kept ~440 of ~475 products every day until 2026-12-01
+  // (CLAUDE.md, Scraper). This part of the site was NOT changed by the 2026
   // rebuild — still plain <a href="?&page=N"> links.
   pageUrl: (page) => (page <= 1 ? CATEGORY_URL : `${CATEGORY_URL}?&page=${page}`),
 });

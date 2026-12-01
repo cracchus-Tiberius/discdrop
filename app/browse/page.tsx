@@ -7,13 +7,11 @@ import { SiteHeader } from "@/components/SiteHeader";
 import { useRouter, usePathname, useSearchParams } from "next/navigation";
 import { DiscImage } from "@/components/DiscImage";
 import { SearchInput } from "@/components/SearchInput";
-import { getScrapedPrice, getDiscImage, getDiscLastScraped, getDiscPlastics, isNewDrop, isHotDisc } from "@/lib/disc-utils";
+import { getScrapedPrice, getDiscImage, getDiscLastScraped, getDiscPlastics, isNewDrop, isHotDisc, liveStoreCount } from "@/lib/disc-utils";
 import { BADGE_STYLES } from "@/lib/badge-styles";
-import { FlightBoxes } from "@/components/FlightBoxes";
 import { SiteFooter } from "@/components/SiteFooter";
 import { discsLabel, storesLabel } from "@/lib/pluralize";
 import { discs } from "@/data/discs.js";
-import scrapedPrices from "@/data/scraped-prices.json";
 
 type Disc = (typeof discs)[number];
 type TypeFilter = "all" | "distance" | "fairway" | "midrange" | "putter";
@@ -41,14 +39,6 @@ function storeCount(disc: Disc): number {
 
 // ── Constants ─────────────────────────────────────────────────────────────────
 
-const TYPE_OPTIONS: { id: TypeFilter; label: string }[] = [
-  { id: "all", label: "Alle typer" },
-  { id: "distance", label: "Distance Driver" },
-  { id: "fairway", label: "Fairway Driver" },
-  { id: "midrange", label: "Midrange" },
-  { id: "putter", label: "Putter" },
-];
-
 const PAGE_SIZE = 60;
 
 const SORT_OPTIONS: { id: SortBy; label: string }[] = [
@@ -70,71 +60,58 @@ const CHIP_IMPLIED_SORT: Partial<Record<ChipId, SortBy>> = {
 
 const CHIPS: {
   id: ChipId;
-  emoji: string;
   label: string;
   fn?: (d: Disc) => boolean;
 }[] = [
   {
     id: "available",
-    emoji: "🛒",
-    label: "Tilgjengelig nå",
+    label: "På lager",
     fn: (d) => bestPriceNOK(d) !== null,
   },
   {
     id: "hot",
-    emoji: "🔥",
-    label: "Hot",
+    label: "Populære",
     // Driven by data/top-sellers.json (real, periodically-refreshed sales
     // data) instead of a hand-set tag — see lib/disc-utils.ts's isHotDisc.
     fn: (d) => isHotDisc(d.id),
   },
   {
     id: "new-drop",
-    emoji: "✨",
-    label: "Nye drop",
+    label: "Nye",
     // Driven by real scrape recency (firstSeen within 14 days) instead of a
     // hand-set tag — see lib/disc-utils.ts's isNewDrop.
     fn: (d) => isNewDrop(d.id),
   },
   {
     id: "beginner",
-    emoji: "🟢",
     label: "Nybegynner",
     fn: (d) => d.flight.speed <= 7 && d.flight.turn <= -1,
   },
   {
     id: "distance",
-    emoji: "💨",
-    label: "Distance",
+    label: "Lang rekkevidde",
     fn: (d) => d.flight.speed >= 11,
   },
   {
     id: "overstable",
-    emoji: "🎯",
     label: "Overstabil",
     fn: (d) => d.flight.fade >= 3,
   },
   {
     id: "understable",
-    emoji: "🌀",
     label: "Understabil",
     fn: (d) => d.flight.turn <= -2,
   },
   {
     id: "budget",
-    emoji: "💰",
-    label: "Under kr 200",
+    label: "Under 200 kr",
     fn: (d) => {
       const p = bestPriceNOK(d);
       return p !== null && p < 200;
     },
   },
-  {
-    id: "most-stores",
-    emoji: "⭐",
-    label: "Flest butikker",
-    // no fn — activating this chip overrides sort to "stores"
-  },
+  // "most-stores" is no longer a chip (it was a sort, and "Flest butikker"
+  // is in the sort menu); ?chip=most-stores still sorts by stores.
 ];
 
 const BRANDS = [
@@ -142,14 +119,26 @@ const BRANDS = [
   ...Array.from(new Set(discs.map((d) => d.brand))).sort(),
 ];
 const BRAND_COUNT = new Set(discs.map((d) => d.brand)).size;
-const STORE_COUNT = Object.keys(scrapedPrices.stores).length;
+// Stores whose prices we actually show (7-day rule), as the hero counts them.
+const STORE_COUNT = liveStoreCount;
 
 const TYPE_LABEL: Record<string, string> = {
-  distance: "Distance Driver",
-  fairway: "Fairway Driver",
-  midrange: "Mid-range",
+  distance: "Driver",
+  fairway: "Fairway",
+  midrange: "Midrange",
   putter: "Putter",
 };
+
+// The type tabs: the first thing a disc search narrows by.
+const TYPE_TABS: { id: TypeFilter; label: string }[] = [
+  { id: "all", label: "Alle" },
+  { id: "putter", label: "Putter" },
+  { id: "midrange", label: "Midrange" },
+  { id: "fairway", label: "Fairway" },
+  { id: "distance", label: "Driver" },
+];
+
+const fmtFlight = (n: number) => String(n).replace("-", "−");
 
 // ── Browse content (needs Suspense because of useSearchParams) ────────────────
 
@@ -354,114 +343,105 @@ function BrowseContent() {
   }, []);
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-sand font-body text-dd-ink">
       <SiteHeader />
 
-      {/* Hero banner */}
-      <section className="w-full border-b-2 border-[#101C14] bg-[#FFFDF6] px-4 py-6 sm:px-8 sm:py-10">
+      <section className="px-4 pb-2 pt-6 md:px-8 md:pt-10">
         <div className="mx-auto max-w-6xl">
-          <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-            <h1 className="text-3xl font-extrabold tracking-tight text-[#101C14] sm:text-5xl">
-              Alle disker
-            </h1>
-            <p className="text-sm text-[#101C1499] sm:text-base">
-              {discs.length} disker fra {BRAND_COUNT} merker · {STORE_COUNT} butikker
-            </p>
-          </div>
-          <div className="mt-6">
-            <SearchInput
-              value={query}
-              onChange={handleQuery}
-              placeholder="Søk etter disk, merke eller type..."
-            />
+          <h1 className="font-display text-[40px] font-bold leading-none tracking-[-0.045em] md:text-6xl">Alle disker</h1>
+          <p className="mt-2 text-sm text-dd-muted md:text-base">
+            {discs.length} disker fra {BRAND_COUNT} merker · priser med frakt fra {STORE_COUNT} {storesLabel(STORE_COUNT)}
+          </p>
+          <div className="mt-5 md:max-w-[640px]">
+            <SearchInput value={query} onChange={handleQuery} placeholder="Søk etter disk, merke eller plast" variant="soft" />
           </div>
         </div>
       </section>
 
-      <main className="mx-auto max-w-6xl px-4 py-8 sm:px-8">
-
-        {/* Smart filter chips — single-select */}
-        <div className="-mx-4 flex overflow-x-auto px-4 pb-4 sm:mx-0 sm:flex-wrap sm:overflow-visible sm:px-0">
-          <div className="flex gap-2">
-            {CHIPS.map((chip) => {
-              const active = activeChip === chip.id;
-              return (
-                <button
-                  key={chip.id}
-                  type="button"
-                  onClick={() => handleChip(chip.id)}
-                  className={`dd-selectable flex shrink-0 items-center gap-1.5 rounded-full bg-[#F1EFE6] px-3.5 py-2 text-sm font-semibold text-[#101C14] min-h-[40px] ${
-                    active ? "dd-active" : ""
-                  }`}
-                >
-                  <span aria-hidden>{chip.emoji}</span>
-                  {chip.label}
-                </button>
-              );
-            })}
-          </div>
+      <main className="px-4 pb-10 pt-4 md:px-8">
+        <div className="mx-auto max-w-6xl">
+        {/* Type: the tabs. */}
+        <div role="tablist" aria-label="Type" className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:px-0">
+          {TYPE_TABS.map((t) => {
+            const active = typeFilter === t.id;
+            return (
+              <button
+                key={t.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                onClick={() => handleType(t.id)}
+                className={`h-11 shrink-0 rounded-2xl px-4 text-[15px] font-bold transition-colors ${
+                  active ? "bg-dd-ink text-dd-paper" : "bg-dd-paper text-dd-ink hover:bg-white"
+                }`}
+              >
+                {t.label}
+              </button>
+            );
+          })}
         </div>
 
-        {/* Filter bar: Brand on its own row (names can be long), Type · Sort side by side below */}
-        <div className="mb-5 mt-1 flex flex-col gap-2">
+        {/* Quick filters, single-select. */}
+        <div className="-mx-4 mt-3 flex gap-1.5 overflow-x-auto px-4 pb-1 [scrollbar-width:none] md:mx-0 md:flex-wrap md:px-0">
+          {CHIPS.map((chip) => {
+            const active = activeChip === chip.id;
+            return (
+              <button
+                key={chip.id}
+                type="button"
+                aria-pressed={active}
+                onClick={() => handleChip(chip.id)}
+                className={`h-9 shrink-0 rounded-full px-3.5 text-sm font-semibold transition-colors ${
+                  active ? "bg-dd-ink text-dd-paper" : "bg-dd-dune text-dd-ink hover:bg-dd-dune-deep/60"
+                }`}
+              >
+                {chip.label}
+              </button>
+            );
+          })}
+        </div>
+
+        {/* Brand and sort, then the count. */}
+        <div className="mt-3 flex flex-wrap items-center gap-2">
           <select
             value={brand}
             onChange={(e) => handleBrand(e.target.value)}
-            className="rounded-xl border-2 border-[#101C14] bg-white px-3 py-2 text-sm font-semibold text-[#101C14] outline-none"
+            aria-label="Merke"
+            className="h-10 min-w-0 flex-1 rounded-full border border-dd-line bg-dd-paper px-4 text-sm font-semibold text-dd-ink outline-none md:max-w-[240px] md:flex-none"
           >
             {BRANDS.map((b) => (
               <option key={b}>{b}</option>
             ))}
           </select>
-
-          <div className="flex flex-wrap items-center gap-2">
-            <select
-              value={typeFilter}
-              onChange={(e) => handleType(e.target.value as TypeFilter)}
-              className="min-w-0 flex-1 rounded-xl border-2 border-[#101C14] bg-white px-3 py-2 text-sm font-semibold text-[#101C14] outline-none"
-            >
-              {TYPE_OPTIONS.map((o) => (
-                <option key={o.id} value={o.id}>
-                  {o.label}
-                </option>
-              ))}
-            </select>
-
-            <select
-              value={sort}
-              onChange={(e) => handleSort(e.target.value as SortBy)}
-              className="min-w-0 flex-1 rounded-xl border-2 border-[#101C14] bg-white px-3 py-2 text-sm font-semibold text-[#101C14] outline-none"
-            >
-              {SORT_OPTIONS.map((o) => (
-                <option key={o.id} value={o.id}>
-                  {o.label}
-                </option>
-              ))}
-            </select>
-
-            <span className="ml-auto shrink-0 text-sm font-semibold text-[#101C1499]">
-              {visibleCount < filtered.length
-                ? `Viser ${visibleCount} av ${filtered.length} disker`
-                : `Viser ${filtered.length} ${discsLabel(filtered.length)}`}
-            </span>
-          </div>
+          <select
+            value={sort}
+            onChange={(e) => handleSort(e.target.value as SortBy)}
+            aria-label="Sorter"
+            className="h-10 min-w-0 flex-1 rounded-full border border-dd-line bg-dd-paper px-4 text-sm font-semibold text-dd-ink outline-none md:max-w-[200px] md:flex-none"
+          >
+            {SORT_OPTIONS.map((o) => (
+              <option key={o.id} value={o.id}>
+                {o.label}
+              </option>
+            ))}
+          </select>
+          <span className="w-full text-sm text-dd-muted md:ml-auto md:w-auto">
+            {visibleCount < filtered.length
+              ? `Viser ${visibleCount} av ${filtered.length} disker`
+              : `${filtered.length} ${discsLabel(filtered.length)}`}
+          </span>
         </div>
 
-        {/* Grid or empty state */}
         {filtered.length === 0 ? (
-          <div className="mt-20 flex flex-col items-center gap-4 text-center">
-            <p className="text-lg text-[#101C1499]">Ingen disker funnet</p>
+          <div className="mt-16 flex flex-col items-center gap-4 text-center">
+            <p className="font-display text-2xl font-bold tracking-[-0.03em]">Ingen disker funnet</p>
             {querySuggestions.length > 0 && (
-              <p className="text-sm text-[#101C14]">
+              <p className="text-sm">
                 Mente du:{" "}
                 {querySuggestions.map((name, i) => (
                   <span key={name}>
-                    {i > 0 && <span className="text-[#101C1477]"> · </span>}
-                    <button
-                      type="button"
-                      onClick={() => setQuery(name)}
-                      className="font-semibold underline decoration-dotted underline-offset-2 hover:text-[#2D6A4F]"
-                    >
+                    {i > 0 && <span className="text-dd-muted"> · </span>}
+                    <button type="button" onClick={() => setQuery(name)} className="font-semibold text-dd-rust hover:underline underline-offset-4">
                       {name}
                     </button>
                   </span>
@@ -470,118 +450,60 @@ function BrowseContent() {
               </p>
             )}
             {hasActiveFilters && (
-              <button
-                type="button"
-                onClick={resetFilters}
-                className="dd-cta px-5 py-2.5 text-sm"
-              >
-                Nullstill filter
+              <button type="button" onClick={resetFilters} className="h-11 rounded-2xl bg-dd-ink px-5 text-sm font-bold text-dd-paper">
+                Nullstill filtrene
               </button>
             )}
           </div>
         ) : (
-          <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          <ul className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3 md:gap-3 lg:grid-cols-4">
             {visible.map((d) => {
               const price = bestPriceNOK(d);
-              const unavailable = price === null;
-              // Hot/new-drop are computed from real data (see CHIPS above);
-              // other badges (limited, tour-series, etc.) are still hand-set
-              // in discs.js. Drop any stale "hot"/"new"/"new-drop" tag from
-              // that static list so it can't disagree with the live check.
-              const badgeTags = [
-                ...(isHotDisc(d.id) ? ["hot"] : []),
-                ...(isNewDrop(d.id) ? ["new-drop"] : []),
-                ...(d.tags as string[]).filter((t) => t !== "hot" && t !== "new" && t !== "new-drop"),
-              ];
+              const stores = storeCount(d);
+              // One badge at most, from live data first (new, popular), then
+              // the hand-set edition tags in discs.js.
+              const tag = isNewDrop(d.id)
+                ? "new-drop"
+                : isHotDisc(d.id)
+                  ? "hot"
+                  : (d.tags as string[]).find((t) => t !== "hot" && t !== "new" && t !== "new-drop" && BADGE_STYLES[t]);
+              const badge = tag === "new-drop" ? "Ny" : tag === "hot" ? "Populær" : tag ? BADGE_STYLES[tag].label : null;
               return (
-                <Link
-                  key={d.id}
-                  href={`/disc/${d.id}`}
-                  className={`rounded-2xl border-2 border-[#101C14] bg-white p-4 transition-transform duration-150 hover:-translate-y-1 hover:-translate-x-1 hover:shadow-[5px_5px_0_#B8E04A] ${
-                    unavailable ? "opacity-60" : ""
-                  }`}
-                >
-                  <div
-                    className="relative mb-3 flex items-center justify-center rounded-xl bg-[#F1EFE6]"
-                    style={{ height: 100 }}
+                <li key={d.id}>
+                  <Link
+                    href={`/disc/${d.id}`}
+                    className={`flex h-full flex-col gap-2 rounded-3xl bg-dd-paper p-2.5 transition-colors hover:bg-white ${price === null ? "opacity-70" : ""}`}
                   >
-                    <DiscImage
-                      src={getDiscImage(d)}
-                      name={d.name}
-                      brand={d.brand}
-                      type={d.type}
-                      containerStyle={{ height: 100 }}
-                    />
-                    {badgeTags.some((t) => BADGE_STYLES[t]) && (
-                      <div className="absolute left-2 top-2 flex flex-col gap-1">
-                        {badgeTags
-                          .filter((t) => BADGE_STYLES[t])
-                          .slice(0, 2)
-                          .map((tag) => {
-                            const s = BADGE_STYLES[tag];
-                            const chipId: ChipId | null =
-                              tag === "hot" ? "hot"
-                              : tag === "new" || tag === "new-drop" ? "new-drop"
-                              : null;
-                            return chipId ? (
-                              <span
-                                key={tag}
-                                role="button"
-                                tabIndex={0}
-                                onClick={(e) => { e.preventDefault(); e.stopPropagation(); handleChip(chipId); }}
-                                onKeyDown={(e) => { if (e.key === "Enter") { e.preventDefault(); handleChip(chipId); } }}
-                                className="dd-sticker cursor-pointer text-[9px]"
-                                style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #101C14" }}
-                              >
-                                {s.label}
-                              </span>
-                            ) : (
-                              <span
-                                key={tag}
-                                className="dd-sticker text-[9px]"
-                                style={{ background: s.bg, color: s.text, boxShadow: "1.5px 1.5px 0 #101C14" }}
-                              >
-                                {s.label}
-                              </span>
-                            );
-                          })}
-                      </div>
-                    )}
-                  </div>
-                  <div className="flex items-start justify-between gap-1">
-                    <div className="min-w-0">
-                      <h3 className="truncate text-base font-extrabold text-[#101C14]">
-                        {d.name}
-                      </h3>
-                      <p className="truncate text-xs text-[#101C1499]">{d.brand}</p>
+                    <div className="relative aspect-square overflow-hidden rounded-2xl bg-dd-dune p-2">
+                      <DiscImage src={getDiscImage(d)} name={d.name} brand={d.brand} type={d.type} fit="contain" />
+                      {badge && (
+                        <span className="absolute left-2 top-2 rounded-full bg-dd-paper px-2 py-0.5 text-[11px] font-bold text-dd-rust">{badge}</span>
+                      )}
                     </div>
-                    <span className="ml-1 shrink-0 rounded bg-[#F1EFE6] px-1.5 py-0.5 text-[10px] font-semibold text-[#101C1499]">
-                      {TYPE_LABEL[d.type] ?? d.type}
-                    </span>
-                  </div>
-                  <FlightBoxes flight={d.flight} />
-                  <div className="mt-3 border-t-2 border-[#F1EFE6] pt-3">
-                    {unavailable ? (
-                      <span className="inline-flex items-center rounded-full bg-[#F1EFE6] px-2.5 py-1 text-xs font-semibold text-[#101C1477]">
-                        Ikke i butikk
+                    <div className="flex flex-1 flex-col px-1 pb-1">
+                      <span className="truncate font-display text-[17px] font-bold leading-tight tracking-[-0.03em]">{d.name}</span>
+                      <span className="truncate text-xs text-dd-muted">
+                        {d.brand} · {TYPE_LABEL[d.type] ?? d.type}
                       </span>
-                    ) : (
-                      <>
-                        <p className="text-lg font-extrabold text-[#101C14]">
-                          fra kr {price}
-                        </p>
-                        {storeCount(d) > 0 && (
-                          <p className="text-xs text-[#101C1499]">
-                            {storeCount(d)} {storesLabel(storeCount(d))}
-                          </p>
-                        )}
-                      </>
-                    )}
-                  </div>
-                </Link>
+                      <span className="mt-1 text-xs font-semibold tabular-nums text-dd-ink-2" title="Speed / Glide / Turn / Fade">
+                        {fmtFlight(d.flight.speed)} / {fmtFlight(d.flight.glide)} / {fmtFlight(d.flight.turn)} / {fmtFlight(d.flight.fade)}
+                      </span>
+                      {price === null ? (
+                        <span className="mt-auto pt-2 text-sm font-semibold text-dd-muted">Ikke på lager nå</span>
+                      ) : (
+                        <>
+                          <span className="mt-auto pt-2 text-[15px] font-bold tabular-nums">fra {price} kr</span>
+                          <span className="text-[11px] text-dd-muted">
+                            med frakt · {stores} {storesLabel(stores)}
+                          </span>
+                        </>
+                      )}
+                    </div>
+                  </Link>
+                </li>
               );
             })}
-          </div>
+          </ul>
         )}
 
         {visibleCount < filtered.length && (
@@ -589,23 +511,23 @@ function BrowseContent() {
             <button
               type="button"
               onClick={() => setVisibleCount((c) => c + PAGE_SIZE)}
-              className="dd-cta px-6 py-3 text-sm"
+              className="h-12 rounded-2xl bg-dd-ink px-6 text-sm font-bold text-dd-paper"
             >
               Vis flere ({filtered.length - visibleCount} igjen)
             </button>
           </div>
         )}
+        </div>
       </main>
 
-      <SiteFooter className="mt-16" />
+      <SiteFooter />
 
-      {/* Scroll to top */}
       <button
         type="button"
         onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-        aria-label="Scroll til toppen"
-        className={`dd-cta fixed bottom-6 right-6 flex h-12 w-12 items-center justify-center rounded-full transition-all duration-200 ${
-          showScrollTop ? "opacity-100 scale-100" : "pointer-events-none scale-90 opacity-0"
+        aria-label="Til toppen"
+        className={`fixed bottom-28 right-5 flex h-12 w-12 items-center justify-center rounded-full bg-dd-ink text-dd-paper shadow-[0_10px_30px_rgba(35,28,22,0.25)] transition-all duration-200 md:bottom-6 ${
+          showScrollTop ? "scale-100 opacity-100" : "pointer-events-none scale-90 opacity-0"
         }`}
       >
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
@@ -622,7 +544,7 @@ function BrowseContent() {
 
 export default function BrowsePage() {
   return (
-    <Suspense fallback={<div className="min-h-screen bg-[#F5F2EB]" />}>
+    <Suspense fallback={<div className="min-h-screen bg-dd-sand" />}>
       <BrowseContent />
     </Suspense>
   );

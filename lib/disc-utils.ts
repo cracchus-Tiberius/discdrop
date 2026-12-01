@@ -4,6 +4,7 @@ import {
 } from "@/data/discs.js";
 import scrapedPrices from "@/data/scraped-prices.json";
 import discImages from "@/data/disc-images.json";
+import discCutouts from "@/data/disc-cutouts.json";
 import topSellers from "@/data/top-sellers.json";
 
 export type Disc = (typeof discs)[number];
@@ -129,6 +130,30 @@ export function getScrapedPrice(discId: string): {
  */
 /** ISO timestamp of last scrape, or null if never scraped */
 export const scrapedLastUpdated: string | null = scrapedPrices.lastUpdated as string | null;
+
+/**
+ * Stores whose prices the site actually shows today: at least one entry
+ * inside the 7-day window. Not Object.keys(stores) — that counts the stores
+ * that block our scraper (Discsport; Discace from 2026-11-26 to 12-01) whose
+ * prices are hidden, so a store count would promise stores nobody sees.
+ */
+export const liveStoreKeys: ReadonlySet<string> = (() => {
+  const live = new Set<string>();
+  for (const entries of Object.values(scrapedPrices.prices as Record<string, ScrapedEntry[]>)) {
+    for (const e of entries) if (isEntryCurrent(e)) live.add(e.store);
+  }
+  return live;
+})();
+export const liveStoreCount: number = liveStoreKeys.size;
+
+/** How many discs a store has a price for that we show (inside the 7-day window). */
+export function currentDiscCountForStore(storeKey: string): number {
+  let n = 0;
+  for (const entries of Object.values(scrapedPrices.prices as Record<string, ScrapedEntry[]>)) {
+    if (entries.some((e) => e.store === storeKey && isEntryCurrent(e))) n++;
+  }
+  return n;
+}
 
 /** Most recent lastScraped ISO string for a disc, or null if no scrape data */
 export function getDiscLastScraped(discId: string): string | null {
@@ -258,9 +283,16 @@ export function getAllScrapedEntries(discId: string): RichStoreEntry[] {
 // entry, so we detect these via the image filename, which store product
 // photo naming conventions consistently flag (e.g. "Neutron-Trail-Blank-WR").
 const BLANK_IMAGE_PATTERN = /\bblank\b/i;
+/** Stores whose photos carry a watermark or a flight-number badge on the disc
+ *  (scripts/build-disc-cutouts.js, OVERLAID_IMAGE_HOSTS): used only when a
+ *  disc has no other photo. */
+const OVERLAID_IMAGE_PATTERN = /^https?:\/\/(?:[^/]*\.)?(?:rocketdiscs\.com|krokholdgs\.no)\//i;
 
 /**
  * Resolves the best available image for a disc using this priority:
+ * 0. the cut-out photo (public/images/discs-cut/, listed in
+ *    data/disc-cutouts.json) — the disc alone, transparent around it, built
+ *    by scripts/build-disc-cutouts.js only from photos that pass its checks
  * 1. disc.image from discs.js
  * 2. disc-images.json (Infinite Discs enrichment)
  * 3. image from scraped-prices.json (Norwegian store scrape) — preferring a
@@ -268,6 +300,7 @@ const BLANK_IMAGE_PATTERN = /\bblank\b/i;
  * 4. /disc-placeholder.svg
  */
 export function getDiscImage(disc: Disc): string {
+  if ((discCutouts as Record<string, string>)[disc.id]) return `/images/discs-cut/${disc.id}.webp`;
   if ("image" in disc && disc.image) return disc.image as string;
   const enriched = (discImages as Record<string, string>)[disc.id];
   if (enriched) return enriched;
@@ -291,9 +324,11 @@ export function getDiscImage(disc: Disc): string {
     // plastic-less entry still gets that photo, just last. The real fix is
     // upstream, in isNonDiscProduct and the matcher's brand check — this is
     // what stops the next one from reaching the page.
+    const clean = (e: ScrapedEntry) => !e.image || !OVERLAID_IMAGE_PATTERN.test(e.image);
     const byTrust = [
-      ...scraped.filter((e) => e.plastic),
-      ...scraped.filter((e) => !e.plastic),
+      ...scraped.filter((e) => e.plastic && clean(e)),
+      ...scraped.filter((e) => !e.plastic && clean(e)),
+      ...scraped.filter((e) => !clean(e)),
     ];
     let fallbackBlank: string | null = null;
     for (const entry of byTrust) {

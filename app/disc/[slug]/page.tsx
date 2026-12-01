@@ -8,9 +8,7 @@ import discDescriptions from "@/data/disc-descriptions.json";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { RelatedDiscs } from "./RelatedDiscs";
-import {
-  DiscHeroSection,
-} from "./DiscDetailClient";
+import { DiscBuy } from "./DiscBuy";
 import { BRAND_OG_IMAGE, OG_TYPE_WEBSITE } from "@/lib/seo";
 
 // ── Page ─────────────────────────────────────────────────────────────────────
@@ -93,23 +91,22 @@ export default async function DiscDetailPage({
   };
 
   return (
-    <div className="min-h-screen bg-[#FFFDF6]">
+    <div className="min-h-screen bg-dd-sand">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <SiteHeader />
-      <div className="mx-auto max-w-6xl px-5 py-4 md:px-10">
-        <span className="text-sm font-semibold text-[#101C1488]">
-          <Link href="/" className="hover:text-[#101C14]">Hjem</Link>
-          {" / "}
-          <Link href="/browse" className="hover:text-[#101C14]">Alle disker</Link>
-          {" / "}
-          <span className="text-[#101C14]">{disc.name}</span>
-        </span>
-      </div>
+      {/* The disc page owns the bottom edge on phones (its buy bar). */}
+      <SiteHeader bottomNav={false} />
+      <nav aria-label="Brødsmuler" className="font-body mx-auto max-w-6xl px-4 pt-3 text-[13px] text-dd-muted md:px-8">
+        <Link href="/" className="hover:text-dd-ink">Hjem</Link>
+        {" / "}
+        <Link href="/browse" className="hover:text-dd-ink">Alle disker</Link>
+        {" / "}
+        <span className="text-dd-ink">{disc.name}</span>
+      </nav>
       <main>
-        <DiscHeroSection
+        <DiscBuy
           disc={{
             name: disc.name,
             brand: disc.brand,

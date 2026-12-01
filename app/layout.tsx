@@ -7,11 +7,31 @@ import { BRAND_OG_IMAGE, OG_TYPE_WEBSITE } from "@/lib/seo";
 // at build time, so a Google hiccup fails the whole build (it did, 2026-11-13).
 // One variable file covers every weight we use (200-800 on the wght axis) and
 // the full Latin-1 range, æøå included. OFL-1.1 licence alongside it in
-// app/fonts/; source: @fontsource-variable/bricolage-grotesque 5.3.0.
+// app/fonts/OFL-bricolage-grotesque.txt; source: @fontsource-variable/bricolage-grotesque 5.3.0.
 const bricolage = localFont({
   src: "./fonts/bricolage-grotesque-latin-wght-normal.woff2",
   variable: "--font-bricolage",
   weight: "200 800",
+  display: "swap",
+  // No longer the site font (2026-11-29); kept until nothing references it.
+  preload: false,
+});
+
+// The new design system's two faces (see "Design System" in CLAUDE.md).
+// Same doctrine as Bricolage: self-hosted variable woff2 from @fontsource-
+// variable/* 5.3.0, latin subset (U+0000-00FF covers æøå), OFL beside them.
+// The site fonts on every page since 2026-11-29 (--font-sans and
+// --font-heading in globals.css point at them), so they preload.
+const familjen = localFont({
+  src: "./fonts/familjen-grotesk-latin-wght-normal.woff2",
+  variable: "--font-familjen",
+  weight: "400 700",
+  display: "swap",
+});
+const instrument = localFont({
+  src: "./fonts/instrument-sans-latin-wght-normal.woff2",
+  variable: "--font-instrument",
+  weight: "400 700",
   display: "swap",
 });
 
@@ -64,7 +84,7 @@ export default function RootLayout({
   return (
     <html
       lang="nb"
-      className={`${bricolage.variable} h-full antialiased`}
+      className={`${bricolage.variable} ${familjen.variable} ${instrument.variable} h-full antialiased`}
     >
       <body
         className="min-h-full flex flex-col bg-background text-foreground"

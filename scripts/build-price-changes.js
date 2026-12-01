@@ -31,7 +31,7 @@ const {
   classifyDropBucket,
   snapshotAuthority,
   sanitizeSnapshot,
-  isPublishableDrop,
+  reconcileWithToday,
 } = require('./lib/price-changes');
 const { getIsoWeekStart } = require('./lib/new-in-stores');
 const { discs: SOURCE_DISCS } = require('../data/discs.js');
@@ -175,7 +175,16 @@ function main() {
   let todayChangedCount = 0;
   let todayNewDiscCount = 0;
   const timelineRaw = [];
-  let unpublishable = 0;
+  // Every row goes through reconcileWithToday() before it can be published —
+  // a drop computed for an earlier day-pair has to still be true today.
+  const held = { gone: 0, soldOut: 0, rebounded: 0 };
+  let repriced = 0;
+  const publish = (drop) => {
+    const result = reconcileWithToday(drop, authority);
+    if (!result.drop) { held[result.reason]++; return null; }
+    if (result.reason === 'repriced') repriced++;
+    return result.drop;
+  };
   for (let i = 1; i < snapshots.length; i++) {
     const result = computeChanges({
       oldSnapshot: snapshots[i - 1],
@@ -193,8 +202,8 @@ function main() {
     const date = dates[i];
     const bucket = classifyDropBucket(date, todayDate, mondayOfThisWeekMs);
     for (const drop of result.dropsRaw) {
-      if (!isPublishableDrop(drop, authority)) { unpublishable++; continue; }
-      timelineRaw.push({ ...drop, date, bucket });
+      const published = publish(drop);
+      if (published) timelineRaw.push({ ...published, date, bucket });
     }
   }
 
@@ -216,7 +225,9 @@ function main() {
     });
   }
   const weekCatchUp = weekResult.dropsRaw
-    .filter((d) => !timelineDiscIds.has(d.discId) && isPublishableDrop(d, authority))
+    .filter((d) => !timelineDiscIds.has(d.discId))
+    .map(publish)
+    .filter(Boolean)
     .map((d) => ({ ...d, date: todayDate, bucket: 'last-week' }));
 
   const timeline = attachHistory([...timelineRaw, ...weekCatchUp], snapshots).sort(
@@ -241,7 +252,11 @@ function main() {
   console.log(
     `  history re-read against today's data: dropped ${dropped.deadId} entries under renamed/removed ` +
       `disc ids and ${dropped.staleMatch} products since matched to a different disc, ` +
-      `and held back ${unpublishable} drop(s) whose product is no longer in the current scrape.`
+      `and held back ${held.gone} drop(s) whose product is no longer in the current scrape.`
+  );
+  console.log(
+    `  checked against today's prices: held back ${held.rebounded} drop(s) whose price has gone back up ` +
+      `and ${held.soldOut} whose product is sold out today; re-priced ${repriced} to today's price (exchange-rate noise).`
   );
   console.log(
     `price-changes.json: ${todayChangedCount} price changes today, ${todayNewDiscCount} new discs, ` +

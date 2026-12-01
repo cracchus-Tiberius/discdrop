@@ -86,17 +86,99 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   Eldre enn 2026-09-05-runden. Ingen effekt i drift, bare død vekt.
 
 ## Design System
-- Background: #F5F2EB
-- Primary green: #2D6A4F
-- Lime accent: #B8E04A
-- Hero bg: #1E3D2F
-- Font: Playfair Display (serif headlines) + DM Sans (body)
-- Navbar: logo left, links centered, pill hover effect
-- The site font (Bricolage Grotesque) is self-hosted from app/fonts/ via
-  next/font/local — one variable woff2, weights 200-800, OFL licence beside it.
-  It used to come from next/font/google, which fetches from Google at build
-  time: on 2026-11-13 that fetch failed and took the daily build down with it.
-  Don't switch back to next/font/google for a new font either.
+Redesign underway (2026-11-28): "Varm kvalitet med pikselkrydder". Mockups
+live in the Claude Design canvas "DiscDrop – ny visuell retning" (Runde 2).
+Shipped page by page, but since 2026-11-29 no page keeps the old look: the
+old palette (lime #B8E04A, ink #101C14, cream #FFFDF6, hard offset "pop"
+shadows, black outlines) was swapped for the dd- tokens everywhere in one
+pass, and the old token names (accent, ink, surface, muted-bg) now point at
+the new colours. Pages not yet rebuilt keep their old LAYOUT in the new
+colours and fonts. Never reintroduce lime or a hard offset shadow.
+- The compass (Tobba, 2026-11-28): the visitor is someone looking for a
+  disc. They want three answers, in this order: which disc, where is it
+  cheapest (landed, with shipping), and when can I have it. Everything else
+  (prisfall, nytt i butikk, the bag builder, the photos, the pixel play) is
+  supporting information, feel and quality. Every layout decision is judged
+  by how fast it gets a visitor to those three answers.
+- Mobile first. Most visitors are on a phone — design at 390 px, then widen.
+- Warm and photographic, with pixel play as seasoning — as GRAPHICS only:
+  realistic photos (AI-generated scenes, never a real branded disc or logo),
+  the logo's pixel trail and the hero's pikselvær. Not cartoony, not blocky,
+  not high-contrast.
+- Tokens in app/globals.css, all `dd-` prefixed so they can't collide with
+  the old ones: dd-sand #F6EDE2 (page), dd-paper #FFFAF3 (cards), dd-ink
+  #231C16 (warm black), dd-ink-2 #4A3A2E, dd-muted #6E625A, dd-line #D9C7B2,
+  dd-dune #F1E2CF / dd-dune-deep #E2BE98, dd-flame #F26A1B (accent, buttons,
+  logo), dd-rust #8A3A10 (accent as text on sand), dd-drop #0F7A5C /
+  dd-drop-bright #4FD1A8 (price fell, on light / on dark), dd-ink-raised
+  #3A3029.
+- Fonts, self-hosted in app/fonts/ via next/font/local (OFL licence beside
+  each): Familjen Grotesk = font-display (headings, 700, tight -0.045em) and
+  Instrument Sans = font-body (everything else). Small uppercase labels use
+  the `label-caps` utility; prices and tables use tabular-nums. No pixel
+  typeface: Pixelify Sans (and Doto, Jersey 15, Handjet, Tiny5, DotGothic16,
+  compared side by side) was dropped 2026-11-28 — Tobba: too hard to read.
+  They are the site fonts on every page since 2026-11-29 (--font-sans and
+  --font-heading point at them) and preload; Bricolage is preload: false and
+  referenced by nothing. Never switch to next/font/google: on
+  2026-11-13 its build-time fetch from Google failed and took the daily
+  build down with it.
+- Logo "Spor": a disc with a three-pixel trail, components/brand/SporLogo.tsx,
+  wordmark "discdrop" in lowercase Familjen 700. Fewer, bigger pixels at
+  small sizes (two below 18 px tall, one below 11). Favicon set (app/icon.svg,
+  app/favicon.ico, app/apple-icon.png, public/icon-192/512.png) is the mark
+  on a dd-ink tile.
+- Seasons, lib/season.ts: vinter Dec-Feb, vår Mar-May, sommer Jun-Aug, høst
+  Sep-Nov, plus jul 10 Dec - 6 Jan inside winter (Tobba, 2026-11-29), picked
+  from the BUILD date (static export, rebuilt daily). Each season has one
+  16:9 hero photo of the same hilltop basket
+  (public/images/hero/kolle-<season>-<768|1280|1920|2688>.webp) and its own
+  share image (public/og-<season>.jpg, which BRAND_OG_IMAGE points at).
+  Text on the photo is dark except in winter and jul (SEASON_TEXT_TONE).
+  The photos carry NO pixel trail (removed in Higgsfield 2026-11-29, from
+  the original jobs): the trail is drawn in code so it can move. Any new or
+  re-generated season photo must keep the disc where it is (its trailing rim
+  at 59 % / 35.5 % of the photo) and have no trail baked in. The jul photo
+  is a GPT Image 2.6 edit of the winter one (Santa's sleigh by the moon,
+  Santa hat on the basket, string lights); the share image moves the logo
+  down on jul so it does not cover the sleigh.
+- Anything on a photo sits on frosted glass: the `glass` utility (paper at
+  62 % + blur, near-opaque fallback without backdrop-filter), dark text.
+  White text straight on the photo was unreadable on bright skies.
+  Headlines on the photo use hero-text-on-light / hero-text-on-dark.
+- Shipped so far: the header (components/SiteHeader.tsx: sticky sand bar,
+  or `overPhoto` glass pills over the hero), the phone bottom nav
+  (components/BottomNav.tsx, every page via SiteHeader; `bottomNav={false}`
+  on the disc page, whose buy bar owns that edge; the body is padded under it
+  with body:has(.dd-bottomnav)), the homepage hero (components/SeasonHero.tsx)
+  and the price ticker under it (components/PrisTicker.tsx).
+- Pikselvær (lib/pikselvaer.ts + "Seasonal hero" in globals.css): Ken Burns
+  on the photo, the pixel trail pulsing off the disc's trailing rim (pixels
+  light from the disc outwards, drift back and fade), the season's weather
+  drifting (pollen rises in summer/spring, leaves and snow fall). CSS only,
+  deterministic (same season = same sky, so SSR and hydration agree), and
+  prefers-reduced-motion stops all of it. The trail sits in the PHOTO's
+  coordinates on a .dd-cover layer sized with container-query units, which
+  is what keeps it on the disc at every viewport. The season is passed down
+  from app/page.tsx (server) — never computed in a client component, which
+  would re-decide it from the visitor's clock.
+- Plastic on the disc page (Tobba, 2026-11-29, option A): two steps, family
+  then variant (K1 -> Glow/Soft/Grind …), split by VARIANT_WORDS in
+  lib/plastic.ts (checked against all 266 live plastic strings). The page
+  opens on "Billigst", and the best-price card and every row name the
+  plastic. A chip's number is the cheapest LANDED price for that plastic,
+  never a count — "K3 fra 150 kr · 3" was read as nonsense and the count
+  went.
+- Flight chart on the disc page ("Slik flyr den"): the physics is
+  lib/flight-path.ts, the drawing FlightPathSVG. Arm speed is weighed against
+  the disc's speed — slow/medium/fast arms power discs up to speed 6/9/13 and
+  throw at most 55/90/150 m — so an underpowered disc flies shorter, turns
+  less and fades harder, and only a fast arm overpowers a putter into turning.
+  Before 2026-11-30 every disc got the same three factors: a slow arm threw a
+  Destroyer 107 m and faded it less than a fast arm did. Right-hand frame:
+  negative turn drifts right on backhand, fade hooks left; forehand mirrors.
+- Names: "Hot Drops" and "Siste drops" are gone — users couldn't tell them
+  apart. Special editions become a badge instead.
 
 ## Reference Docs
 - docs/DiscDrop_Knowledge_Base.md — disc brands, plastic types, player sponsorships, naming conventions, regex patterns for scraper matching. Read when building or updating scraper logic.
@@ -126,8 +208,32 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   og priceHistory-rester fra seedingen på 17 disker — ingenting leste dem, så
   de ble aldri vist, men de lå som feller i det som skal være fasit. En av
   dem, prodigy-pa3-lizotte, var en oppdiktet disk i tillegg.
+- data/delivery-times.js — when a disc reaches you, per store, as the store
+  itself publishes it (quoted, with source URL and date). Read 2026-11-28 by
+  scripts/probes/probe-delivery.js from a GitHub runner (re-run the "Probe
+  delivery times" workflow to re-check). 8 stores have a figure; a store
+  that publishes none has NO entry and the site shows nothing for it — never
+  an estimate of ours. NyDisk is left out on purpose: its front page says
+  "før kl. 12 sendes samme dag", its shipping policy says it ships Monday,
+  Wednesday and Thursday. lib/delivery.ts turns a row into the UI line.
 - Run pnpm scrape to update prices from Norwegian stores
-- top-sellers.json — drives "Populære disker" on the homepage. Refreshed every
+- norsk-topp.json — "Mest solgt", drives "Populære disker" on the homepage
+  once it holds 10+ discs (lib/popular.ts; top-sellers.json is the fallback).
+  Built daily by scripts/build-norsk-topp.js (after scrape:all) from the
+  bestseller orders the stores publish themselves: Shopify sort_by=
+  best-selling, WooCommerce Store API orderby=popularity, Mystore
+  /sort-by/2/ (Starframe, Krokhol). 15 of the 17 stores with live prices;
+  Frisbeebutikken has no sales order (sort-by 1, 2 and 7 are identical) and
+  Rocketdiscs only sorts by age, weight and price — probed from a runner
+  2026-11-28, scripts/probes/probe-bestsellers.js. Products are tied to discs
+  through today's scraped URLs, never by title, so gift cards and towels drop
+  out on their own. Equal weight per store, on at least 2 stores' lists;
+  fewer than 8 stores answering keeps yesterday's file. Platform bestseller
+  orders count lifetime sales, so `prevRank` is what shows movement. We get
+  the ORDER, never sales numbers, so copy must not claim more: "de mest
+  solgte hos N butikker", not "mest solgt akkurat nå". Why it
+  exists: DiscDrop's own traffic is too thin to say what Norwegians buy.
+- top-sellers.json — the older "Populære disker" source, now the fallback. Refreshed every
   ~14 days by scripts/scrape-top-sellers.js (.github/workflows/refresh-top-sellers.yml,
   cron on the 1st/15th) from Infinite Discs' rolling "top selling last month" page,
   matched to our catalog and filtered to discs with real store coverage. Kastaplast
@@ -239,6 +345,18 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   dagen forsvinner ved helt vanlig varegjennomtrekk — derfor gjelder regelen
   raden, ikke historikken (isPublishableDrop), så grunnlaget for andre disker
   står urørt.
+- Et drop må fortsatt være sant i dag (reconcileWithToday). Raden leses som
+  "koster newPrice nå", så dagens landed-pris for radens eget produkt (samme
+  disk + URL) avgjør: utsolgt i dag → ikke publisert; tilbake over newPrice
+  med mer enn støy → ikke publisert; innenfor støy (SEK/EUR-kursen) → prises
+  om til dagens pris og pct regnes på nytt, og må da klare MIN_DROP_PCT og
+  trailing-minimumet igjen. Billigere enn newPrice med mer enn støy står
+  urørt — det senere fallet er sin egen rad. 2026-11-28 lå 127 av 491 rader
+  over dagens pris, 112 av dem Krokhols Black Friday 2026-11-27: 438 produkter
+  kuttet i rene merkevise trinn (25/30/40/50 %), alle tilbake til nøyaktig
+  gammel pris 11-28. Ekte endagssalg, ikke en parserfeil — et overstreket
+  pris-lest-som-gjeldende ville gitt høyere pris, og et feil kort ville gitt
+  tilfeldige forhold, ikke rene prosenter.
 
 ## Scraper
 - scripts/scrape-all.js runs every store scraper in sequence (10-min timeout
@@ -292,6 +410,14 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   LIMIT/OFFSET), so a second pass cannot recover them. The default order shifted
   on the first pass (23 skipped) and read cleanly on the next two (474 distinct),
   which is the case the re-read handles.
+  The sort pin WAS copied once, 2026-11-28 (/sort-by/1/ on every page), and
+  it looked like a fix because the count stopped swinging: 359-369 matched a
+  day instead of 305-399. It was stably wrong. Every run from 11-29 to 11-30
+  logged 31-61 repeats on page 2 or 3 and kept 415-442 of ~475 products, the
+  same ~35 hidden every day, so the matched count sat ~30 below the 387-399
+  of good unsorted days. A steady count is not a complete one: read the
+  repeat line, not the total. Reverted 2026-12-01 to the default order plus
+  the re-read above.
 - Aceshop's WAF 403s the shared USER_AGENT — the Windows Chrome/124.0.0.0
   string, a very common scraper fingerprint. Confirmed 2026-09-05: that exact
   string 403s on both HTML and the JSON API, while Chrome/140, the same version
@@ -361,6 +487,23 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   discs and ~26 match the catalogue. The rest are Disc Replay (used) and merch.
   A constant 25-26 entries is correct for this store, not a stuck scraper —
   verified against the live API 2026-10-21.
+- Discace blocks GitHub Actions since 2026-11-26, and it is in KNOWN_BLOCKED.
+  Probed from a runner 2026-11-28 (.github/workflows/probe-discace.yml): the
+  API answers 403 "Access denied by Imunify360 bot-protection. IPs used for
+  automation should be whitelisted", and /butik/ and / answer 200 with a JS
+  challenge page titled "Ett ögonblick bara…" — which is why the Playwright
+  fallback parsed 0 products. Identical for the scraper's Chrome/124, for
+  Chrome/140 and for the identifying DiscDrop UA, so unlike Aceshop a user
+  agent override cannot help: the block is on the IP. Same doctrine as
+  Discsport — do not build around it. Its prices drop off the site by the
+  7-day rule in lib/price-freshness.ts, which needs no per-store entry. Only
+  the store can lift it (whitelisting), and GitHub runner IPs are not fixed.
+  Re-run the probe workflow to see whether it still holds.
+  LIFTED 2026-12-01: the 04:30 run got the API (2 pages, 25 entries, normal
+  for this store) and the freshness check raised its "answering again"
+  notice, so discace came out of KNOWN_BLOCKED on Tobba's go. Its prices were
+  still inside the 7-day window and never left the site. If it starts 403ing
+  again, put it back in KNOWN_BLOCKED and the 7-day rule handles the rest.
 - Each standalone scrape-*.js tries the store's JSON API first (Shopify products.json
   or WooCommerce wp-json/wc/store/v1/products), falls back to Playwright HTML scraping
   if that's blocked or unavailable.
@@ -382,6 +525,11 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   18 of 19 stores stale every run; that was the signal. Unpin only after
   upgrading Playwright to a release that supports the newer image, as its own
   change — DiscShopen scrapes through Playwright.
+- "Install Playwright browsers" has a 15-min step timeout, not 5. The 5 was
+  set against a silent hang (2026-08-19), but on 2026-11-24 and 11-26 the
+  04:30 run hit it mid-download: --with-deps pulls from Ubuntu's apt mirror,
+  which ran at ~90 kB/s at that hour. A healthy install takes ~70 s. Each miss
+  left yesterday's prices up until the 09:00 catch-up rescued the day.
 - Run manually with: pnpm scrape:all (or pnpm scrape:nydisk / pnpm scrape:discshopen
   etc. for a single store)
 - Output: data/scraped-prices.json + data/unmatched-products.json
@@ -391,7 +539,13 @@ slik det ble gjort for latitude-* -> westside-*/dga-*/mvp-* den runden.
   Route Handlers under app/api/ never ship. All server-side endpoints are Cloudflare
   Pages Functions under functions/api/, using env.* bindings, not process.env.
 - functions/api/bag/generate.js — AI bag builder, calls Anthropic API directly via fetch
-  (not the SDK, for Workers-runtime compatibility). Model: claude-sonnet-5.
+  (not the SDK, for Workers-runtime compatibility). Model: claude-haiku-5-5
+  (since 2026-11-30, ~20x cheaper than Sonnet 5; the model only picks discs
+  and writes a line each — catalogue match, flight numbers, landed price and
+  link all come from our own data). Its getScrapedPrice() is a copy of the
+  site's and must apply the same rules: price bounds, landed shipping, and
+  the 7-day freshness rule from lib/price-freshness.ts (missing until
+  2026-11-30, when it priced 72 discs from September Discsport entries).
   Key: env.ANTHROPIC_API_KEY (set as a Cloudflare Pages environment variable/secret).
 - functions/api/alerts/ — price/back-in-stock alerts, reads/writes the `DB` D1 binding.
 - scripts/check-alerts.js reports three numbers (matched / delivered / failed)
@@ -433,11 +587,19 @@ delete this section.
 6. Homepage hero store count → derived from data, not hardcoded.
 7. Favicon set (app/favicon.ico, app/icon.svg, app/apple-icon.png,
    public/icon-192.png, public/icon-512.png, public/site.webmanifest) matches
-   current DiscDrop branding.
+   current DiscDrop branding. DONE 2026-11-28 (design-system PR: Spor mark).
 8. og:image (public/og.png, referenced from app/layout.tsx's openGraph/twitter
    metadata) matches the current 1b Pop redesign — not a pre-redesign screenshot.
+   DONE 2026-11-28: BRAND_OG_IMAGE now points at the seasonal
+   public/og-<season>.jpg in the new identity; og.png is the summer one.
 
 ## Deploy
 npx wrangler pages deploy out --project-name=discdrop --commit-dirty=true
-Automated via GitHub Actions after each daily scrape.
-Manual deploy still works for hotfixes.
+Automated two ways, both GitHub Actions: .github/workflows/deploy.yml builds
+and deploys main on every merge (~3 min, no scraping; since 2026-11-30, before
+that a front-end change waited ~25 min behind a full scrape), and
+daily-scrape.yml deploys after committing fresh prices. They share the
+`deploy-discdrop` concurrency group so wrangler never runs twice at once, and
+deploy.yml checks out main at job start, so a queued run ships the newest
+main. A merge to main therefore goes live on its own: merging IS deploying.
+deploy.yml can also be run by hand (workflow_dispatch) for a hotfix.
