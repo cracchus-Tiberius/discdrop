@@ -193,16 +193,19 @@ function apply(entries, discs) {
   fs.writeFileSync(P('data/discs.js'), src);
 
   const known = new Set(discs.map((d) => d.brand));
-  const newBrands = [...new Set(entries.map((e) => e.brand))].filter((b) => !known.has(b));
+  const brands = [...new Set(entries.map((e) => e.brand))];
+  const newBrands = brands.filter((b) => !known.has(b));
   if (newBrands.length) {
     fs.writeFileSync(P('lib/brands.ts'), cc.insertBrandSlugs(fs.readFileSync(P('lib/brands.ts'), 'utf8'), newBrands));
-    let pt = fs.readFileSync(P('scripts/plastic-types.js'), 'utf8');
-    for (const b of newBrands) {
-      const plastics = [...new Set(entries.filter((e) => e.brand === b).flatMap((e) => e.plastics || []))];
-      pt = cc.insertPlasticBrand(pt, b, plastics);
-    }
-    fs.writeFileSync(P('scripts/plastic-types.js'), pt);
   }
+  // A plastic the titles carry and the brand's list lacks goes in for old
+  // brands too: Finish Line's "Radiant Interval" names no brand, and the
+  // plastic is the only thing that can prove one.
+  let pt = fs.readFileSync(P('scripts/plastic-types.js'), 'utf8');
+  for (const b of brands) {
+    pt = cc.insertPlastics(pt, b, entries.filter((e) => e.brand === b).flatMap((e) => e.plastics || []));
+  }
+  fs.writeFileSync(P('scripts/plastic-types.js'), pt);
   const generic = entries.filter((e) => e.generic_word).map((e) => cc.norm(e.name));
   if (generic.length) {
     const list = readJson('data/brand-checked-molds.json', []);
@@ -254,7 +257,7 @@ function report({ added, rejected, variants, stolen, notDiscs, unsure }) {
   }
   if (stolen.length) {
     L.push('### Sjekk: eksisterende oppføringer som flytter');
-    L.push('Disse prisene ligger i dag på en annen disk, men vil matche den nye. Ofte er det en rettelse, men se over:');
+    L.push('Disse prisene ligger i dag på en annen disk (eller ingen) og vil flytte. Ofte er det en rettelse, men se over:');
     for (const s of stolen.slice(0, 15)) L.push(`- ${storeName(s.store)}: \`${s.from}\` → \`${s.to}\` (${s.url})`);
     L.push('');
   }
@@ -382,6 +385,7 @@ async function main() {
 
   // Apply, prove each against the matcher, keep the ones that hold.
   const before = snapshot();
+  const baseline = proposed.length ? verify([], true).slugs : {};
   let added = [];
   let stolen = [];
   if (proposed.length) {
@@ -398,7 +402,11 @@ async function main() {
       apply(keep, discs);
       const again = verify(keep, true);
       added = keep.map((e) => ({ ...e, matchedStores: again.caught[e.id], matchedTitles: again.titles[e.id] }));
-      stolen = again.stolen;
+      // Every existing listing that would read as another disc after this
+      // change: a new mold claiming it, or a new plastic moving it elsewhere.
+      stolen = Object.entries(again.slugs)
+        .filter(([k, id]) => baseline[k] !== id)
+        .map(([k, id]) => ({ from: baseline[k] || 'umatchet', to: id || 'umatchet', store: k.split('|')[0], url: k.slice(k.indexOf('|') + 1) }));
     }
   }
   for (const e of added) review[e.key] = { verdict: 'proposed', date: TODAY, id: e.id };

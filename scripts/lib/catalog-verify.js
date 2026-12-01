@@ -8,7 +8,7 @@
 //
 //   node scripts/lib/catalog-verify.js <input.json>
 // input:  { entries: [{ id, titles: [{ store, rawName }] }], checkStolen: bool }
-// output: { caught: { id: [store] }, titles: { id: [title] }, stolen: [{ from, to, store, url }] }
+// output: { caught: { id: [store] }, titles: { id: [title] }, slugs: { 'store|url': id } }
 
 const fs = require('fs');
 const path = require('path');
@@ -33,20 +33,21 @@ for (const e of input.entries) {
   caught[e.id] = [...stores].sort();
 }
 
-const stolen = [];
+// Every price entry's URL slug read through the matcher, so the scout can
+// compare the catalogue before and after its change.
+const slugs = {};
 if (input.checkStolen) {
-  const ids = new Set(input.entries.map((e) => e.id));
   const file = path.join(__dirname, '..', '..', 'data', 'scraped-prices.json');
   const prices = JSON.parse(fs.readFileSync(file, 'utf8')).prices || {};
-  for (const [id, list] of Object.entries(prices)) {
+  for (const list of Object.values(prices)) {
     for (const e of list) {
       const slug = decodeURIComponent((e.url || '').split('?')[0].replace(/\/+$/, '').split('/').pop() || '').replace(/[-_]+/g, ' ');
       if (!slug) continue;
       const m = matchDisc(slug);
-      if (m && ids.has(m.id) && m.id !== id) stolen.push({ from: id, to: m.id, store: e.store, url: e.url });
+      slugs[`${e.store}|${e.url}`] = m ? m.id : null;
     }
   }
 }
 
 console.log = log;
-process.stdout.write(JSON.stringify({ caught, titles, stolen }));
+process.stdout.write(JSON.stringify({ caught, titles, slugs }));

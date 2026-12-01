@@ -215,16 +215,32 @@ function insertBrandSlugs(src, brands) {
   return src.slice(0, end) + '\n' + add.join('\n') + src.slice(end);
 }
 
-/** scripts/plastic-types.js with a PLASTIC_TYPES entry for a brand that has none. */
-function insertPlasticBrand(src, brand, plastics) {
-  if (PLASTIC_TYPES[brand] || !plastics || !plastics.length) return src;
+/**
+ * scripts/plastic-types.js with `plastics` added to `brand`'s PLASTIC_TYPES
+ * entry, or a new entry when the brand has none. A plastic the brand already
+ * lists is left alone. Longer names go first, as in the rest of the table, so
+ * "Shimmer Parallel" is tried before "Parallel".
+ */
+function insertPlastics(src, brand, plastics) {
   const start = src.indexOf('const PLASTIC_TYPES = {');
   const end = src.indexOf('\n};', start);
   if (start < 0 || end < 0) throw new Error('scripts/plastic-types.js: could not find PLASTIC_TYPES');
-  const list = [...new Set(plastics)].sort((a, b) => b.length - a.length).map((p) => JSON.stringify(p).replace(/^"|"$/g, "'"));
+  const have = new Set([...(PLASTIC_TYPES[brand]?.prefix || []), ...(PLASTIC_TYPES[brand]?.suffix || [])].map(norm));
+  const add = [...new Set(plastics || [])].filter((p) => p && !have.has(norm(p))).sort((a, b) => b.length - a.length);
+  if (!add.length) return src;
+  const quoted = add.map((p) => `'${p.replace(/'/g, "\\'")}'`).join(', ');
   const key = /^[A-Za-z]+$/.test(brand) ? brand : `'${brand}'`;
-  const block = `\n  ${key}: {\n    prefix: [${list.join(', ')}],\n    suffix: [],\n  },`;
-  return src.slice(0, end) + block + src.slice(end);
+  if (PLASTIC_TYPES[brand]) {
+    const head = `\n  ${key}: {\n    prefix: [`;
+    const at = src.indexOf(head, start);
+    if (at < 0 || at > end) throw new Error(`scripts/plastic-types.js: could not find ${brand}'s entry`);
+    const pos = at + head.length;
+    const next = src[pos];
+    // Inline list ("['A', 'B']"), empty list ("[]") or one name per line.
+    const insert = next === '\n' ? `\n      ${quoted},` : next === ']' ? quoted : `${quoted}, `;
+    return src.slice(0, pos) + insert + src.slice(pos);
+  }
+  return src.slice(0, end) + `\n  ${key}: {\n    prefix: [${quoted}],\n    suffix: [],\n  },` + src.slice(end);
 }
 
 module.exports = {
@@ -239,5 +255,5 @@ module.exports = {
   discLine,
   insertDiscs,
   insertBrandSlugs,
-  insertPlasticBrand,
+  insertPlastics,
 };

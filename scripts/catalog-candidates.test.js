@@ -87,5 +87,9 @@ test('catalogue edits land inside the right blocks', () => {
   assert.match(cc.insertBrandSlugs(brandsSrc, ['Tefat', 'Finish Line Discs', 'Alfa']), /Alfa: "alfa",\n  Tefat: "tefat",\n  "Finish Line Discs": "finish-line-discs",\n\};/);
 
   const ptSrc = 'const PLASTIC_TYPES = {\n  Alfa: {\n    prefix: [],\n    suffix: [],\n  },\n};\n';
-  assert.match(cc.insertPlasticBrand(ptSrc, 'Tefat Discs', ['M1', 'Premium Glow']), /\n  'Tefat Discs': \{\n    prefix: \['Premium Glow', 'M1'\],\n    suffix: \[\],\n  \},\n\};/);
+  assert.match(cc.insertPlastics(ptSrc, 'Tefat Discs', ['M1', 'Premium Glow']), /\n  'Tefat Discs': \{\n    prefix: \['Premium Glow', 'M1'\],\n    suffix: \[\],\n  \},\n\};/);
+  // An existing brand gets the plastics it lacks, in front of its own.
+  const clash = "const PLASTIC_TYPES = {\n  'Clash Discs': {\n    prefix: ['Steady'],\n    suffix: [],\n  },\n};\n";
+  assert.match(cc.insertPlastics(clash, 'Clash Discs', ['Planty', 'Premium']), /prefix: \['Planty', 'Steady'\],/);
+  assert.strictEqual(cc.insertPlastics(clash, 'Clash Discs', ['Premium']), clash);
 });
