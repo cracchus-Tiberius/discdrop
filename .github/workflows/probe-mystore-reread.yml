@@ -1,0 +1,41 @@
+name: Probe Mystore re-read (temporary)
+
+# Temporary, on its own branch only: runs the PR #20 scrapers against the live
+# Mystore stores from a GitHub runner and prints what they read. Commits
+# nothing, deploys nothing. Delete the branch when done.
+on:
+  push:
+    branches: [probe/mystore-reread]
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - run: pnpm install
+      - name: Install Playwright browsers
+        run: npx playwright install chromium --with-deps
+        timeout-minutes: 15
+      - name: Reachability (curl, 20 s)
+        run: |
+          for u in https://frisbeebutikken.no/categories/golfdisker https://www.starframe.no/categories/typer https://www.krokholdgs.no/ https://wearediscgolf.no/; do
+            curl -s -o /dev/null -m 20 -w "%{http_code} %{time_total}s $u\n" -A "Mozilla/5.0" "$u" || echo "FAIL $u"
+          done
+      - name: Frisbeebutikken x3 (default order + re-read)
+        run: |
+          for i in 1 2 3; do
+            echo "=== run $i ==="
+            node scripts/scrape-frisbeebutikken.js 2>&1 | grep -E "p[0-9]( \(pass [0-9]\))?:|→|already seen|Pass [0-9]|shifted|distinct|succeeded|Attempt|✗|⚠" || true
+            sleep 30
+          done
+      - name: Starframe (unchanged config)
+        run: node scripts/scrape-starframe.js 2>&1 | grep -E "already seen|Pass [0-9]|shifted|succeeded|✗|⚠|matched|products" | tail -15 || true
+      - name: Krokhol (unchanged config)
+        run: node scripts/scrape-krokhol.js 2>&1 | grep -E "already seen|Pass [0-9]|shifted|succeeded|✗|⚠|matched|products" | tail -15 || true
