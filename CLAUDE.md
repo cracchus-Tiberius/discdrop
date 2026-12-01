@@ -484,6 +484,11 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   7-day rule in lib/price-freshness.ts, which needs no per-store entry. Only
   the store can lift it (whitelisting), and GitHub runner IPs are not fixed.
   Re-run the probe workflow to see whether it still holds.
+  LIFTED 2026-12-01: the 04:30 run got the API (2 pages, 25 entries, normal
+  for this store) and the freshness check raised its "answering again"
+  notice, so discace came out of KNOWN_BLOCKED on Tobba's go. Its prices were
+  still inside the 7-day window and never left the site. If it starts 403ing
+  again, put it back in KNOWN_BLOCKED and the 7-day rule handles the rest.
 - Each standalone scrape-*.js tries the store's JSON API first (Shopify products.json
   or WooCommerce wp-json/wc/store/v1/products), falls back to Playwright HTML scraping
   if that's blocked or unavailable.

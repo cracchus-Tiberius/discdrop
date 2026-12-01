@@ -134,8 +134,8 @@ export const scrapedLastUpdated: string | null = scrapedPrices.lastUpdated as st
 /**
  * Stores whose prices the site actually shows today: at least one entry
  * inside the 7-day window. Not Object.keys(stores) — that counts the stores
- * that block our scraper (Discsport, Discace) whose prices are hidden, so a
- * "Priser fra 19 butikker" headline would promise two stores nobody sees.
+ * that block our scraper (Discsport; Discace from 2026-11-26 to 12-01) whose
+ * prices are hidden, so a store count would promise stores nobody sees.
  */
 export const liveStoreKeys: ReadonlySet<string> = (() => {
   const live = new Set<string>();
