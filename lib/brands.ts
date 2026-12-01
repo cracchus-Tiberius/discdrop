@@ -51,6 +51,7 @@ export const BRAND_TO_SLUG: Record<string, string> = {
   Discraft: "discraft",
   "Dynamic Discs": "dynamic-discs",
   "EV-7 Disc Golf": "ev-7-disc-golf",
+  "Finish Line Discs": "finish-line-discs",
   Gateway: "gateway",
   "Infinite Discs": "infinite-discs",
   Innova: "innova",
@@ -69,8 +70,10 @@ export const BRAND_TO_SLUG: Record<string, string> = {
   Streamline: "streamline",
   "Streamline Discs": "streamline",
   "Thought Space Athletics": "thought-space-athletics",
+  "Trash Panda": "trash-panda",
   "Viking Discs": "viking-discs",
   "Westside Discs": "westside-discs",
+  Yikun: "yikun",
 };
 
 /**

@@ -407,7 +407,21 @@ function matchDiscCandidate(rawProductName) {
       // sits earlier in discs.js than Coalesce. Requiring the brand breaks
       // the tie on evidence rather than on file order, and the product then
       // falls through to axiom-coalesce, which is what it actually is.
-      const REQUIRES_BRAND_CHECK = new Set(['berserker', 'phenom', 'viking', 'motion', 'flow', 'dragon', 'function', 'crush', 'astronaut', 'shield']);
+      //
+      // The 2026-12-01 catalogue round adds the new molds whose names are
+      // ordinary words — Trash Panda's Ozone, Canyon and Dune, Dynamic Discs'
+      // Intent and Cavalry, TSA's Persona and Mellow, Alfa's Snoopy, Clash's
+      // Butter. Each would otherwise claim any title that happens to carry the
+      // word in a stamp or edition. The cost is a bare title with neither brand
+      // nor plastic (HyzerShop lists "Ozone", "Canyon", "Dune" and "Butter"
+      // like that): it stays unmatched rather than risk a wrong disc.
+      // 'birdie' rides along: with "Premium" now shared by four brands it no
+      // longer proves Clash, and NyDisk's "Birdie Premium Marvel" (Birdie Disc
+      // Golf Supply's brand word, then its mold) tied innova-birdie on length.
+      const REQUIRES_BRAND_CHECK = new Set([
+        'berserker', 'phenom', 'viking', 'motion', 'flow', 'dragon', 'function', 'crush', 'astronaut', 'shield',
+        'ozone', 'canyon', 'dune', 'intent', 'cavalry', 'persona', 'mellow', 'snoopy', 'butter', 'birdie',
+      ]);
       if (discName.length <= 3 || REQUIRES_BRAND_CHECK.has(discName)) {
         const brandNorm = norm(disc.brand);
         const brandPattern = new RegExp('(?:^|\\s)' + brandNorm.replace(/\s+/g, '\\s+') + '(?:\\s|$)', 'i');

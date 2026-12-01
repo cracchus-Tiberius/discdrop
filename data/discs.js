@@ -804,6 +804,35 @@ export const discs = [
   // "Vortex Mold - Fairway Driver | DGA" page titles.
   { id:"dga-vortex", name:"Vortex", brand:"DGA", type:"fairway", flight:{speed:7,glide:6,turn:-3,fade:1}, image:"", tags:[], catalogAddedAt:"2026-07-24T00:00:00.000Z" },
   { id:"dga-steady", name:"Steady", brand:"DGA", type:"putter", flight:{speed:2,glide:3,turn:0,fade:2}, image:"", tags:[], catalogAddedAt:"2026-07-24T00:00:00.000Z" },
+  // Added 2026-12-01 from data/unmatched-products.json: molds stocked by
+  // two or more Norwegian/Swedish stores that the catalogue did not know.
+  // Brand and flight numbers checked against each maker's own site (or a
+  // major retailer's listing where the maker publishes none) before adding.
+  // Trash Panda, Yikun and Finish Line Discs are new brands.
+  { id:"discraft-hallux", name:"Hallux", brand:"Discraft", type:"distance", flight:{speed:10,glide:5,turn:0,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"discraft-fossil", name:"Fossil", brand:"Discraft", type:"putter", flight:{speed:3,glide:1,turn:0,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"discraft-terminator", name:"Terminator", brand:"Discraft", type:"distance", flight:{speed:12,glide:5,turn:-1,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"streamline-autopilot", name:"Autopilot", brand:"Streamline", type:"putter", flight:{speed:2,glide:3,turn:0,fade:1.5}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"latitude-caltrop", name:"Caltrop", brand:"Latitude 64", type:"putter", flight:{speed:2,glide:2,turn:0,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"latitude-raketen", name:"Raketen", brand:"Latitude 64", type:"distance", flight:{speed:15,glide:4,turn:-2,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"tsa-nuance", name:"Nuance", brand:"Thought Space Athletics", type:"fairway", flight:{speed:7,glide:5,turn:-2,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"tsa-expanse", name:"Expanse", brand:"Thought Space Athletics", type:"distance", flight:{speed:11,glide:5,turn:-2,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"tsa-persona", name:"Persona", brand:"Thought Space Athletics", type:"fairway", flight:{speed:8,glide:5,turn:-3,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"tsa-requiem", name:"Requiem", brand:"Thought Space Athletics", type:"distance", flight:{speed:12,glide:5,turn:-1,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"tsa-mellow", name:"Mellow", brand:"Thought Space Athletics", type:"putter", flight:{speed:1,glide:5,turn:0,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"dynamic-mutiny", name:"Mutiny", brand:"Dynamic Discs", type:"midrange", flight:{speed:5,glide:4,turn:0,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"dynamic-cavalry", name:"Cavalry", brand:"Dynamic Discs", type:"fairway", flight:{speed:9,glide:6,turn:-2.5,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"dynamic-intent", name:"Intent", brand:"Dynamic Discs", type:"fairway", flight:{speed:9,glide:4,turn:0.5,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"mvp-cypher", name:"Cypher", brand:"MVP", type:"fairway", flight:{speed:7,glide:5,turn:-3,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"trash-panda-ozone", name:"Ozone", brand:"Trash Panda", type:"fairway", flight:{speed:8,glide:6,turn:-3,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"trash-panda-canyon", name:"Canyon", brand:"Trash Panda", type:"midrange", flight:{speed:4,glide:3,turn:0,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"trash-panda-procyon", name:"Procyon", brand:"Trash Panda", type:"distance", flight:{speed:11.5,glide:4,turn:-1,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"trash-panda-dune", name:"Dune", brand:"Trash Panda", type:"midrange", flight:{speed:5,glide:5,turn:-1,fade:0}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"trash-panda-inner-core", name:"Inner Core", brand:"Trash Panda", type:"putter", flight:{speed:2,glide:4,turn:-0.5,fade:0}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"alfa-snoopy", name:"Snoopy", brand:"Alfa", type:"putter", flight:{speed:2,glide:4,turn:0,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"yikun-gui", name:"Gui", brand:"Yikun", type:"putter", flight:{speed:2,glide:3,turn:0,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"finish-line-daytona", name:"Daytona", brand:"Finish Line Discs", type:"distance", flight:{speed:12,glide:4,turn:0,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
+  { id:"clash-butter", name:"Butter", brand:"Clash Discs", type:"putter", flight:{speed:2,glide:3,turn:0,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
 
   ]
 
