@@ -41,9 +41,14 @@ concurrency:
 
 jobs:
   scout:
-    # The catch-up cron's skipped run also "completes"; with nothing new in the
-    # unmatched list the scout finds no candidates and ends without an API call.
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    # Any finished scrape, red ones included. The daily run goes red whenever
+    # a store is stale (the freshness check fails after the data is already
+    # committed), and requiring 'success' skipped the very first real run
+    # (2026-12-02, Mystore timeouts). A scrape that failed before committing
+    # leaves yesterday's unmatched list, whose candidates are already
+    # reviewed, so the scout finds nothing and makes no API call. The catch-up
+    # cron's skipped run also "completes" and is harmless the same way.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion != 'cancelled'
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
