@@ -507,6 +507,19 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   notice, so discace came out of KNOWN_BLOCKED on Tobba's go. Its prices were
   still inside the 7-day window and never left the site. If it starts 403ing
   again, put it back in KNOWN_BLOCKED and the 7-day rule handles the rest.
+- Mystore blocks GitHub Actions since 2026-11-30: Frisbeebutikken, Starframe
+  and Krokhol (all three on Mystore) time out on every request from a runner
+  — fetch with retry and the Playwright warm-up alike — while the other stores
+  answer in a second. A probe from a runner 2026-12-01 got no answer in 20 s
+  from any of the three (wearediscgolf: 200 in 1 s), and Tobba's browser loads
+  all three normally 2026-12-02. A silent drop, not a 403 or captcha: a
+  firewall discarding datacenter (Azure) traffic. In KNOWN_BLOCKED since
+  2026-12-02; their prices leave the site by the 7-day rule around 12-07.
+  Same doctrine as Discsport/Discace: do not build around it. Tobba asked the
+  stores to have Mystore let DiscDrop in. When they do, switch the Mystore
+  scrapers from BROWSER_HEADERS' spoofed Chrome to the identifying
+  'DiscDrop/1.0 (+https://discdrop.net)' that the request names, and take the
+  three out of KNOWN_BLOCKED when the check says they answer again.
 - Each standalone scrape-*.js tries the store's JSON API first (Shopify products.json
   or WooCommerce wp-json/wc/store/v1/products), falls back to Playwright HTML scraping
   if that's blocked or unavailable.
