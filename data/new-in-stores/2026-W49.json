@@ -1,0 +1,941 @@
+{
+  "isoWeek": "2026-W49",
+  "year": 2026,
+  "weekNumber": 49,
+  "startDate": "2026-11-30",
+  "endDate": "2026-12-06",
+  "signals": [
+    {
+      "discId": "tsa-nuance",
+      "name": "Nuance",
+      "brand": "Thought Space Athletics",
+      "image": "",
+      "type": "new-disc",
+      "plastic": null,
+      "edition": null,
+      "firstSeenMs": 1796187266585,
+      "price": 212,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 212,
+          "url": "https://www.discexpress.se/products/nuance-glow"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 311,
+          "url": "https://rocketdiscs.com/thought-space-athletics-nuance"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-terminator",
+      "name": "Terminator",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Z",
+      "edition": "First Run",
+      "firstSeenMs": 1796187266585,
+      "price": 235,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 240,
+          "url": "https://www.discexpress.se/products/terminator-z"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 235,
+          "url": "https://ugglansdiscgolf.se/products/first-run-z-terminator"
+        }
+      ]
+    },
+    {
+      "discId": "tsa-persona",
+      "name": "Persona",
+      "brand": "Thought Space Athletics",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Parallel",
+      "edition": null,
+      "firstSeenMs": 1796187242237,
+      "price": 307,
+      "stores": [
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 334,
+          "url": "https://nydisk.no/products/thought-space-athletics-parallel-persona"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 307,
+          "url": "https://www.discexpress.se/products/persona-parallel"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 322,
+          "url": "https://rocketdiscs.com/thought-space-athletics-persona"
+        }
+      ]
+    },
+    {
+      "discId": "yikun-gui",
+      "name": "Gui",
+      "brand": "Yikun",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Dragon Line",
+      "edition": null,
+      "firstSeenMs": 1796187229335,
+      "price": 248,
+      "stores": [
+        {
+          "store": "golfdiscer",
+          "storeName": "GolfDiscer",
+          "price": 248,
+          "url": "https://golfdiscer.no/products/dragon-line-putter-gui"
+        }
+      ]
+    },
+    {
+      "discId": "alfa-snoopy",
+      "name": "Snoopy",
+      "brand": "Alfa",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Crystal Line",
+      "edition": "First Run",
+      "firstSeenMs": 1796186562403,
+      "price": 168,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/crystal-line-snoopy/"
+        },
+        {
+          "store": "aceshop",
+          "storeName": "Aceshop",
+          "price": 168,
+          "url": "https://aceshop.no/product/crystal-line-sniipy-first-run/"
+        },
+        {
+          "store": "discshopen",
+          "storeName": "DiscShopen",
+          "price": 244,
+          "url": "https://discshopen.no/produkt/crystal-snoopy/"
+        }
+      ]
+    },
+    {
+      "discId": "trash-panda-inner-core",
+      "name": "Inner Core",
+      "brand": "Trash Panda",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Premium",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 298,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/trash-panda-inner-core/"
+        },
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 324,
+          "url": "https://kvamdgs.no/products/premium-inner-core"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 298,
+          "url": "https://www.discexpress.se/products/crocs™-inner-core"
+        }
+      ]
+    },
+    {
+      "discId": "clash-butter",
+      "name": "Butter",
+      "brand": "Clash Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Hardy",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 154,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 204,
+          "url": "https://wearediscgolf.no/produkt/hardy-butter/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 224,
+          "url": "https://nydisk.no/products/clash-discs-hardy-butter"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 154,
+          "url": "https://www.discexpress.se/products/butter-hardy"
+        }
+      ]
+    },
+    {
+      "discId": "finish-line-daytona",
+      "name": "Daytona",
+      "brand": "Finish Line Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Forged",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 244,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/forged-daytona/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 294,
+          "url": "https://nydisk.no/products/finish-line-forged-daytona"
+        }
+      ]
+    },
+    {
+      "discId": "trash-panda-dune",
+      "name": "Dune",
+      "brand": "Trash Panda",
+      "image": "",
+      "type": "new-disc",
+      "plastic": null,
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 304,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/trash-panda-dune/"
+        },
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 324,
+          "url": "https://kvamdgs.no/products/premium-dune"
+        }
+      ]
+    },
+    {
+      "discId": "trash-panda-ozone",
+      "name": "Ozone",
+      "brand": "Trash Panda",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Premium",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 304,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/trash-panda-ozone/"
+        },
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 324,
+          "url": "https://kvamdgs.no/products/premium-ozone"
+        }
+      ]
+    },
+    {
+      "discId": "trash-panda-canyon",
+      "name": "Canyon",
+      "brand": "Trash Panda",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Premium",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 248,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/premium-canyon/"
+        },
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 248,
+          "url": "https://kvamdgs.no/products/rubber-canyon"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-hallux",
+      "name": "Hallux",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-disc",
+      "plastic": null,
+      "edition": "Ricky Wysocki",
+      "firstSeenMs": 1796186562403,
+      "price": 224,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 274,
+          "url": "https://wearediscgolf.no/produkt/prototype-hallux-ricky-wysocki/"
+        },
+        {
+          "store": "aceshop",
+          "storeName": "Aceshop",
+          "price": 224,
+          "url": "https://aceshop.no/product/special-blend-hallux-ricky-wysocki-tour-series-2026/"
+        },
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 304,
+          "url": "https://kvamdgs.no/products/prototype-hallux-ricky-wysocki"
+        },
+        {
+          "store": "discgolfdynasty",
+          "storeName": "Disc Golf Dynasty",
+          "price": 280,
+          "url": "https://www.discgolfdynasty.no/products/esp-hallux-ricky-wysocki-first-run"
+        },
+        {
+          "store": "frisbeesor",
+          "storeName": "Frisbee Sør",
+          "price": 339,
+          "url": "https://www.frisbeesor.no/produkt/prototype-hallux-ricky-wysocki/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 304,
+          "url": "https://nydisk.no/products/discraft-first-run-esp-hallux-ricky-wysocki"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 226,
+          "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 301,
+          "url": "https://rocketdiscs.com/discraft-hallux"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 263,
+          "url": "https://ugglansdiscgolf.se/products/ricky-wysocki-prototype-hallux-kopia"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-fossil",
+      "name": "Fossil",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-disc",
+      "plastic": null,
+      "edition": "Ricky Wysocki",
+      "firstSeenMs": 1796186562403,
+      "price": 189,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 274,
+          "url": "https://wearediscgolf.no/produkt/prototype-fossil-ricky-wysocki/"
+        },
+        {
+          "store": "aceshop",
+          "storeName": "Aceshop",
+          "price": 189,
+          "url": "https://aceshop.no/product/z-line-colorshift-fossil-first-run/"
+        },
+        {
+          "store": "arcticdisc",
+          "storeName": "Arctic Disc",
+          "price": 318,
+          "url": "https://arcticdisc.no/products/z-fossil-rw"
+        },
+        {
+          "store": "discgolfdynasty",
+          "storeName": "Disc Golf Dynasty",
+          "price": 280,
+          "url": "https://www.discgolfdynasty.no/products/z-colorshift-fossil-ricky-wysocki"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 294,
+          "url": "https://nydisk.no/products/discraft-ricky-wysocki-prototype-fossil"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 226,
+          "url": "https://www.discexpress.se/products/fossil-ricky-wysocki-prototype"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 301,
+          "url": "https://rocketdiscs.com/discraft-fossil"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 263,
+          "url": "https://ugglansdiscgolf.se/products/ricky-wysocki-first-run-z-colorshift-fossil"
+        }
+      ]
+    },
+    {
+      "discId": "tsa-expanse",
+      "name": "Expanse",
+      "brand": "Thought Space Athletics",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Parallel",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 212,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/parallel-expanse/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 334,
+          "url": "https://nydisk.no/products/thought-space-athletics-parallel-expanse"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 212,
+          "url": "https://www.discexpress.se/products/coalesce-nebula-ethereal"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 322,
+          "url": "https://rocketdiscs.com/thought-space-athletics-expanse"
+        }
+      ]
+    },
+    {
+      "discId": "tsa-requiem",
+      "name": "Requiem",
+      "brand": "Thought Space Athletics",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Vex",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 174,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/parallel-requiem/"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 174,
+          "url": "https://www.discexpress.se/products/requiem-vex-breaker"
+        }
+      ]
+    },
+    {
+      "discId": "trash-panda-procyon",
+      "name": "Procyon",
+      "brand": "Trash Panda",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Premium",
+      "edition": "First Run",
+      "firstSeenMs": 1796186562403,
+      "price": 298,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/premium-procyon/"
+        },
+        {
+          "store": "hyzershop",
+          "storeName": "HyzerShop",
+          "price": 308,
+          "url": "https://hyzershop.no/products/procyon-premium"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 298,
+          "url": "https://www.discexpress.se/products/crocs™-procyon"
+        }
+      ]
+    },
+    {
+      "discId": "dynamic-intent",
+      "name": "Intent",
+      "brand": "Dynamic Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Supreme",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 193,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 274,
+          "url": "https://wearediscgolf.no/produkt/supreme-intent/"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 193,
+          "url": "https://www.discexpress.se/products/intent-supreme-first-run"
+        }
+      ]
+    },
+    {
+      "discId": "dynamic-cavalry",
+      "name": "Cavalry",
+      "brand": "Dynamic Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Lucid",
+      "edition": "First Run",
+      "firstSeenMs": 1796186562403,
+      "price": 234,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 234,
+          "url": "https://wearediscgolf.no/produkt/lucid-cavalry-first-run/"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 258,
+          "url": "https://rocketdiscs.com/dynamic-discs-cavalry"
+        }
+      ]
+    },
+    {
+      "discId": "tsa-mellow",
+      "name": "Mellow",
+      "brand": "Thought Space Athletics",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Premium",
+      "edition": "Prototype",
+      "firstSeenMs": 1796186562403,
+      "price": 250,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 264,
+          "url": "https://wearediscgolf.no/produkt/premium-mellow-prototype/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 284,
+          "url": "https://nydisk.no/products/thought-space-athletics-premium-mellow-prototype"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 250,
+          "url": "https://www.discexpress.se/products/mellow-premium-prototype"
+        }
+      ]
+    },
+    {
+      "discId": "dynamic-mutiny",
+      "name": "Mutiny",
+      "brand": "Dynamic Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Fuzion",
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 221,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 254,
+          "url": "https://wearediscgolf.no/produkt/fuzion-mutiny-1/"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 221,
+          "url": "https://www.discexpress.se/products/mutiny-fuzion"
+        }
+      ]
+    },
+    {
+      "discId": "latitude-raketen",
+      "name": "Raketen",
+      "brand": "Latitude 64",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Opto",
+      "edition": "Special Edition",
+      "firstSeenMs": 1796186562403,
+      "price": 221,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 254,
+          "url": "https://wearediscgolf.no/produkt/opto-hex-raketen/"
+        },
+        {
+          "store": "arcticdisc",
+          "storeName": "Arctic Disc",
+          "price": 278,
+          "url": "https://arcticdisc.no/products/opto-hex-raketen"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 264,
+          "url": "https://nydisk.no/products/latitude64-opto-raketen-special-edition"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 221,
+          "url": "https://www.discexpress.se/products/raketen-opto-hex-special-edition"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 258,
+          "url": "https://rocketdiscs.com/latitude-64-raketen"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 225,
+          "url": "https://ugglansdiscgolf.se/products/opto-hex-raketen-special-edition"
+        }
+      ]
+    },
+    {
+      "discId": "latitude-caltrop",
+      "name": "Caltrop",
+      "brand": "Latitude 64",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Zero Medium",
+      "edition": "Special Edition",
+      "firstSeenMs": 1796186562403,
+      "price": 174,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 190,
+          "url": "https://wearediscgolf.no/produkt/zero-medium-caltrop-special-edition/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 214,
+          "url": "https://nydisk.no/products/latitude64-zero-medium-caltrop-special-edition"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 174,
+          "url": "https://www.discexpress.se/products/caltrop-zero-medium-special-edition"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 205,
+          "url": "https://rocketdiscs.com/latitude-64-caltrop"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 178,
+          "url": "https://ugglansdiscgolf.se/products/zero-medium-caltrop-special-edition"
+        }
+      ]
+    },
+    {
+      "discId": "streamline-autopilot",
+      "name": "Autopilot",
+      "brand": "Streamline",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Electron Firm",
+      "edition": "Eagle McMahon",
+      "firstSeenMs": 1796186562403,
+      "price": 159,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 214,
+          "url": "https://wearediscgolf.no/produkt/electron-firm-autopilot-eagle-mcmahon-2026/"
+        },
+        {
+          "store": "aceshop",
+          "storeName": "Aceshop",
+          "price": 159,
+          "url": "https://aceshop.no/product/sl-electron-autopilot-soft-eagle-mcmahon-archetype/"
+        },
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 254,
+          "url": "https://kvamdgs.no/products/electron-medium-autopilot-eagle-mcmahon-archetype"
+        },
+        {
+          "store": "arcticdisc",
+          "storeName": "Arctic Disc",
+          "price": 248,
+          "url": "https://arcticdisc.no/products/electron-autopilot-eagle-mcmahon-archetype-series"
+        },
+        {
+          "store": "hyzershop",
+          "storeName": "HyzerShop",
+          "price": 228,
+          "url": "https://hyzershop.no/products/autopilot-eagle-mcmahon-archetype-series-2"
+        },
+        {
+          "store": "frisbeesor",
+          "storeName": "Frisbee Sør",
+          "price": 319,
+          "url": "https://www.frisbeesor.no/produkt/electron-soft-autopilot-eagle-mcmahon-archetype/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 234,
+          "url": "https://nydisk.no/products/streamline-electron-autopilot-eagle-mcmahon-2026"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 202,
+          "url": "https://www.discexpress.se/products/autopilot-electron-firm-eagle-mcmahon-team-series"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-cypher",
+      "name": "Cypher",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Proton",
+      "edition": "2026",
+      "firstSeenMs": 1796186562403,
+      "price": 344,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 344,
+          "url": "https://kvamdgs.no/products/proton-cypher-circuit-challenge-2026"
+        },
+        {
+          "store": "arcticdisc",
+          "storeName": "Arctic Disc",
+          "price": 368,
+          "url": "https://arcticdisc.no/products/proton-cypher-circuit-challenge-stamp"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 364,
+          "url": "https://nydisk.no/products/mvp-proton-cypher-circuit-challenge-2026"
+        }
+      ]
+    },
+    {
+      "discId": "westside-stag",
+      "name": "Stag",
+      "brand": "Westside Discs",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Moonshine",
+      "edition": null,
+      "firstSeenMs": 1796187266585,
+      "price": 269,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 269,
+          "url": "https://www.discexpress.se/products/stag-elasto-moonshine"
+        }
+      ]
+    },
+    {
+      "discId": "westside-hatchet",
+      "name": "Hatchet",
+      "brand": "Westside Discs",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Moonshine",
+      "edition": null,
+      "firstSeenMs": 1796187266585,
+      "price": 269,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 269,
+          "url": "https://www.discexpress.se/products/hatchet-elasto-moonshine"
+        }
+      ]
+    },
+    {
+      "discId": "clash-marvel",
+      "name": "Marvel",
+      "brand": "Birdie Disc Golf Supply",
+      "image": "",
+      "type": "new-release",
+      "plastic": null,
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 254,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 254,
+          "url": "https://wearediscgolf.no/produkt/premium-marvel/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 334,
+          "url": "https://nydisk.no/products/birdie-premium-marvel"
+        }
+      ]
+    },
+    {
+      "discId": "clash-reach",
+      "name": "Reach",
+      "brand": "Birdie Disc Golf Supply",
+      "image": "",
+      "type": "new-release",
+      "plastic": null,
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 294,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 294,
+          "url": "https://wearediscgolf.no/produkt/premium-reach/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 334,
+          "url": "https://nydisk.no/products/birdie-premium-reach"
+        }
+      ]
+    },
+    {
+      "discId": "clash-weapon",
+      "name": "Weapon",
+      "brand": "Birdie Disc Golf Supply",
+      "image": "",
+      "type": "new-release",
+      "plastic": null,
+      "edition": null,
+      "firstSeenMs": 1796186562403,
+      "price": 254,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 254,
+          "url": "https://wearediscgolf.no/produkt/premium-weapon/"
+        }
+      ]
+    },
+    {
+      "discId": "discmania-jokeri",
+      "name": "Jokeri",
+      "brand": "Prodiscus",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": null,
+      "firstSeenMs": 1796187292794,
+      "price": 279,
+      "stores": [
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 279,
+          "url": "https://rocketdiscs.com/prodiscus-jokeri"
+        }
+      ]
+    }
+  ],
+  "frozen": false,
+  "generated": "2026-12-02T05:02:44.814Z"
+}
