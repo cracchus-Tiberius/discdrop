@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-02T05:02:44.814Z",
+  "generated": "2026-12-03T05:02:02.930Z",
   "currentIsoWeek": "2026-W49",
   "summary": {
-    "totalSignals": 68,
+    "totalSignals": 72,
     "newDiscs": 24,
     "newReleases": 18,
-    "newAtStore": 26,
+    "newAtStore": 30,
     "weeksIncluded": 2,
     "quarantinedStores": [],
     "suppressedMassResetEvents": [
@@ -65,14 +65,14 @@
         "count": 245
       },
       {
-        "store": "discgolfdynasty",
-        "date": "2026-08-22",
-        "count": 215
-      },
-      {
         "store": "aceshop",
         "date": "2026-07-24",
         "count": 213
+      },
+      {
+        "store": "discgolfdynasty",
+        "date": "2026-08-22",
+        "count": 211
       },
       {
         "store": "discsor",

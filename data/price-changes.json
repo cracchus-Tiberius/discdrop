@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02T05:02:44.475Z",
+  "generated": "2026-12-03T05:02:02.605Z",
   "summary": {
-    "priceChanges24h": 5,
-    "newDiscs24h": 27,
+    "priceChanges24h": 106,
+    "newDiscs24h": 0,
     "storesChecked": 19
   },
   "timeline": [
@@ -12,19 +12,19 @@
       "storeName": "Discexpress",
       "plastic": "C-Line",
       "oldPrice": 260,
-      "newPrice": 172,
+      "newPrice": 171,
       "pct": -34,
       "date": "2026-11-28",
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/drop-c-line-metalflake-niklas-anttila-creator-series",
       "history": [
         260,
-        260,
         172,
         172,
         172,
         172,
-        172
+        172,
+        171
       ]
     },
     {
@@ -39,12 +39,12 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/s-line-horizon-dd2-dealer-appreciation",
       "history": [
-        236,
         227,
         178,
         178,
         178,
         178,
+        177,
         177
       ]
     },
@@ -61,7 +61,7 @@
       "url": "https://www.discexpress.se/products/dd4-s-line-horizon-notch-rider",
       "history": [
         207,
-        207,
+        183,
         183,
         183,
         183,
