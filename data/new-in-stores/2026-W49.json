@@ -14,12 +14,18 @@
       "plastic": null,
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 211,
+      "price": 297,
       "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 329,
+          "url": "https://www.starframe.no/products/glow-nuance"
+        },
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 211,
+          "price": 297,
           "url": "https://www.discexpress.se/products/nuance-glow"
         },
         {
@@ -41,6 +47,18 @@
       "firstSeenMs": 1796187266585,
       "price": 234,
       "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 259,
+          "url": "https://www.starframe.no/products/z-terminator-first-run"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 239,
+          "url": "https://www.krokholdgs.no/products/z-line-terminator"
+        },
         {
           "store": "discexpress",
           "storeName": "Discexpress",
@@ -64,8 +82,14 @@
       "plastic": "Parallel",
       "edition": null,
       "firstSeenMs": 1796187242237,
-      "price": 306,
+      "price": 307,
       "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 319,
+          "url": "https://www.starframe.no/products/parallel-persona"
+        },
         {
           "store": "nydisk",
           "storeName": "NyDisk",
@@ -75,7 +99,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 306,
+          "price": 307,
           "url": "https://www.discexpress.se/products/persona-parallel"
         },
         {
@@ -97,6 +121,12 @@
       "firstSeenMs": 1796187229335,
       "price": 248,
       "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/dragon-line-gui"
+        },
         {
           "store": "golfdiscer",
           "storeName": "GolfDiscer",
@@ -129,6 +159,12 @@
           "url": "https://aceshop.no/product/crystal-line-sniipy-first-run/"
         },
         {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/snoopy-first-run"
+        },
+        {
           "store": "discshopen",
           "storeName": "DiscShopen",
           "price": 244,
@@ -145,7 +181,7 @@
       "plastic": "Premium",
       "edition": null,
       "firstSeenMs": 1796186562403,
-      "price": 297,
+      "price": 229,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -158,6 +194,12 @@
           "storeName": "Kvam DGS",
           "price": 324,
           "url": "https://kvamdgs.no/products/premium-inner-core"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 229,
+          "url": "https://www.starframe.no/products/baseline-inner-core"
         },
         {
           "store": "discexpress",
@@ -176,13 +218,19 @@
       "plastic": "Hardy",
       "edition": null,
       "firstSeenMs": 1796186562403,
-      "price": 154,
+      "price": 204,
       "stores": [
         {
           "store": "wearediscgolf",
           "storeName": "We Are Disc Golf",
           "price": 204,
           "url": "https://wearediscgolf.no/produkt/hardy-butter/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 209,
+          "url": "https://www.starframe.no/products/hardy-butter"
         },
         {
           "store": "nydisk",
@@ -193,7 +241,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 154,
+          "price": 211,
           "url": "https://www.discexpress.se/products/butter-hardy"
         }
       ]
@@ -214,6 +262,12 @@
           "storeName": "We Are Disc Golf",
           "price": 244,
           "url": "https://wearediscgolf.no/produkt/forged-daytona/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/forgd-daytona"
         },
         {
           "store": "nydisk",
@@ -245,6 +299,12 @@
           "storeName": "Kvam DGS",
           "price": 324,
           "url": "https://kvamdgs.no/products/premium-dune"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 305,
+          "url": "https://www.starframe.no/products/premium-dune"
         }
       ]
     },
@@ -270,6 +330,12 @@
           "storeName": "Kvam DGS",
           "price": 324,
           "url": "https://kvamdgs.no/products/premium-ozone"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 319,
+          "url": "https://www.starframe.no/products/premium-ozone"
         }
       ]
     },
@@ -282,7 +348,7 @@
       "plastic": "Premium",
       "edition": null,
       "firstSeenMs": 1796186562403,
-      "price": 248,
+      "price": 229,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -295,6 +361,12 @@
           "storeName": "Kvam DGS",
           "price": 248,
           "url": "https://kvamdgs.no/products/rubber-canyon"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 229,
+          "url": "https://www.starframe.no/products/rubber-canyon"
         }
       ]
     },
@@ -307,7 +379,7 @@
       "plastic": null,
       "edition": "Ricky Wysocki",
       "firstSeenMs": 1796186562403,
-      "price": 226,
+      "price": 263,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -334,6 +406,24 @@
           "url": "https://www.discgolfdynasty.no/products/esp-hallux-ricky-wysocki-first-run"
         },
         {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 298,
+          "url": "https://frisbeebutikken.no/products/esp-hallux-first-run"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 285,
+          "url": "https://www.starframe.no/products/esp-hallux-first-run-ricky-wysocki"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 268,
+          "url": "https://www.krokholdgs.no/products/esp-hallux-ricky-wysocki-hallux"
+        },
+        {
           "store": "frisbeesor",
           "storeName": "Frisbee Sør",
           "price": 339,
@@ -348,13 +438,13 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 226,
+          "price": 269,
           "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype"
         },
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 300,
+          "price": 301,
           "url": "https://rocketdiscs.com/discraft-hallux"
         },
         {
@@ -374,7 +464,7 @@
       "plastic": null,
       "edition": "Ricky Wysocki",
       "firstSeenMs": 1796186562403,
-      "price": 226,
+      "price": 258,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -401,6 +491,18 @@
           "url": "https://www.discgolfdynasty.no/products/z-colorshift-fossil-ricky-wysocki"
         },
         {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 298,
+          "url": "https://frisbeebutikken.no/products/z-colorshift-fossil-ricky-wysocki"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 268,
+          "url": "https://www.krokholdgs.no/products/ct-swirl-fossil--ricky-wysocki-proto"
+        },
+        {
           "store": "nydisk",
           "storeName": "NyDisk",
           "price": 294,
@@ -409,13 +511,13 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 226,
-          "url": "https://www.discexpress.se/products/fossil-ricky-wysocki-prototype"
+          "price": 259,
+          "url": "https://www.discexpress.se/products/fossil-z-colorshift-first-run-ricky-wysocki"
         },
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 300,
+          "price": 301,
           "url": "https://rocketdiscs.com/discraft-fossil"
         },
         {
@@ -435,13 +537,19 @@
       "plastic": "Parallel",
       "edition": null,
       "firstSeenMs": 1796186562403,
-      "price": 211,
+      "price": 297,
       "stores": [
         {
           "store": "wearediscgolf",
           "storeName": "We Are Disc Golf",
           "price": 304,
           "url": "https://wearediscgolf.no/produkt/parallel-expanse/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 319,
+          "url": "https://www.starframe.no/products/shimmer-parallel-expanse"
         },
         {
           "store": "nydisk",
@@ -452,8 +560,8 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 211,
-          "url": "https://www.discexpress.se/products/coalesce-nebula-ethereal"
+          "price": 297,
+          "url": "https://www.discexpress.se/products/expanse-shimmer-parallel"
         },
         {
           "store": "rocketdiscs",
@@ -472,7 +580,7 @@
       "plastic": "Vex",
       "edition": null,
       "firstSeenMs": 1796186562403,
-      "price": 173,
+      "price": 297,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -481,10 +589,16 @@
           "url": "https://wearediscgolf.no/produkt/parallel-requiem/"
         },
         {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 319,
+          "url": "https://www.starframe.no/products/parallel-requiem"
+        },
+        {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 173,
-          "url": "https://www.discexpress.se/products/requiem-vex-breaker"
+          "price": 297,
+          "url": "https://www.discexpress.se/products/requiem-parallel"
         }
       ]
     },
@@ -512,6 +626,12 @@
           "url": "https://hyzershop.no/products/procyon-premium"
         },
         {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 319,
+          "url": "https://www.starframe.no/products/premium-procyon"
+        },
+        {
           "store": "discexpress",
           "storeName": "Discexpress",
           "price": 297,
@@ -528,7 +648,7 @@
       "plastic": "Supreme",
       "edition": null,
       "firstSeenMs": 1796186562403,
-      "price": 192,
+      "price": 259,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -539,8 +659,14 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 192,
-          "url": "https://www.discexpress.se/products/intent-supreme-first-run"
+          "price": 259,
+          "url": "https://www.discexpress.se/products/intent-supreme-burst"
+        },
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 290,
+          "url": "https://rocketdiscs.com/dynamic-discs-intent"
         }
       ]
     },
@@ -560,6 +686,12 @@
           "storeName": "We Are Disc Golf",
           "price": 234,
           "url": "https://wearediscgolf.no/produkt/lucid-cavalry-first-run/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 259,
+          "url": "https://www.starframe.no/products/lucid-cavalry-first-run"
         },
         {
           "store": "rocketdiscs",
@@ -585,6 +717,12 @@
           "storeName": "We Are Disc Golf",
           "price": 264,
           "url": "https://wearediscgolf.no/produkt/premium-mellow-prototype/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 269,
+          "url": "https://www.starframe.no/products/premium-mellow-prototype"
         },
         {
           "store": "nydisk",
@@ -618,6 +756,18 @@
           "url": "https://wearediscgolf.no/produkt/fuzion-mutiny-1/"
         },
         {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/fuzion-mutiny"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 234,
+          "url": "https://www.krokholdgs.no/products/fuzion-mutiny"
+        },
+        {
           "store": "discexpress",
           "storeName": "Discexpress",
           "price": 221,
@@ -647,6 +797,18 @@
           "storeName": "Arctic Disc",
           "price": 278,
           "url": "https://arcticdisc.no/products/opto-hex-raketen"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/opto-hex-raketen-special-edition"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 234,
+          "url": "https://www.krokholdgs.no/products/opto-hex-raketen-special-edition"
         },
         {
           "store": "nydisk",
@@ -692,6 +854,12 @@
           "url": "https://wearediscgolf.no/produkt/zero-medium-caltrop-special-edition/"
         },
         {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 199,
+          "url": "https://www.starframe.no/products/zero-medium-caltrop-special-edition"
+        },
+        {
           "store": "nydisk",
           "storeName": "NyDisk",
           "price": 214,
@@ -706,7 +874,7 @@
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 204,
+          "price": 205,
           "url": "https://rocketdiscs.com/latitude-64-caltrop"
         },
         {
@@ -759,6 +927,24 @@
           "url": "https://hyzershop.no/products/autopilot-eagle-mcmahon-archetype-series-2"
         },
         {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 228,
+          "url": "https://frisbeebutikken.no/products/electron-autopilot-eagle-mcmahon"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 299,
+          "url": "https://www.starframe.no/products/electron-firm-autopilot-eagle-mcmahon"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 214,
+          "url": "https://www.krokholdgs.no/products/electron-autopilot-eagle-mcmahon-2026"
+        },
+        {
           "store": "frisbeesor",
           "storeName": "Frisbee Sør",
           "price": 319,
@@ -787,7 +973,7 @@
       "plastic": "Proton",
       "edition": "2026",
       "firstSeenMs": 1796186562403,
-      "price": 344,
+      "price": 278,
       "stores": [
         {
           "store": "kvamdgs",
@@ -800,6 +986,12 @@
           "storeName": "Arctic Disc",
           "price": 368,
           "url": "https://arcticdisc.no/products/proton-cypher-circuit-challenge-stamp"
+        },
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 278,
+          "url": "https://frisbeebutikken.no/products/proton-cypher-mvp-circuit-challenge-2026"
         },
         {
           "store": "nydisk",
@@ -818,12 +1010,12 @@
       "plastic": "Moonshine",
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 268,
+      "price": 269,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 268,
+          "price": 269,
           "url": "https://www.discexpress.se/products/stag-elasto-moonshine"
         }
       ]
@@ -837,12 +1029,12 @@
       "plastic": "Moonshine",
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 268,
+      "price": 269,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 268,
+          "price": 269,
           "url": "https://www.discexpress.se/products/hatchet-elasto-moonshine"
         }
       ]
@@ -888,6 +1080,12 @@
           "storeName": "We Are Disc Golf",
           "price": 294,
           "url": "https://wearediscgolf.no/produkt/premium-reach/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 295,
+          "url": "https://www.starframe.no/products/premium-reach"
         },
         {
           "store": "nydisk",
@@ -1013,5 +1211,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-03T05:02:02.930Z"
+  "generated": "2026-12-04T05:05:58.884Z"
 }
