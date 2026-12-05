@@ -88,8 +88,10 @@ test('catalogue edits land inside the right blocks', () => {
 
   const ptSrc = 'const PLASTIC_TYPES = {\n  Alfa: {\n    prefix: [],\n    suffix: [],\n  },\n};\n';
   assert.match(cc.insertPlastics(ptSrc, 'Tefat Discs', ['M1', 'Premium Glow']), /\n  'Tefat Discs': \{\n    prefix: \['Premium Glow', 'M1'\],\n    suffix: \[\],\n  \},\n\};/);
-  // An existing brand gets the plastics it lacks, in front of its own.
+  // An existing brand gets the plastics it lacks, in front of its own. The
+  // plastic is made up: the scout runs these tests after it has edited the
+  // real table, so a real one ("Planty", 2026-12-05) may already be there.
   const clash = "const PLASTIC_TYPES = {\n  'Clash Discs': {\n    prefix: ['Steady'],\n    suffix: [],\n  },\n};\n";
-  assert.match(cc.insertPlastics(clash, 'Clash Discs', ['Planty', 'Premium']), /prefix: \['Planty', 'Steady'\],/);
+  assert.match(cc.insertPlastics(clash, 'Clash Discs', ['Zz Testblend', 'Premium']), /prefix: \['Zz Testblend', 'Steady'\],/);
   assert.strictEqual(cc.insertPlastics(clash, 'Clash Discs', ['Premium']), clash);
 });

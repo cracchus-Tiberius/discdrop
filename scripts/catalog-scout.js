@@ -151,7 +151,8 @@ Return one item per key, using the key exactly as given. Leave mold_name, brand 
 
 // ── 3. Research ──────────────────────────────────────────────────────────────
 
-async function research(client, cand, guess, brands) {
+async function research(client, cand, guess, brands, discs) {
+  const sameBrand = discs.filter((d) => d.brand === guess.brand).map((d) => d.name);
   const titles = cand.titles.map((t) => `- ${t.store}: ${JSON.stringify(t.rawName)} ${t.url}`).join('\n');
   const prompt = `Research a disc golf mold so it can be added to a price comparison catalogue. A first pass guessed: ${JSON.stringify(guess.mold_name)} by ${JSON.stringify(guess.brand)}.
 
@@ -165,11 +166,12 @@ Use web search. Prefer the manufacturer's own website; a large retailer (Infinit
 4. The four flight numbers (speed, glide, turn, fade) as the manufacturer publishes them.
 5. The plastic names that appear in the store titles above (e.g. "Premium", "Forged") — only names that really are this brand's plastics.
 6. Whether the mold name is an ordinary word that could appear in an unrelated product or stamp title (e.g. "Ozone", "Butter", "Intent").
+7. Whether it is really one of the brand's molds we already list under another name — a rename, a relaunch or a regional name (Discmania renamed Tactic to P4). ${sameBrand.length ? `We list these for ${guess.brand}: ${sameBrand.join(', ')}.` : 'We list nothing for this brand yet.'} If it is one of them, put that exact name in "same_as"; otherwise leave it empty.
 
 If you cannot confirm the flight numbers from a source, or it is not a disc golf mold, say so with verdict "reject".
 
 End your answer with one JSON object in a \`\`\`json block:
-{"verdict": "new_mold" | "reject", "mold_name": "", "brand": "", "type": "", "flight": {"speed": 0, "glide": 0, "turn": 0, "fade": 0}, "plastics": [], "generic_word": false, "sources": ["https://..."], "note": "one sentence in Norwegian Bokmål on what the disc is, or why rejected"}`;
+{"verdict": "new_mold" | "reject", "mold_name": "", "brand": "", "type": "", "flight": {"speed": 0, "glide": 0, "turn": 0, "fade": 0}, "plastics": [], "generic_word": false, "same_as": "", "sources": ["https://..."], "note": "one sentence in Norwegian Bokmål on what the disc is, or why rejected"}`;
   const res = await ask(client, {
     model: MODEL,
     max_tokens: 16000,
@@ -345,7 +347,7 @@ async function main() {
   for (const { c, v } of queue.slice(0, MAX_RESEARCH)) {
     let r = null;
     try {
-      r = fake ? fake.research[c.key] || null : await research(client, c, v, brands);
+      r = fake ? fake.research[c.key] || null : await research(client, c, v, brands, discs);
     } catch (err) {
       console.warn(`research failed for ${c.key}: ${err.message}`);
     }
@@ -357,7 +359,11 @@ async function main() {
       continue;
     }
     const allIds = [...discs, ...proposed];
-    const dupe = discs.find((d) => cc.norm(d.name) === cc.norm(r.mold_name) && d.brand === r.brand);
+    // The same mold under its own name, or under the name we list it by
+    // (2026-12-05: Discmania's P4 is the Tactic we already had).
+    const dupe = discs.find(
+      (d) => d.brand === r.brand && [r.mold_name, r.same_as].some((n) => n && cc.norm(d.name) === cc.norm(n)),
+    );
     if (dupe) {
       review[c.key] = { verdict: 'existing_disc', date: TODAY, existing_id: dupe.id, reason: 'research named a disc we have' };
       variants.push({ title: c.titles[0].rawName, storeCount: c.storeCount, existing_id: dupe.id });
