@@ -520,6 +520,11 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   scrapers from BROWSER_HEADERS' spoofed Chrome to the identifying
   'DiscDrop/1.0 (+https://discdrop.net)' that the request names, and take the
   three out of KNOWN_BLOCKED when the check says they answer again.
+  LIFTED 2026-12-04: all three scraped normally on 12-04 and 12-05 (368 /
+  724 / 1065 entries) with the scrapers unchanged — still the spoofed Chrome
+  — so the block went away on its own, before any store answered; out of
+  KNOWN_BLOCKED on Tobba's go. Their prices never left the site. If they
+  time out again, put them back and the 7-day rule handles the rest.
 - Each standalone scrape-*.js tries the store's JSON API first (Shopify products.json
   or WooCommerce wp-json/wc/store/v1/products), falls back to Playwright HTML scraping
   if that's blocked or unavailable.

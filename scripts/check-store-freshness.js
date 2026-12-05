@@ -48,22 +48,6 @@ const KNOWN_BLOCKED = {
     since: '2026-09-08',
     reason: 'discsport.se serves datacenter IPs a reCAPTCHA page; see CLAUDE.md (Scraper -> Discsport)',
   },
-  // The three Mystore stores stopped answering GitHub runners together on
-  // 2026-11-30: every request times out (no 403, no page), from fetch and
-  // Playwright alike, while the other stores answer in a second and Tobba's
-  // own browser loads all three normally (2026-12-02). Asked to be let in.
-  frisbeebutikken: {
-    since: '2026-11-30',
-    reason: 'Mystore drops GitHub runner traffic (timeouts); see CLAUDE.md (Scraper -> Mystore block)',
-  },
-  starframe: {
-    since: '2026-11-30',
-    reason: 'Mystore drops GitHub runner traffic (timeouts); see CLAUDE.md (Scraper -> Mystore block)',
-  },
-  krokhol: {
-    since: '2026-11-30',
-    reason: 'Mystore drops GitHub runner traffic (timeouts); see CLAUDE.md (Scraper -> Mystore block)',
-  },
 };
 
 function parseMaxAgeHours(argv) {
