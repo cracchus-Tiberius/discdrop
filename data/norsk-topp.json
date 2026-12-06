@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05T04:50:13.497Z",
+  "generated": "2026-12-06T04:50:03.014Z",
   "method": "Bestseller orders published by the stores, tied to the catalogue through scraped product URLs; equal weight per store; on at least 2 stores. See scripts/lib/norsk-topp.js.",
   "storesCounted": [
     "wearediscgolf",
@@ -73,7 +73,7 @@
     },
     "starframe": {
       "products": 160,
-      "discs": 70
+      "discs": 69
     },
     "krokhol": {
       "products": 800,
@@ -84,12 +84,12 @@
     {
       "rank": 1,
       "discId": "discmania-fd",
-      "score": 9.417,
+      "score": 9.4,
       "stores": 12,
       "prevRank": 1,
       "ranks": {
         "wearediscgolf": 2,
-        "aceshop": 34,
+        "aceshop": 35,
         "discsor": 15,
         "frisbeesor": 4,
         "kvamdgs": 24,
@@ -143,18 +143,17 @@
     {
       "rank": 4,
       "discId": "latitude-grace",
-      "score": 7.683,
-      "stores": 10,
+      "score": 7.65,
+      "stores": 9,
       "prevRank": 4,
       "ranks": {
         "wearediscgolf": 25,
-        "aceshop": 15,
+        "aceshop": 16,
         "discsor": 8,
         "frisbeesor": 20,
         "arcticdisc": 5,
         "golfdiscer": 2,
         "nydisk": 10,
-        "discgolfdynasty": 60,
         "discexpress": 3,
         "starframe": 1
       }
@@ -162,7 +161,7 @@
     {
       "rank": 5,
       "discId": "innova-firebird",
-      "score": 7.167,
+      "score": 7.183,
       "stores": 11,
       "prevRank": 5,
       "ranks": {
@@ -175,7 +174,7 @@
         "golfdiscer": 26,
         "discgolfdynasty": 4,
         "discexpress": 34,
-        "starframe": 51,
+        "starframe": 50,
         "krokhol": 10
       }
     },
@@ -184,7 +183,7 @@
       "discId": "discmania-md3",
       "score": 5.883,
       "stores": 8,
-      "prevRank": 7,
+      "prevRank": 6,
       "ranks": {
         "wearediscgolf": 21,
         "aceshop": 31,
@@ -201,7 +200,7 @@
       "discId": "innova-mako3",
       "score": 5.817,
       "stores": 7,
-      "prevRank": 6,
+      "prevRank": 7,
       "ranks": {
         "wearediscgolf": 6,
         "frisbeesor": 10,
@@ -249,12 +248,12 @@
     {
       "rank": 10,
       "discId": "latitude-river",
-      "score": 5.367,
+      "score": 5.35,
       "stores": 8,
       "prevRank": 10,
       "ranks": {
         "wearediscgolf": 29,
-        "aceshop": 18,
+        "aceshop": 19,
         "discsor": 11,
         "discgolfdynasty": 23,
         "discexpress": 31,
@@ -265,6 +264,24 @@
     },
     {
       "rank": 11,
+      "discId": "axiom-crave",
+      "score": 5.25,
+      "stores": 9,
+      "prevRank": 14,
+      "ranks": {
+        "aceshop": 38,
+        "discshopen": 28,
+        "kvamdgs": 5,
+        "arcticdisc": 19,
+        "nydisk": 15,
+        "discgolfdynasty": 48,
+        "ugglans": 24,
+        "starframe": 13,
+        "krokhol": 44
+      }
+    },
+    {
+      "rank": 12,
       "discId": "mvp-pixel",
       "score": 5.183,
       "stores": 7,
@@ -280,7 +297,7 @@
       }
     },
     {
-      "rank": 12,
+      "rank": 13,
       "discId": "innova-teebird",
       "score": 5.083,
       "stores": 8,
@@ -297,7 +314,7 @@
       }
     },
     {
-      "rank": 13,
+      "rank": 14,
       "discId": "innova-destroyer",
       "score": 4.933,
       "stores": 8,
@@ -311,23 +328,6 @@
         "discexpress": 32,
         "ugglans": 7,
         "krokhol": 18
-      }
-    },
-    {
-      "rank": 14,
-      "discId": "axiom-crave",
-      "score": 4.867,
-      "stores": 8,
-      "prevRank": 14,
-      "ranks": {
-        "discshopen": 28,
-        "kvamdgs": 5,
-        "arcticdisc": 19,
-        "nydisk": 15,
-        "discgolfdynasty": 48,
-        "ugglans": 24,
-        "starframe": 13,
-        "krokhol": 44
       }
     },
     {
@@ -366,15 +366,15 @@
       "discId": "innova-leopard",
       "score": 4.567,
       "stores": 8,
-      "prevRank": 18,
+      "prevRank": 17,
       "ranks": {
         "wearediscgolf": 20,
-        "aceshop": 22,
+        "aceshop": 23,
         "discsor": 38,
         "frisbeesor": 7,
         "discgolfdynasty": 13,
         "discexpress": 44,
-        "starframe": 55,
+        "starframe": 54,
         "krokhol": 15
       }
     },
@@ -383,7 +383,7 @@
       "discId": "axiom-hex",
       "score": 4.55,
       "stores": 6,
-      "prevRank": 17,
+      "prevRank": 18,
       "ranks": {
         "discsor": 4,
         "kvamdgs": 7,

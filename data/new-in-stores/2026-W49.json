@@ -406,6 +406,12 @@
           "url": "https://www.discgolfdynasty.no/products/esp-hallux-ricky-wysocki-first-run"
         },
         {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 298,
+          "url": "https://frisbeebutikken.no/products/esp-hallux-first-run"
+        },
+        {
           "store": "starframe",
           "storeName": "Starframe",
           "price": 285,
@@ -432,7 +438,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 270,
+          "price": 269,
           "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype"
         },
         {
@@ -1023,12 +1029,12 @@
       "plastic": "Moonshine",
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 270,
+      "price": 269,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 270,
+          "price": 269,
           "url": "https://www.discexpress.se/products/stag-elasto-moonshine"
         }
       ]
@@ -1042,7 +1048,7 @@
       "plastic": "Elasto",
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 270,
+      "price": 269,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -1053,7 +1059,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 270,
+          "price": 269,
           "url": "https://www.discexpress.se/products/hatchet-elasto-moonshine"
         }
       ]
@@ -1249,5 +1255,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-05T04:50:28.676Z"
+  "generated": "2026-12-06T04:50:22.063Z"
 }
