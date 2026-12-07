@@ -438,7 +438,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 269,
+          "price": 270,
           "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype"
         },
         {
@@ -665,7 +665,7 @@
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 292,
+          "price": 291,
           "url": "https://rocketdiscs.com/dynamic-discs-intent"
         }
       ]
@@ -1029,12 +1029,12 @@
       "plastic": "Moonshine",
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 269,
+      "price": 270,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 269,
+          "price": 270,
           "url": "https://www.discexpress.se/products/stag-elasto-moonshine"
         }
       ]
@@ -1048,7 +1048,7 @@
       "plastic": "Elasto",
       "edition": null,
       "firstSeenMs": 1796187266585,
-      "price": 269,
+      "price": 270,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -1059,7 +1059,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 269,
+          "price": 270,
           "url": "https://www.discexpress.se/products/hatchet-elasto-moonshine"
         }
       ]
@@ -1254,6 +1254,6 @@
       ]
     }
   ],
-  "frozen": false,
-  "generated": "2026-12-06T04:50:22.063Z"
+  "frozen": true,
+  "generated": "2026-12-07T04:53:57.887Z"
 }

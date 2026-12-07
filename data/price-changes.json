@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T04:50:21.739Z",
+  "generated": "2026-12-07T04:53:57.508Z",
   "summary": {
-    "priceChanges24h": 3,
+    "priceChanges24h": 0,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
@@ -15,13 +15,13 @@
       "newPrice": 229,
       "pct": -23,
       "date": "2026-12-04",
-      "bucket": "earlier-this-week",
+      "bucket": "last-week",
       "url": "https://www.starframe.no/products/baseline-inner-core",
       "history": [
         298,
         298,
-        298,
         297,
+        229,
         229,
         229,
         229
@@ -36,13 +36,13 @@
       "newPrice": 278,
       "pct": -19,
       "date": "2026-12-04",
-      "bucket": "earlier-this-week",
+      "bucket": "last-week",
       "url": "https://frisbeebutikken.no/products/proton-cypher-mvp-circuit-challenge-2026",
       "history": [
         344,
         344,
         344,
-        344,
+        278,
         278,
         278,
         278
@@ -57,13 +57,13 @@
       "newPrice": 229,
       "pct": -8,
       "date": "2026-12-04",
-      "bucket": "earlier-this-week",
+      "bucket": "last-week",
       "url": "https://www.starframe.no/products/rubber-canyon",
       "history": [
         248,
         248,
         248,
-        248,
+        229,
         229,
         229,
         229

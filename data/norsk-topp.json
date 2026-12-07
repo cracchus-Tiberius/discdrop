@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T04:50:03.014Z",
+  "generated": "2026-12-07T04:53:40.545Z",
   "method": "Bestseller orders published by the stores, tied to the catalogue through scraped product URLs; equal weight per store; on at least 2 stores. See scripts/lib/norsk-topp.js.",
   "storesCounted": [
     "wearediscgolf",
@@ -105,14 +105,14 @@
     {
       "rank": 2,
       "discId": "discraft-buzzz",
-      "score": 8.55,
+      "score": 8.533,
       "stores": 11,
       "prevRank": 2,
       "ranks": {
         "wearediscgolf": 14,
         "aceshop": 11,
         "discsor": 2,
-        "discshopen": 44,
+        "discshopen": 45,
         "frisbeesor": 13,
         "kvamdgs": 3,
         "golfdiscer": 9,
@@ -161,7 +161,7 @@
     {
       "rank": 5,
       "discId": "innova-firebird",
-      "score": 7.183,
+      "score": 7.167,
       "stores": 11,
       "prevRank": 5,
       "ranks": {
@@ -170,7 +170,7 @@
         "discshopen": 18,
         "frisbeesor": 2,
         "kvamdgs": 26,
-        "arcticdisc": 41,
+        "arcticdisc": 42,
         "golfdiscer": 26,
         "discgolfdynasty": 4,
         "discexpress": 34,
@@ -214,14 +214,14 @@
     {
       "rank": 8,
       "discId": "innova-wraith",
-      "score": 5.45,
+      "score": 5.433,
       "stores": 9,
       "prevRank": 8,
       "ranks": {
         "wearediscgolf": 9,
         "discshopen": 17,
         "frisbeesor": 19,
-        "arcticdisc": 39,
+        "arcticdisc": 40,
         "nydisk": 30,
         "discgolfdynasty": 43,
         "ugglans": 22,
@@ -267,7 +267,7 @@
       "discId": "axiom-crave",
       "score": 5.25,
       "stores": 9,
-      "prevRank": 14,
+      "prevRank": 11,
       "ranks": {
         "aceshop": 38,
         "discshopen": 28,
@@ -285,7 +285,7 @@
       "discId": "mvp-pixel",
       "score": 5.183,
       "stores": 7,
-      "prevRank": 11,
+      "prevRank": 12,
       "ranks": {
         "wearediscgolf": 18,
         "discshopen": 3,
@@ -301,7 +301,7 @@
       "discId": "innova-teebird",
       "score": 5.083,
       "stores": 8,
-      "prevRank": 12,
+      "prevRank": 13,
       "ranks": {
         "wearediscgolf": 10,
         "aceshop": 6,
@@ -316,13 +316,13 @@
     {
       "rank": 14,
       "discId": "innova-destroyer",
-      "score": 4.933,
+      "score": 4.917,
       "stores": 8,
-      "prevRank": 13,
+      "prevRank": 14,
       "ranks": {
         "wearediscgolf": 19,
         "discsor": 39,
-        "arcticdisc": 38,
+        "arcticdisc": 39,
         "nydisk": 12,
         "discgolfdynasty": 27,
         "discexpress": 32,

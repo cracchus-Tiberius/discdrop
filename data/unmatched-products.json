@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T04:50:03.014Z",
+  "lastUpdated": "2026-12-07T04:53:40.545Z",
   "products": [
     {
       "store": "discsport",
@@ -3331,7 +3331,7 @@
       "rawName": "Black Hole Pro HD + Transit Bag",
       "price": 2799,
       "url": "https://hyzershop.no/products/black-hole-pro-hd-transit-bag",
-      "inStock": true
+      "inStock": false
     },
     {
       "store": "hyzershop",
@@ -5904,76 +5904,6 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "Kasta Set Moomin",
-      "price": 599,
-      "url": "https://frisbeebutikken.no/products/kasta-set-moomin",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Lux Vapor Function - Special Edition",
-      "price": 229,
-      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "MVP Lunar Module - Kurvlys",
-      "price": 179,
-      "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "K1 Grind Älva",
-      "price": 219,
-      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NEO Function",
-      "price": 219,
-      "url": "https://frisbeebutikken.no/products/neo-function",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Driver",
-      "price": 199,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-driver",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Midrange",
-      "price": 199,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-midrange",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Putter",
-      "price": 199,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-putter",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "NERF Soft Flight Starter Kit",
-      "price": 549,
-      "url": "https://frisbeebutikken.no/products/nerf-soft-flight-starter-kit",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Special Blend Passion - Paige Pierce v2",
-      "price": 279,
-      "url": "https://frisbeebutikken.no/products/special-blend-passion-paige-pierce-2",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "Ultrium Amulet",
       "price": 181,
       "url": "https://frisbeebutikken.no/products/ultrium-amulet",
@@ -5991,6 +5921,13 @@
       "rawName": "Ultrium Titan",
       "price": 181,
       "url": "https://frisbeebutikken.no/products/ultrium-titan",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Special Blend Passion - Paige Pierce v2",
+      "price": 279,
+      "url": "https://frisbeebutikken.no/products/special-blend-passion-paige-pierce-2",
       "inStock": true
     },
     {
@@ -7508,7 +7445,7 @@
     {
       "store": "discexpress",
       "rawName": "Pine Elasto Moonshine",
-      "price": 228,
+      "price": 229,
       "url": "https://www.discexpress.se/products/pine-elasto-moonshine",
       "inStock": true
     },
@@ -7522,21 +7459,21 @@
     {
       "store": "discexpress",
       "rawName": "HYZR One + Swing Camera - Simulatorpaket",
-      "price": 24462,
+      "price": 24465,
       "url": "https://www.discexpress.se/products/hyzr-one-swing-camera-simulatorpaket",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "HYZR Premium Impact Screen 3x2m - Disc Golf Simulatorduk",
-      "price": 4138,
+      "price": 4139,
       "url": "https://www.discexpress.se/products/hyzr-premium-impact-screen-3x2m-disc-golf-simulatorduk",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Discgolfsimulator: Gameproofer Black Deal",
-      "price": 4202,
+      "price": 4203,
       "url": "https://www.discexpress.se/products/discgolfsimulator-gameproof-disc-nat",
       "inStock": true
     },
@@ -7634,7 +7571,7 @@
     {
       "store": "discexpress",
       "rawName": "GameProofer eTAG",
-      "price": 2580,
+      "price": 2581,
       "url": "https://www.discexpress.se/products/gameproofer-etag",
       "inStock": true
     },
@@ -8054,7 +7991,7 @@
     {
       "store": "discexpress",
       "rawName": "Voyager - James Conrad Signature Edition",
-      "price": 1902,
+      "price": 1903,
       "url": "https://www.discexpress.se/products/voyager-james-conrad-signature-edition",
       "inStock": false
     },
@@ -8082,7 +8019,7 @@
     {
       "store": "discexpress",
       "rawName": "Innova DisCatcher Traveler Basket",
-      "price": 1424,
+      "price": 1425,
       "url": "https://www.discexpress.se/products/innova-discatcher-traveler-basket",
       "inStock": true
     },
@@ -8103,14 +8040,14 @@
     {
       "store": "discexpress",
       "rawName": "Buzzz SuperColor - Dark Star Orchestra Terrapin",
-      "price": 228,
+      "price": 229,
       "url": "https://www.discexpress.se/products/buzzz-supercolor-dark-star-orchestra-terrapin",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Buzzz SuperColor - Dark Star Ochestra Beetle",
-      "price": 228,
+      "price": 229,
       "url": "https://www.discexpress.se/products/buzzz-supercolor-dark-star-ochestra-beetle",
       "inStock": true
     },
@@ -8299,7 +8236,7 @@
     {
       "store": "discexpress",
       "rawName": "Luxury E5 Backpack",
-      "price": 1902,
+      "price": 1903,
       "url": "https://www.discexpress.se/products/core-pro-e5-backpack",
       "inStock": true
     },
@@ -8404,7 +8341,7 @@
     {
       "store": "discexpress",
       "rawName": "Älva K1 - Moomin Group (Moomin)",
-      "price": 228,
+      "price": 229,
       "url": "https://www.discexpress.se/products/alva-k1-grind-copy",
       "inStock": true
     },
@@ -8432,7 +8369,7 @@
     {
       "store": "discexpress",
       "rawName": "Berry Planty",
-      "price": 228,
+      "price": 229,
       "url": "https://www.discexpress.se/products/berry-steady-copy",
       "inStock": true
     },
@@ -8530,7 +8467,7 @@
     {
       "store": "discexpress",
       "rawName": "Upper Park The Rebel 2025",
-      "price": 2858,
+      "price": 2859,
       "url": "https://www.discexpress.se/products/upper-park-the-rebel-2025",
       "inStock": true
     },
@@ -8677,14 +8614,14 @@
     {
       "store": "discexpress",
       "rawName": "ZÜCA - Insert Bag, black (Compact Disc Golf)",
-      "price": 859,
+      "price": 860,
       "url": "https://www.discexpress.se/products/zuca-insert-bag-black-compact-disc-golf",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "GRIPeq MB-PX1 - Paul McBeth",
-      "price": 3814,
+      "price": 3815,
       "url": "https://www.discexpress.se/products/grip-eq-mb-px1",
       "inStock": true
     },
@@ -8782,7 +8719,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Compact Disc Golf Cart",
-      "price": 3058,
+      "price": 3059,
       "url": "https://www.discexpress.se/products/zuca-compact-disc-golf-cart",
       "inStock": false
     },
@@ -8817,7 +8754,7 @@
     {
       "store": "discexpress",
       "rawName": "Disc Doctor 2.0 Repair Tool",
-      "price": 228,
+      "price": 229,
       "url": "https://www.discexpress.se/products/copy-of-disc-doctor-2-0-repair-tool",
       "inStock": false
     },
@@ -9111,7 +9048,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack LG Bag  (Only Insert Bag)",
-      "price": 1337,
+      "price": 1338,
       "url": "https://www.discexpress.se/products/zuca-trekker-lg-bag",
       "inStock": false
     },
@@ -9223,14 +9160,14 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart LG",
-      "price": 3249,
+      "price": 3250,
       "url": "https://www.discexpress.se/products/backpack-cart-lg",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart and Insert Bag",
-      "price": 4014,
+      "price": 4015,
       "url": "https://www.discexpress.se/products/zuca-all-terrain-backpack-cart-with-insert",
       "inStock": true
     },
@@ -9328,7 +9265,7 @@
     {
       "store": "discexpress",
       "rawName": "Prodigy - BP-2 V3",
-      "price": 859,
+      "price": 860,
       "url": "https://www.discexpress.se/products/prodigy-bp-2-v2",
       "inStock": false
     },
@@ -9552,77 +9489,77 @@
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
@@ -10217,21 +10154,21 @@
     {
       "store": "rocketdiscs",
       "rawName": "Jawbreaker Z FLX Glide",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/discraft-glide",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Jawbreaker Z FLX Glide",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/discraft-glide",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Jawbreaker Z FLX Glide",
-      "price": 268,
+      "price": 267,
       "url": "https://rocketdiscs.com/discraft-glide",
       "inStock": true
     },
@@ -10623,532 +10560,532 @@
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Classic Supreme Orbit Sockibomb Slammer",
-      "price": 182,
+      "price": 181,
       "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer",
       "inStock": true
     },
@@ -13962,7 +13899,7 @@
     {
       "store": "ugglans",
       "rawName": "K1 Älva - Moomin Group",
-      "price": 228,
+      "price": 229,
       "url": "https://ugglansdiscgolf.se/products/k1-alva-moomin-group",
       "inStock": false
     },
@@ -14025,7 +13962,7 @@
     {
       "store": "ugglans",
       "rawName": "SIGR Balder",
-      "price": 2293,
+      "price": 2294,
       "url": "https://ugglansdiscgolf.se/products/sigr-balder",
       "inStock": false
     },
@@ -14137,7 +14074,7 @@
     {
       "store": "ugglans",
       "rawName": "Prodigy Apex XL",
-      "price": 2380,
+      "price": 2381,
       "url": "https://ugglansdiscgolf.se/products/prodigy-apex-xl",
       "inStock": true
     },
@@ -14263,7 +14200,7 @@
     {
       "store": "discace",
       "rawName": "Evolvent Discs Readiness Apex-80",
-      "price": 228,
+      "price": 229,
       "url": "https://discaceofsweden.com/produkt/evolvent-discs-readiness-apex-80/",
       "inStock": true
     },
@@ -14277,7 +14214,7 @@
     {
       "store": "discace",
       "rawName": "Clash Discs Berry Special Blend",
-      "price": 228,
+      "price": 229,
       "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/",
       "inStock": true
     }
