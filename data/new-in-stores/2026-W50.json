@@ -1,0 +1,30 @@
+{
+  "isoWeek": "2026-W50",
+  "year": 2026,
+  "weekNumber": 50,
+  "startDate": "2026-12-07",
+  "endDate": "2026-12-13",
+  "signals": [
+    {
+      "discId": "discraft-venom",
+      "name": "Venom",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Titanium",
+      "edition": null,
+      "firstSeenMs": 1796704806917,
+      "price": 269,
+      "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 269,
+          "url": "https://www.starframe.no/products/titanium-venom"
+        }
+      ]
+    }
+  ],
+  "frozen": false,
+  "generated": "2026-12-08T04:50:48.113Z"
+}

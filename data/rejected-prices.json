@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T04:55:17.351Z",
+  "generated": "2026-12-08T04:52:24.449Z",
   "bounds": {
     "min": 50,
     "max": 600
@@ -13,16 +13,16 @@
       "price": 2799,
       "reason": "above-max",
       "url": "https://hyzershop.no/products/odin",
-      "lastScraped": "2026-12-07T04:37:24.000Z"
+      "lastScraped": "2026-12-08T04:34:00.983Z"
     },
     {
       "discId": "streamline-range",
       "discName": "Streamline Range",
       "store": "discexpress",
-      "price": 955,
+      "price": 957,
       "reason": "above-max",
       "url": "https://www.discexpress.se/products/range-finder-lite",
-      "lastScraped": "2026-12-07T04:44:52.631Z"
+      "lastScraped": "2026-12-08T04:42:00.929Z"
     },
     {
       "discId": "latitude-core",
@@ -31,7 +31,7 @@
       "price": 799,
       "reason": "above-max",
       "url": "https://golfdiscer.no/products/latitude-64-core-bag",
-      "lastScraped": "2026-12-07T04:44:15.582Z"
+      "lastScraped": "2026-12-08T04:40:56.748Z"
     },
     {
       "discId": "latitude-core",
