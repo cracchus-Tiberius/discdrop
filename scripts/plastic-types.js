@@ -76,6 +76,7 @@ const PLASTIC_TYPES = {
   },
   'Dynamic Discs': {
     prefix: [
+      'Classic Supreme Orbit',
       'Lucid Air', 'Lucid Ice', 'Lucid X',
       'Fuzion Air', 'Fuzion X',
       'Classic Soft', 'Classic Burst', 'Classic Blend',
@@ -108,6 +109,7 @@ const PLASTIC_TYPES = {
   },
   'Westside Discs': {
     prefix: [
+      'Elasto Moonshine', 'VIP-X Orbit',
       'VIP X Moonshine', 'VIP Ice', 'VIP Air', 'VIP Glimmer', 'VIP Moonshine',
       'BT Burst Swan Soft', 'BT Soft', 'BT Medium', 'BT Hard',
       'Magic Super Soft', 'Voodoo Super Soft', 'Stupid Soft',
@@ -120,6 +122,7 @@ const PLASTIC_TYPES = {
   },
   Discraft: {
     prefix: [
+      'Z Jawbreaker',
       'Tour Series Swirly ESP', 'Tour Series Z Swirl', 'Tour Series ESP', 'Tour Series',
       'CryZtal FLX Sparkle', 'CryZtal Glo FLX', 'CryZtal Glo', 'CryZtal FLX',
       'CryZtal Sparkle', 'CryZtal', 'Cryztal',
@@ -264,7 +267,7 @@ const PLASTIC_TYPES = {
     suffix: [],
   },
   'Finish Line Discs': {
-    prefix: ['Forged'],
+    prefix: ['Composite', 'Forged'],
     suffix: [],
   },
 };
