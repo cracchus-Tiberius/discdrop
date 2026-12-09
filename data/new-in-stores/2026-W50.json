@@ -6,6 +6,82 @@
   "endDate": "2026-12-13",
   "signals": [
     {
+      "discId": "mvp-uplink",
+      "name": "Uplink",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Eclipse",
+      "edition": null,
+      "firstSeenMs": 1796791737297,
+      "price": 288,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 288,
+          "url": "https://www.discexpress.se/products/uplink-eclipse-plc"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-reactor",
+      "name": "Reactor",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1796791737297,
+      "price": 297,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 297,
+          "url": "https://www.discexpress.se/products/reactor-fission-plc"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-resistor",
+      "name": "Resistor",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Neutron",
+      "edition": null,
+      "firstSeenMs": 1796791737297,
+      "price": 269,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 269,
+          "url": "https://www.discexpress.se/products/resistor-neutron-plc"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-mayhem",
+      "name": "Mayhem",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1796791737297,
+      "price": 297,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 297,
+          "url": "https://www.discexpress.se/products/mayhem-fission-plc"
+        }
+      ]
+    },
+    {
       "discId": "discraft-venom",
       "name": "Venom",
       "brand": "Discraft",
@@ -26,5 +102,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-08T04:50:48.113Z"
+  "generated": "2026-12-09T04:58:32.666Z"
 }
