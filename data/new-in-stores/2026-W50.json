@@ -6,6 +6,44 @@
   "endDate": "2026-12-13",
   "signals": [
     {
+      "discId": "innova-gorgon",
+      "name": "Gorgon",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Halo Champion",
+      "edition": null,
+      "firstSeenMs": 1796877706640,
+      "price": 304,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/halo-champion-gorgon/"
+        }
+      ]
+    },
+    {
+      "discId": "innova-charger",
+      "name": "Charger",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Champion",
+      "edition": null,
+      "firstSeenMs": 1796877706640,
+      "price": 274,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 274,
+          "url": "https://wearediscgolf.no/produkt/champion-proto-glow-charger/"
+        }
+      ]
+    },
+    {
       "discId": "mvp-uplink",
       "name": "Uplink",
       "brand": "MVP",
@@ -14,13 +52,51 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 288,
+      "price": 287,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 288,
+          "price": 287,
           "url": "https://www.discexpress.se/products/uplink-eclipse-plc"
+        }
+      ]
+    },
+    {
+      "discId": "dynamic-escape",
+      "name": "Escape",
+      "brand": "Dynamic Discs",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Supreme",
+      "edition": null,
+      "firstSeenMs": 1796878418139,
+      "price": 259,
+      "stores": [
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 259,
+          "url": "https://www.discexpress.se/products/escape-supreme"
+        }
+      ]
+    },
+    {
+      "discId": "innova-teebird",
+      "name": "Teebird",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Halo Star",
+      "edition": null,
+      "firstSeenMs": 1796877706640,
+      "price": 304,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/halo-star-teebird/"
         }
       ]
     },
@@ -52,12 +128,12 @@
       "plastic": "Neutron",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 269,
+      "price": 268,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 269,
+          "price": 268,
           "url": "https://www.discexpress.se/products/resistor-neutron-plc"
         }
       ]
@@ -102,5 +178,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-09T04:58:32.666Z"
+  "generated": "2026-12-10T05:02:47.560Z"
 }
