@@ -52,12 +52,12 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 287,
+      "price": 286,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 287,
+          "price": 286,
           "url": "https://www.discexpress.se/products/uplink-eclipse-plc"
         }
       ]
@@ -71,12 +71,12 @@
       "plastic": "Supreme",
       "edition": null,
       "firstSeenMs": 1796878418139,
-      "price": 259,
+      "price": 258,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 259,
+          "price": 258,
           "url": "https://www.discexpress.se/products/escape-supreme"
         }
       ]
@@ -109,12 +109,12 @@
       "plastic": "Fission",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 297,
+      "price": 296,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 297,
+          "price": 296,
           "url": "https://www.discexpress.se/products/reactor-fission-plc"
         }
       ]
@@ -128,12 +128,12 @@
       "plastic": "Neutron",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 268,
+      "price": 267,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 268,
+          "price": 267,
           "url": "https://www.discexpress.se/products/resistor-neutron-plc"
         }
       ]
@@ -147,12 +147,12 @@
       "plastic": "Fission",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 297,
+      "price": 296,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 297,
+          "price": 296,
           "url": "https://www.discexpress.se/products/mayhem-fission-plc"
         }
       ]
@@ -178,5 +178,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-10T05:02:47.560Z"
+  "generated": "2026-12-11T05:03:06.583Z"
 }

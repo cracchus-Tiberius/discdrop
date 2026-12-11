@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T05:05:32.721Z",
+  "generated": "2026-12-11T05:06:28.331Z",
   "bounds": {
     "min": 50,
     "max": 600
@@ -13,16 +13,16 @@
       "price": 2799,
       "reason": "above-max",
       "url": "https://hyzershop.no/products/odin",
-      "lastScraped": "2026-12-10T04:41:46.640Z"
+      "lastScraped": "2026-12-11T04:40:23.340Z"
     },
     {
       "discId": "streamline-range",
       "discName": "Streamline Range",
       "store": "discexpress",
-      "price": 950,
+      "price": 946,
       "reason": "above-max",
       "url": "https://www.discexpress.se/products/range-finder-lite",
-      "lastScraped": "2026-12-10T04:53:38.139Z"
+      "lastScraped": "2026-12-11T04:53:41.197Z"
     },
     {
       "discId": "latitude-core",
@@ -31,7 +31,7 @@
       "price": 799,
       "reason": "above-max",
       "url": "https://golfdiscer.no/products/latitude-64-core-bag",
-      "lastScraped": "2026-12-10T04:52:39.992Z"
+      "lastScraped": "2026-12-11T04:53:00.766Z"
     },
     {
       "discId": "latitude-core",
@@ -40,7 +40,7 @@
       "price": 729,
       "reason": "above-max",
       "url": "https://www.frisbeesor.no/produkt/latitude-64-core/",
-      "lastScraped": "2026-12-07T04:44:17.706Z"
+      "lastScraped": "2026-12-11T04:53:03.426Z"
     },
     {
       "discId": "discraft-raptor",
@@ -49,7 +49,7 @@
       "price": 659,
       "reason": "above-max",
       "url": "https://www.frisbeesor.no/produkt/discraft-3-disk-forundringspakke-ink-athena-eller-cpt-raptor/",
-      "lastScraped": "2026-12-07T04:44:17.706Z"
+      "lastScraped": "2026-12-11T04:53:03.426Z"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-10T05:02:47.560Z",
+  "generated": "2026-12-11T05:03:06.583Z",
   "currentIsoWeek": "2026-W50",
   "summary": {
-    "totalSignals": 66,
+    "totalSignals": 55,
     "newDiscs": 24,
-    "newReleases": 11,
-    "newAtStore": 31,
+    "newReleases": 10,
+    "newAtStore": 21,
     "weeksIncluded": 3,
     "quarantinedStores": [],
     "suppressedMassResetEvents": [
       {
         "store": "rocketdiscs",
         "date": "2026-07-24",
-        "count": 1483
+        "count": 1485
       },
       {
         "store": "discsport",
@@ -42,7 +42,7 @@
       {
         "store": "ugglans",
         "date": "2026-07-26",
-        "count": 765
+        "count": 760
       },
       {
         "store": "starframe",
