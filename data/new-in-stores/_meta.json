@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-11T05:03:06.583Z",
+  "generated": "2026-12-12T04:56:33.211Z",
   "currentIsoWeek": "2026-W50",
   "summary": {
-    "totalSignals": 55,
+    "totalSignals": 58,
     "newDiscs": 24,
     "newReleases": 10,
-    "newAtStore": 21,
+    "newAtStore": 24,
     "weeksIncluded": 3,
     "quarantinedStores": [],
     "suppressedMassResetEvents": [
@@ -32,7 +32,7 @@
       {
         "store": "wearediscgolf",
         "date": "2026-07-24",
-        "count": 850
+        "count": 852
       },
       {
         "store": "nydisk",
@@ -42,7 +42,7 @@
       {
         "store": "ugglans",
         "date": "2026-07-26",
-        "count": 760
+        "count": 757
       },
       {
         "store": "starframe",
@@ -82,7 +82,7 @@
       {
         "store": "frisbeebutikken",
         "date": "2026-08-04",
-        "count": 148
+        "count": 154
       },
       {
         "store": "arcticdisc",
@@ -122,12 +122,12 @@
       {
         "store": "wearediscgolf",
         "date": "2026-07-26",
-        "count": 41
+        "count": 42
       },
       {
         "store": "wearediscgolf",
         "date": "2026-09-04",
-        "count": 39
+        "count": 38
       },
       {
         "store": "starframe",

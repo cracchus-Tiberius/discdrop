@@ -1,32 +1,10 @@
 {
-  "generated": "2026-12-11T05:03:06.263Z",
+  "generated": "2026-12-12T04:56:32.819Z",
   "summary": {
-    "priceChanges24h": 0,
+    "priceChanges24h": 5,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
-  "timeline": [
-    {
-      "discId": "prodigy-a5",
-      "store": "frisbeebutikken",
-      "storeName": "Frisbeebutikken",
-      "plastic": "300",
-      "oldPrice": 234,
-      "newPrice": 218,
-      "pct": -7,
-      "date": "2026-12-06",
-      "bucket": "last-week",
-      "url": "https://frisbeebutikken.no/products/300-a5-ultra-soft",
-      "history": [
-        234,
-        218,
-        218,
-        218,
-        218,
-        218,
-        218
-      ]
-    }
-  ],
-  "totalDrops": 1
+  "timeline": [],
+  "totalDrops": 0
 }

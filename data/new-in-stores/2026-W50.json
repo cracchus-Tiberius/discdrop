@@ -14,13 +14,19 @@
       "plastic": "Halo Champion",
       "edition": null,
       "firstSeenMs": 1796877706640,
-      "price": 304,
+      "price": 294,
       "stores": [
         {
           "store": "wearediscgolf",
           "storeName": "We Are Disc Golf",
           "price": 304,
           "url": "https://wearediscgolf.no/produkt/halo-champion-gorgon/"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 294,
+          "url": "https://www.krokholdgs.no/products/halo-champion-gorgon"
         }
       ]
     },
@@ -33,13 +39,19 @@
       "plastic": "Champion",
       "edition": null,
       "firstSeenMs": 1796877706640,
-      "price": 274,
+      "price": 269,
       "stores": [
         {
           "store": "wearediscgolf",
           "storeName": "We Are Disc Golf",
           "price": 274,
           "url": "https://wearediscgolf.no/produkt/champion-proto-glow-charger/"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 269,
+          "url": "https://www.krokholdgs.no/products/champion-proto-glow-charger"
         }
       ]
     },
@@ -52,13 +64,70 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 286,
+      "price": 288,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 286,
+          "price": 288,
           "url": "https://www.discexpress.se/products/uplink-eclipse-plc"
+        }
+      ]
+    },
+    {
+      "discId": "dynamic-felon",
+      "name": "Felon",
+      "brand": "Dynamic Discs",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Lucid",
+      "edition": null,
+      "firstSeenMs": 1797050728181,
+      "price": 234,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 234,
+          "url": "https://www.krokholdgs.no/products/lucid-felon"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-crave",
+      "name": "Crave",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Plasma",
+      "edition": null,
+      "firstSeenMs": 1797050689923,
+      "price": 288,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 288,
+          "url": "https://frisbeebutikken.no/products/plasma-crave2"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-dimension",
+      "name": "Dimension",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1797050689923,
+      "price": 288,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 288,
+          "url": "https://frisbeebutikken.no/products/fission-dimension"
         }
       ]
     },
@@ -71,12 +140,12 @@
       "plastic": "Supreme",
       "edition": null,
       "firstSeenMs": 1796878418139,
-      "price": 258,
+      "price": 259,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 258,
+          "price": 259,
           "url": "https://www.discexpress.se/products/escape-supreme"
         }
       ]
@@ -90,13 +159,19 @@
       "plastic": "Halo Star",
       "edition": null,
       "firstSeenMs": 1796877706640,
-      "price": 304,
+      "price": 294,
       "stores": [
         {
           "store": "wearediscgolf",
           "storeName": "We Are Disc Golf",
           "price": 304,
           "url": "https://wearediscgolf.no/produkt/halo-star-teebird/"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 294,
+          "url": "https://www.krokholdgs.no/products/halo-star-teebird"
         }
       ]
     },
@@ -109,12 +184,12 @@
       "plastic": "Fission",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 296,
+      "price": 297,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 296,
+          "price": 297,
           "url": "https://www.discexpress.se/products/reactor-fission-plc"
         }
       ]
@@ -128,12 +203,12 @@
       "plastic": "Neutron",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 267,
+      "price": 269,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 267,
+          "price": 269,
           "url": "https://www.discexpress.se/products/resistor-neutron-plc"
         }
       ]
@@ -147,12 +222,12 @@
       "plastic": "Fission",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 296,
+      "price": 297,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 296,
+          "price": 297,
           "url": "https://www.discexpress.se/products/mayhem-fission-plc"
         }
       ]
@@ -178,5 +253,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-11T05:03:06.583Z"
+  "generated": "2026-12-12T04:56:33.211Z"
 }
