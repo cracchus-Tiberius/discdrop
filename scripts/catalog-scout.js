@@ -361,8 +361,10 @@ async function main() {
     const allIds = [...discs, ...proposed];
     // The same mold under its own name, or under the name we list it by
     // (2026-12-05: Discmania's P4 is the Tactic we already had).
+    const squash = (x) => cc.norm(x).replace(/ /g, '');
     const dupe = discs.find(
-      (d) => d.brand === r.brand && [r.mold_name, r.same_as].some((n) => n && cc.norm(d.name) === cc.norm(n)),
+      // Spaces and punctuation ignored: "Captain's Caliber" is our "Captains Caliber".
+      (d) => d.brand === r.brand && [r.mold_name, r.same_as].some((n) => n && squash(d.name) === squash(n)),
     );
     if (dupe) {
       review[c.key] = { verdict: 'existing_disc', date: TODAY, existing_id: dupe.id, reason: 'research named a disc we have' };
