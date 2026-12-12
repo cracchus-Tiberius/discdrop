@@ -64,12 +64,12 @@ const BRAND_ALIASES = {
   'Trash Panda': ['trash', 'panda'],
 };
 
-function stopTokens(discs) {
+function stopTokens(discs, plasticTypes = PLASTIC_TYPES) {
   const stop = new Set(GENERIC_WORDS);
   const add = (s) => norm(s).split(' ').forEach((t) => t && stop.add(t));
   for (const d of discs) add(d.brand);
   for (const ws of Object.values(BRAND_ALIASES)) ws.forEach(add);
-  for (const entry of Object.values(PLASTIC_TYPES)) {
+  for (const entry of Object.values(plasticTypes)) {
     for (const p of [...(entry.prefix || []), ...(entry.suffix || [])]) add(p);
   }
   for (const p of PLAYER_NAMES || []) add(p);
@@ -90,8 +90,11 @@ function stopTokens(discs) {
  * snapshot was written does not come back as a candidate. Keys in `review`
  * are skipped too: they were researched already (see catalog-scout.js).
  */
-function findCandidates({ products, discs, matchDisc, isExcluded, review = {}, blockedStores = [], minStores = 2 }) {
-  const stop = stopTokens(discs);
+// `plasticTypes` defaults to the live table. Tests pass their own: the scout
+// runs the test suite after it has added plastics to the live one, and a test
+// word that had just become a plastic ("Radiant", 2026-12-12) failed the run.
+function findCandidates({ products, discs, matchDisc, isExcluded, review = {}, blockedStores = [], minStores = 2, plasticTypes }) {
+  const stop = stopTokens(discs, plasticTypes);
   const catalogNames = new Set(discs.map((d) => norm(d.name).replace(/ /g, '')));
   const blocked = new Set(blockedStores);
   const groups = new Map(); // key -> { key, label, stores:Set, titles:[] }
