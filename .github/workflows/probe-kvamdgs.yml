@@ -1,0 +1,47 @@
+name: Probe Kvam DGS (temporary)
+
+# Kvam DGS answers 404 on /products.json since ~2026-12-10 (the Shopify API the
+# scraper has always used). This looks at what the site is now, FROM a runner,
+# before anything is rewritten. Branch-only; not for merge.
+on:
+  push:
+    branches: [probe/kvamdgs]
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Probe
+        run: |
+          UA='DiscDrop/1.0 (+https://discdrop.net)'
+          get() { curl -s -A "$UA" -m 20 -o /tmp/b -w "%{http_code} %{content_type} %{size_download}B %{time_total}s" "$1"; }
+          for u in \
+            https://kvamdgs.no/ \
+            https://kvamdgs.no/products.json?limit=1 \
+            https://kvamdgs.no/collections/all/products.json?limit=1 \
+            https://kvamdgs.no/products/eclipse-wave-brick-mortar.json \
+            https://kvamdgs.no/.well-known/ucp \
+            https://kvamdgs.no/sitemap.xml \
+            https://kvamdgs.no/robots.txt \
+            https://kvamdgs.no/midrange \
+            https://kvamdgs.no/wp-json/wc/store/v1/products?per_page=1 ; do
+            echo "=== $u -> $(get "$u")"
+            head -c 700 /tmp/b | tr '\n' ' ' | sed 's/  */ /g'; echo
+          done
+          echo "=== homepage headers"
+          curl -sI -A "$UA" -m 20 https://kvamdgs.no/ | grep -iE '^(server|x-|powered|via|cf-|set-cookie: _shopify|link)' | head -20
+          curl -s -A "$UA" -m 20 https://kvamdgs.no/ > /tmp/home
+          echo "=== platform markers in homepage"
+          grep -oiE 'cdn\.shopify\.com|[a-z0-9-]+\.myshopify\.com|hydrogen|oxygen|__NEXT_DATA__|_next/static|nuxt|wp-content|generator" content="[^"]*"|mystore|application/ld\+json|storefront[a-z_-]*token[^,]{0,60}' /tmp/home | sort | uniq -c | head -30
+          echo "=== midrange page: JSON-LD and data blobs"
+          curl -s -A "$UA" -m 20 https://kvamdgs.no/midrange > /tmp/mid
+          grep -oE '<script[^>]*(ld\+json|__NEXT_DATA__|application/json)[^>]*>' /tmp/mid | head -10
+          grep -oE 'href="/[a-z0-9/_-]+"' /tmp/mid | sort | uniq -c | sort -rn | head -25
+          MS=$(grep -oE '[a-z0-9-]+\.myshopify\.com' /tmp/home /tmp/mid | head -1 | cut -d: -f2)
+          if [ -n "$MS" ]; then
+            echo "=== $MS/products.json -> $(get "https://$MS/products.json?limit=2")"
+            head -c 900 /tmp/b; echo
+          fi
+          echo "=== ucp body"; curl -s -A "$UA" -m 20 https://kvamdgs.no/.well-known/ucp | head -c 2000; echo
+          echo "=== wearediscgolf control -> $(get https://wearediscgolf.no/)"
