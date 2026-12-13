@@ -1,8 +1,8 @@
 name: Probe Kvam DGS (temporary)
 
-# Kvam DGS answers 404 on /products.json since ~2026-12-10 (the Shopify API the
-# scraper has always used). This looks at what the site is now, FROM a runner,
-# before anything is rewritten. Branch-only; not for merge.
+# Runs the new Kvam scraper (branch fix/kvamdgs-ny-plattform) against the
+# live shop FROM a runner and prints what it would write. Nothing is
+# committed. Branch-only; not for merge.
 on:
   push:
     branches: [probe/kvamdgs]
@@ -10,99 +10,29 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
-      - name: Probe 3
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/kvamdgs-ny-plattform
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - run: pnpm install
+      - name: Run the scraper
+        run: time node scripts/scrape-kvamdgs.js 2>&1 | grep -v low-confidence
+      - name: What it wrote
         run: |
-          UA='DiscDrop/1.0 (+https://discdrop.net)'
-          curl -s -A "$UA" -m 20 https://kvamdgs.no/rubber-canyon > /tmp/p
-          curl -s -A "$UA" -m 20 https://kvamdgs.no/disker > /tmp/d
-          curl -s -A "$UA" -m 20 "https://kvamdgs.no/disker?side=2" > /tmp/d2
-          curl -s -A "$UA" -m 20 "https://kvamdgs.no/disker?page=2" > /tmp/d3
-          python3 - <<'PY'
-          import re,json
-          h=open('/tmp/p').read()
-          for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
-              j=json.loads(b)
-              if j.get('@type') in ('Product','ProductGroup'):
-                  j.pop('description',None); print('PRODUCT', json.dumps(j, ensure_ascii=False)[:3000])
-          def names(f):
-              h=open(f).read()
-              for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
-                  j=json.loads(b)
-                  if j.get('@type')=='ItemList': return [x['name'] for x in j['itemListElement']]
-          a,b2,c=names('/tmp/d'),names('/tmp/d2'),names('/tmp/d3')
-          print('disker p1', a[:3], '| side=2', (b2 or [])[:3], '| page=2', (c or [])[:3])
-          d=open('/tmp/d').read()
-          print('RSC pushes', d.count('self.__next_f.push'), '| "price" count', d.count('price'), '| "inStock"', d.count('InStock')+d.count('inStock'))
-          print('api paths', sorted(set(re.findall(r'(/api/[a-zA-Z0-9_/-]+)', d)))[:20])
-          print('totals', re.findall(r'(\d+)\s*(?:produkt|diskar|treff)', d)[:10])
-          m=re.search(r'price', d); print('around price:', d[max(0,m.start()-300):m.start()+300].replace('\\"','"') if m else None)
-          PY
-
-      - name: Probe 2
-        run: |
-          UA='DiscDrop/1.0 (+https://discdrop.net)'
-          echo "=== robots.txt (full)"; curl -s -A "$UA" -m 20 https://kvamdgs.no/robots.txt
-          echo; echo "=== sitemap-index.xml"; curl -s -A "$UA" -m 20 https://kvamdgs.no/sitemap-index.xml | head -c 1500; echo
-          for sm in $(curl -s -A "$UA" -m 20 https://kvamdgs.no/sitemap-index.xml | grep -oE '<loc>[^<]+</loc>' | sed 's/<[^>]*>//g' | head -6); do
-            echo "=== $sm: $(curl -s -A "$UA" -m 20 "$sm" | grep -c '<loc>') urls"; curl -s -A "$UA" -m 20 "$sm" | grep -oE '<loc>[^<]+</loc>' | head -4
-          done
-          echo "=== /disker JSON-LD"
-          curl -s -A "$UA" -m 20 https://kvamdgs.no/disker > /tmp/d; echo "size $(wc -c < /tmp/d)"
-          python3 - <<'PY'
-          import re,json
-          h=open('/tmp/d').read()
-          for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
-              try: j=json.loads(b)
-              except Exception as e: print('bad json', e); continue
-              t=j.get('@type'); print('TYPE', t, 'keys', list(j)[:8])
-              if t=='ItemList':
-                  items=j.get('itemListElement',[]); print('  items', len(items), 'numberOfItems', j.get('numberOfItems'))
-                  print('  first', json.dumps(items[:2], ensure_ascii=False)[:900])
-          print('links to ?page / side:', sorted(set(re.findall(r'href="(/disker\?[^"]+)"', h)))[:10])
-          PY
-          echo "=== product page /rubber-canyon"
-          curl -s -A "$UA" -m 20 https://kvamdgs.no/rubber-canyon > /tmp/p
-          python3 - <<'PY'
-          import re,json
-          h=open('/tmp/p').read()
-          for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
-              try: j=json.loads(b)
-              except Exception: continue
-              if j.get('@type') in ('Product','ProductGroup'): print(json.dumps(j, ensure_ascii=False)[:1800])
-          PY
-
-      - name: Probe
-        run: |
-          UA='DiscDrop/1.0 (+https://discdrop.net)'
-          get() { curl -s -A "$UA" -m 20 -o /tmp/b -w "%{http_code} %{content_type} %{size_download}B %{time_total}s" "$1"; }
-          for u in \
-            https://kvamdgs.no/ \
-            https://kvamdgs.no/products.json?limit=1 \
-            https://kvamdgs.no/collections/all/products.json?limit=1 \
-            https://kvamdgs.no/products/eclipse-wave-brick-mortar.json \
-            https://kvamdgs.no/.well-known/ucp \
-            https://kvamdgs.no/sitemap.xml \
-            https://kvamdgs.no/robots.txt \
-            https://kvamdgs.no/midrange \
-            https://kvamdgs.no/wp-json/wc/store/v1/products?per_page=1 ; do
-            echo "=== $u -> $(get "$u")"
-            head -c 700 /tmp/b | tr '\n' ' ' | sed 's/  */ /g'; echo
-          done
-          echo "=== homepage headers"
-          curl -sI -A "$UA" -m 20 https://kvamdgs.no/ | grep -iE '^(server|x-|powered|via|cf-|set-cookie: _shopify|link)' | head -20
-          curl -s -A "$UA" -m 20 https://kvamdgs.no/ > /tmp/home
-          echo "=== platform markers in homepage"
-          grep -oiE 'cdn\.shopify\.com|[a-z0-9-]+\.myshopify\.com|hydrogen|oxygen|__NEXT_DATA__|_next/static|nuxt|wp-content|generator" content="[^"]*"|mystore|application/ld\+json|storefront[a-z_-]*token[^,]{0,60}' /tmp/home | sort | uniq -c | head -30
-          echo "=== midrange page: JSON-LD and data blobs"
-          curl -s -A "$UA" -m 20 https://kvamdgs.no/midrange > /tmp/mid
-          grep -oE '<script[^>]*(ld\+json|__NEXT_DATA__|application/json)[^>]*>' /tmp/mid | head -10
-          grep -oE 'href="/[a-z0-9/_-]+"' /tmp/mid | sort | uniq -c | sort -rn | head -25
-          MS=$(grep -oE '[a-z0-9-]+\.myshopify\.com' /tmp/home /tmp/mid | head -1 | cut -d: -f2)
-          if [ -n "$MS" ]; then
-            echo "=== $MS/products.json -> $(get "https://$MS/products.json?limit=2")"
-            head -c 900 /tmp/b; echo
-          fi
-          echo "=== ucp body"; curl -s -A "$UA" -m 20 https://kvamdgs.no/.well-known/ucp | head -c 2000; echo
-          echo "=== wearediscgolf control -> $(get https://wearediscgolf.no/)"
+          node -e '
+            const j = require("./data/scraped-prices.json");
+            const rows = [];
+            for (const [id, l] of Object.entries(j.prices)) for (const e of l) if (e.store === "kvamdgs") rows.push({ id, ...e });
+            const fresh = rows.filter((r) => r.lastScraped >= "2026-12-13");
+            console.log("kvamdgs entries", rows.length, "fresh", fresh.length, "in stock", fresh.filter((r) => r.inStock).length, "discs", new Set(fresh.map((r) => r.id)).size);
+            for (const r of fresh.slice(0, 12)) console.log(" ", r.id, r.price, r.inStock, r.plastic, r.url);
+            const u = require("./data/unmatched-products.json").products.filter((p) => p.store === "kvamdgs");
+            console.log("unmatched", u.length); for (const p of u.slice(0, 25)) console.log("  -", p.rawName, p.price);
+          '
