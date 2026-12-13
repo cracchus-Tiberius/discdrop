@@ -12,6 +12,34 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
+      - name: Probe 3
+        run: |
+          UA='DiscDrop/1.0 (+https://discdrop.net)'
+          curl -s -A "$UA" -m 20 https://kvamdgs.no/rubber-canyon > /tmp/p
+          curl -s -A "$UA" -m 20 https://kvamdgs.no/disker > /tmp/d
+          curl -s -A "$UA" -m 20 "https://kvamdgs.no/disker?side=2" > /tmp/d2
+          curl -s -A "$UA" -m 20 "https://kvamdgs.no/disker?page=2" > /tmp/d3
+          python3 - <<'PY'
+          import re,json
+          h=open('/tmp/p').read()
+          for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+              j=json.loads(b)
+              if j.get('@type') in ('Product','ProductGroup'):
+                  j.pop('description',None); print('PRODUCT', json.dumps(j, ensure_ascii=False)[:3000])
+          def names(f):
+              h=open(f).read()
+              for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+                  j=json.loads(b)
+                  if j.get('@type')=='ItemList': return [x['name'] for x in j['itemListElement']]
+          a,b2,c=names('/tmp/d'),names('/tmp/d2'),names('/tmp/d3')
+          print('disker p1', a[:3], '| side=2', (b2 or [])[:3], '| page=2', (c or [])[:3])
+          d=open('/tmp/d').read()
+          print('RSC pushes', d.count('self.__next_f.push'), '| "price" count', d.count('price'), '| "inStock"', d.count('InStock')+d.count('inStock'))
+          print('api paths', sorted(set(re.findall(r'(/api/[a-zA-Z0-9_/-]+)', d)))[:20])
+          print('totals', re.findall(r'(\d+)\s*(?:produkt|diskar|treff)', d)[:10])
+          m=re.search(r'price', d); print('around price:', d[max(0,m.start()-300):m.start()+300].replace('\\"','"') if m else None)
+          PY
+
       - name: Probe 2
         run: |
           UA='DiscDrop/1.0 (+https://discdrop.net)'
