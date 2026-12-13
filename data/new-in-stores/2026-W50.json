@@ -75,6 +75,63 @@
       ]
     },
     {
+      "discId": "innova-thunderbird",
+      "name": "Thunderbird",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Duo",
+      "edition": "Limited Edition",
+      "firstSeenMs": 1797137124336,
+      "price": 348,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 348,
+          "url": "https://frisbeebutikken.no/products/halo-champion-moondust-thunderbird-henna-blomroos"
+        }
+      ]
+    },
+    {
+      "discId": "innova-teebird3",
+      "name": "Teebird3",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Champion",
+      "edition": null,
+      "firstSeenMs": 1797137124336,
+      "price": 378,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 378,
+          "url": "https://frisbeebutikken.no/products/champion-proto-glow-teebird3-rainers-balodis"
+        }
+      ]
+    },
+    {
+      "discId": "innova-mamba",
+      "name": "Mamba",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Duo",
+      "edition": "Limited Edition",
+      "firstSeenMs": 1797137124336,
+      "price": 348,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 348,
+          "url": "https://frisbeebutikken.no/products/duo-destroyer-calvin-heimburg-2026-2"
+        }
+      ]
+    },
+    {
       "discId": "dynamic-felon",
       "name": "Felon",
       "brand": "Dynamic Discs",
@@ -109,25 +166,6 @@
           "storeName": "Frisbeebutikken",
           "price": 288,
           "url": "https://frisbeebutikken.no/products/plasma-crave2"
-        }
-      ]
-    },
-    {
-      "discId": "mvp-dimension",
-      "name": "Dimension",
-      "brand": "MVP",
-      "image": "",
-      "type": "new-at-store",
-      "plastic": "Fission",
-      "edition": null,
-      "firstSeenMs": 1797050689923,
-      "price": 288,
-      "stores": [
-        {
-          "store": "frisbeebutikken",
-          "storeName": "Frisbeebutikken",
-          "price": 288,
-          "url": "https://frisbeebutikken.no/products/fission-dimension"
         }
       ]
     },
@@ -253,5 +291,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-12T04:56:33.211Z"
+  "generated": "2026-12-13T04:56:32.624Z"
 }
