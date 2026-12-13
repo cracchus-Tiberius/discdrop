@@ -14,10 +14,14 @@ const discs = [
   { id: 'dynamic-escape', name: 'Escape', brand: 'Dynamic Discs' },
   { id: 'latitude-escape', name: 'Escape', brand: 'Latitude 64' },
 ];
+// A fixed plastic table, so these tests do not depend on the live one, which
+// the scout edits before it runs the suite.
+const plasticTypes = { Discraft: { prefix: ['ESP', 'Z'], suffix: [] }, 'Latitude 64': { prefix: ['Opto'], suffix: [] } };
+const find = (opts) => cc.findCandidates({ plasticTypes, ...opts });
 const p = (store, rawName, inStock = true) => ({ store, rawName, inStock, url: `https://${store}.no/${rawName}`, price: 199 });
 
 test('a mold sold by two stores is a candidate; one store is not', () => {
-  const out = cc.findCandidates({
+  const out = find({
     discs,
     products: [p('a', 'Discraft ESP Hallux'), p('b', 'ESP Hallux First Run'), p('a', 'Discraft Z Lonely')],
   });
@@ -26,7 +30,7 @@ test('a mold sold by two stores is a candidate; one store is not', () => {
 });
 
 test('brand, plastic, edition and generic words are never the mold', () => {
-  const out = cc.findCandidates({
+  const out = find({
     discs,
     products: [p('a', 'Discraft ESP Swirl First Run Tour Series 2026'), p('b', 'Discraft ESP Swirl First Run Tour Series 2026')],
   });
@@ -34,7 +38,7 @@ test('brand, plastic, edition and generic words are never the mold', () => {
 });
 
 test('blocked stores, sold-out products, excluded and matched titles do not count', () => {
-  const out = cc.findCandidates({
+  const out = find({
     discs,
     blockedStores: ['c'],
     isExcluded: (t) => /bottle/i.test(t),
@@ -49,7 +53,7 @@ test('blocked stores, sold-out products, excluded and matched titles do not coun
 });
 
 test('a two-word mold wins over its own words, and a known name is a variant', () => {
-  const out = cc.findCandidates({
+  const out = find({
     discs,
     products: [p('a', 'Radiant Interval Drew'), p('b', 'Radiant Interval'), p('a', 'Buzz Z'), p('b', 'Buzzz Z')],
   });
@@ -57,7 +61,7 @@ test('a two-word mold wins over its own words, and a known name is a variant', (
 });
 
 test('reviewed keys are skipped', () => {
-  const out = cc.findCandidates({ discs, review: { hallux: { verdict: 'proposed' } }, products: [p('a', 'ESP Hallux'), p('b', 'ESP Hallux')] });
+  const out = find({ discs, review: { hallux: { verdict: 'proposed' } }, products: [p('a', 'ESP Hallux'), p('b', 'ESP Hallux')] });
   assert.deepStrictEqual(out, []);
 });
 
