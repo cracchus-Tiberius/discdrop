@@ -12,6 +12,39 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
+      - name: Probe 2
+        run: |
+          UA='DiscDrop/1.0 (+https://discdrop.net)'
+          echo "=== robots.txt (full)"; curl -s -A "$UA" -m 20 https://kvamdgs.no/robots.txt
+          echo; echo "=== sitemap-index.xml"; curl -s -A "$UA" -m 20 https://kvamdgs.no/sitemap-index.xml | head -c 1500; echo
+          for sm in $(curl -s -A "$UA" -m 20 https://kvamdgs.no/sitemap-index.xml | grep -oE '<loc>[^<]+</loc>' | sed 's/<[^>]*>//g' | head -6); do
+            echo "=== $sm: $(curl -s -A "$UA" -m 20 "$sm" | grep -c '<loc>') urls"; curl -s -A "$UA" -m 20 "$sm" | grep -oE '<loc>[^<]+</loc>' | head -4
+          done
+          echo "=== /disker JSON-LD"
+          curl -s -A "$UA" -m 20 https://kvamdgs.no/disker > /tmp/d; echo "size $(wc -c < /tmp/d)"
+          python3 - <<'PY'
+          import re,json
+          h=open('/tmp/d').read()
+          for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+              try: j=json.loads(b)
+              except Exception as e: print('bad json', e); continue
+              t=j.get('@type'); print('TYPE', t, 'keys', list(j)[:8])
+              if t=='ItemList':
+                  items=j.get('itemListElement',[]); print('  items', len(items), 'numberOfItems', j.get('numberOfItems'))
+                  print('  first', json.dumps(items[:2], ensure_ascii=False)[:900])
+          print('links to ?page / side:', sorted(set(re.findall(r'href="(/disker\?[^"]+)"', h)))[:10])
+          PY
+          echo "=== product page /rubber-canyon"
+          curl -s -A "$UA" -m 20 https://kvamdgs.no/rubber-canyon > /tmp/p
+          python3 - <<'PY'
+          import re,json
+          h=open('/tmp/p').read()
+          for b in re.findall(r'<script type="application/ld\+json">(.*?)</script>', h, re.S):
+              try: j=json.loads(b)
+              except Exception: continue
+              if j.get('@type') in ('Product','ProductGroup'): print(json.dumps(j, ensure_ascii=False)[:1800])
+          PY
+
       - name: Probe
         run: |
           UA='DiscDrop/1.0 (+https://discdrop.net)'
