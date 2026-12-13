@@ -38,14 +38,8 @@ const STORES = [
     skipCategorySlugs: ['second-hand', 'brukt', 'used', 'bruktbutikk'],
   },
   // ── Shopify stores (use products.json API) ─────────────────────────────────
-  {
-    key: 'kvamdgs',
-    name: 'Kvam DGS',
-    baseUrl: 'https://kvamdgs.no',
-    freeShippingOver: 799,
-    shipping: 45,
-    type: 'shopify',
-  },
+  // Kvam DGS left Shopify for its own shop around 2026-12-10 and has its own
+  // scraper now: scripts/scrape-kvamdgs.js.
   {
     key: 'arcticdisc',
     name: 'Arctic Disc',

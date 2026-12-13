@@ -18,7 +18,8 @@ const { spawn } = require('child_process');
 const TIMEOUT_MS = 10 * 60 * 1000; // 10 min per scraper
 
 const STEPS = [
-  { name: 'WeAreDiscGolf / Aceshop / Kvam / Arctic', cmd: 'node scripts/scraper.js' },
+  { name: 'WeAreDiscGolf / Aceshop / Arctic …', cmd: 'node scripts/scraper.js' },
+  { name: 'Kvam DGS',                        cmd: 'node scripts/scrape-kvamdgs.js' },
   { name: 'Frisbeebutikken',                 cmd: 'node scripts/scrape-frisbeebutikken.js' },
   { name: 'Starframe',                       cmd: 'node scripts/scrape-starframe.js' },
   { name: 'Krokhol',                         cmd: 'node scripts/scrape-krokhol.js' },
