@@ -1,0 +1,220 @@
+{
+  "isoWeek": "2026-W51",
+  "year": 2026,
+  "weekNumber": 51,
+  "startDate": "2026-12-14",
+  "endDate": "2026-12-20",
+  "signals": [
+    {
+      "discId": "innova-gator",
+      "name": "Gator",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Proto Glow",
+      "edition": null,
+      "firstSeenMs": 1797234372571,
+      "price": 344,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 344,
+          "url": "https://kvamdgs.no/champion-proto-glow-gator-bayou"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-raptor",
+      "name": "Raptor",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Z FLX",
+      "edition": "Aaron Gossage",
+      "firstSeenMs": 1797234372571,
+      "price": 358,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 358,
+          "url": "https://kvamdgs.no/jawbreaker-z-flx-raptor-aaron-gossage-2024"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-thrasher",
+      "name": "Thrasher",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Jawbreaker",
+      "edition": null,
+      "firstSeenMs": 1797234372571,
+      "price": 364,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 364,
+          "url": "https://kvamdgs.no/z-jawbreaker-captains-thrasher-missy-gannon"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-captains-raptor",
+      "name": "Captain's Raptor",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Z",
+      "edition": "Confetti",
+      "firstSeenMs": 1797234372571,
+      "price": 364,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 364,
+          "url": "https://kvamdgs.no/z-confetti-captains-raptor"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-luna",
+      "name": "Luna",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Z",
+      "edition": "Paul McBeth",
+      "firstSeenMs": 1797234372571,
+      "price": 344,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 344,
+          "url": "https://kvamdgs.no/z-confetti-luna-paul-mcbeth-gmc-2025"
+        }
+      ]
+    },
+    {
+      "discId": "streamline-range",
+      "name": "Range",
+      "brand": "Streamline",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Electron",
+      "edition": "2026",
+      "firstSeenMs": 1797234372571,
+      "price": 294,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 294,
+          "url": "https://kvamdgs.no/eclipse-electron-range-circuit-challenge-2026"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-buzzz",
+      "name": "Buzzz",
+      "brand": "Discraft",
+      "image": "https://cdn.shopify.com/s/files/1/0658/0224/0252/products/logostampedbuzzz_0000_McBethMiniStampEspBuzzz-9.jpg?v=1669241633",
+      "type": "new-at-store",
+      "plastic": "Z FLX",
+      "edition": "Chris Dickerson",
+      "firstSeenMs": 1797234372571,
+      "price": 358,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 358,
+          "url": "https://kvamdgs.no/jawbreaker-z-flx-buzzz-chris-dickerson"
+        }
+      ]
+    },
+    {
+      "discId": "innova-roc",
+      "name": "Roc",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "KC Pro",
+      "edition": null,
+      "firstSeenMs": 1797234372571,
+      "price": 248,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 248,
+          "url": "https://kvamdgs.no/kc-pro-roc"
+        }
+      ]
+    },
+    {
+      "discId": "discmania-fd",
+      "name": "FD",
+      "brand": "Discmania",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Metal Flake",
+      "edition": null,
+      "firstSeenMs": 1797234372571,
+      "price": 304,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 304,
+          "url": "https://kvamdgs.no/c-line-metal-flake-fd"
+        }
+      ]
+    },
+    {
+      "discId": "innova-firebird",
+      "name": "Firebird",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Proto Glow",
+      "edition": "Nate Sexton",
+      "firstSeenMs": 1797234372571,
+      "price": 438,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 438,
+          "url": "https://kvamdgs.no/champion-proto-glow-firebird-nate-sexton-2026"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-predator",
+      "name": "Predator",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Z",
+      "edition": null,
+      "firstSeenMs": 1797234372571,
+      "price": 338,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 338,
+          "url": "https://kvamdgs.no/z-confetti-predator-ezra-robinson-turku-open"
+        }
+      ]
+    }
+  ],
+  "frozen": false,
+  "generated": "2026-12-14T08:04:40.040Z"
+}

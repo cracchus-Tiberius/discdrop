@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-14T05:01:11.184Z",
+  "generated": "2026-12-14T08:04:40.040Z",
   "currentIsoWeek": "2026-W51",
   "summary": {
-    "totalSignals": 61,
+    "totalSignals": 72,
     "newDiscs": 24,
-    "newReleases": 10,
-    "newAtStore": 27,
-    "weeksIncluded": 2,
+    "newReleases": 14,
+    "newAtStore": 34,
+    "weeksIncluded": 3,
     "quarantinedStores": [],
     "suppressedMassResetEvents": [
       {
@@ -62,7 +62,7 @@
       {
         "store": "kvamdgs",
         "date": "2026-07-24",
-        "count": 245
+        "count": 234
       },
       {
         "store": "aceshop",
@@ -138,6 +138,14 @@
     "suppressedWeeklyCapEvents": []
   },
   "weeks": [
+    {
+      "isoWeek": "2026-W51",
+      "year": 2026,
+      "weekNumber": 51,
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-20",
+      "frozen": false
+    },
     {
       "isoWeek": "2026-W50",
       "year": 2026,
