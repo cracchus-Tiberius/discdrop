@@ -1,8 +1,7 @@
 name: Probe Kvam DGS (temporary)
 
-# Runs the new Kvam scraper (branch fix/kvamdgs-ny-plattform) against the
-# live shop FROM a runner and prints what it would write. Nothing is
-# committed. Branch-only; not for merge.
+# Reused 2026-12-14 for Aceshop: its WooCommerce Store API answers HTML
+# instead of JSON since the 12-14 04:30 run. Branch-only; not for merge.
 on:
   push:
     branches: [probe/kvamdgs]
@@ -10,29 +9,18 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: fix/kvamdgs-ny-plattform
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 10
-      - run: pnpm install
-      - name: Run the scraper
-        run: time node scripts/scrape-kvamdgs.js 2>&1 | grep -v low-confidence
-      - name: What it wrote
+      - name: Probe Aceshop
         run: |
-          node -e '
-            const j = require("./data/scraped-prices.json");
-            const rows = [];
-            for (const [id, l] of Object.entries(j.prices)) for (const e of l) if (e.store === "kvamdgs") rows.push({ id, ...e });
-            const fresh = rows.filter((r) => r.lastScraped >= "2026-12-13");
-            console.log("kvamdgs entries", rows.length, "fresh", fresh.length, "in stock", fresh.filter((r) => r.inStock).length, "discs", new Set(fresh.map((r) => r.id)).size);
-            for (const r of fresh.slice(0, 12)) console.log(" ", r.id, r.price, r.inStock, r.plastic, r.url);
-            const u = require("./data/unmatched-products.json").products.filter((p) => p.store === "kvamdgs");
-            console.log("unmatched", u.length); for (const p of u.slice(0, 25)) console.log("  -", p.rawName, p.price);
-          '
+          ID='DiscDrop/1.0 (+https://discdrop.net)'
+          CH='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
+          for ua in "$ID" "$CH"; do
+            for u in 'https://aceshop.no/wp-json/wc/store/v1/products?per_page=1' https://aceshop.no/ https://aceshop.no/robots.txt https://aceshop.no/wp-json/ ; do
+              code=$(curl -s -A "$ua" -m 20 -o /tmp/b -D /tmp/h -w "%{http_code} %{content_type} %{size_download}B" "$u")
+              echo "=== [${ua:0:12}] $u -> $code"
+              grep -iE '^(server|x-|cf-|location|set-cookie)' /tmp/h | tr -d '\r' | head -6
+              head -c 400 /tmp/b | tr '\n' ' '; echo
+              grep -oiE '<title>[^<]*</title>|imunify|captcha|cloudflare|sucuri|wordfence|maintenance|vedlikehold|shopify|wix|mystore|generator" content="[^"]*"' /tmp/b | sort | uniq -c | head
+            done
+          done
