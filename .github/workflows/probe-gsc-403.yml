@@ -3,6 +3,7 @@ name: Probe discdrop.net 403 (temporary)
 # Google Search Console (2026-12-11) lists 719 pages as "Blokkert på grunn av
 # tilgang forbudt (403)". Nothing in functions/ answers 403, so this asks
 # what discdrop.net answers per page type and per user agent. Branch-only.
+# (rerun 2)
 on:
   push:
     branches: [probe/gsc-403]
