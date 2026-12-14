@@ -379,11 +379,11 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
 ## Scraper
 - scripts/scrape-all.js runs every store scraper in sequence (10-min timeout
   each). One failure doesn't block the rest.
-- Stores scraped, in run order: WeAreDiscGolf/Kvam DGS/Arctic Disc/HyzerShop/Disc Golf
+- Stores scraped, in run order: WeAreDiscGolf/Arctic Disc/HyzerShop/Disc Golf
   Dynasty/Disc Sør (all in scripts/scraper.js — WooCommerce + Shopify JSON APIs;
   HyzerShop/Disc Golf Dynasty are Shopify, Disc Sør is WooCommerce, same as
   WeAreDiscGolf; Aceshop is WooCommerce too and joined them 2026-09-05),
-  Frisbeebutikken, Starframe, Krokhol, GolfDiscer,
+  Kvam DGS (own step, see below), Frisbeebutikken, Starframe, Krokhol, GolfDiscer,
   Frisbee Sør, NyDisk, DiscShopen (Norwegian, NOK — no currency conversion), Discexpress,
   Rocketdiscs, Discsport, Ugglans Discgolf, Discace of Sweden (Swedish/EU — SEK or EUR,
   converted to NOK with a live exchange rate at scrape time, VOEC-registered so MVA is
@@ -525,6 +525,26 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   — so the block went away on its own, before any store answered; out of
   KNOWN_BLOCKED on Tobba's go. Their prices never left the site. If they
   time out again, put them back and the 7-day rule handles the rest.
+- Kvam DGS left Shopify for its own Next.js shop around 2026-12-10: its
+  /products.json answers 404, so it scraped 0 products from 12-10 while its
+  316 prices sat frozen on 12-09 (Tobba spotted the move). It has no product
+  API now. scripts/scrape-kvamdgs.js reads sitemap/products.xml (discs only;
+  merch has its own sitemap), fetches every product page two at a time with
+  the identifying DiscDrop UA, and takes name, brand, image, NOK price and
+  stock from the page's schema.org Product JSON-LD (scripts/lib/
+  jsonld-product.js). The listing pages carry names but no prices and do not
+  paginate, so the product pages are the only source. Its robots.txt allows
+  this (User-agent: * Allow: /, Content-Signal search=yes; only cart,
+  checkout and filtered query strings are disallowed) — but it disallows
+  /*?*sort=, so Kvam is out of build-norsk-topp.js. Its own step in
+  scrape-all.js, not scraper.js's: ~3 min for 472 pages, and scraper.js's
+  shared step already used 6 of its 10 minutes. Probed and dry-run from a
+  runner 2026-12-13: 472 pages, 0 failures, 400 priced discs, 323 entries on
+  173 discs. Every URL changed (/products/<handle> -> /<slug>), so the first
+  day reads as a mass-reset at kvamdgs, by design. Not yet re-verified:
+  data/shipping-rates.js (69 kr, checkout 2026-09-05) against the new shop's
+  JSON-LD (42-59 kr by postcode), and delivery-times.js's source URL, which
+  was the old Shopify policy page.
 - Each standalone scrape-*.js tries the store's JSON API first (Shopify products.json
   or WooCommerce wp-json/wc/store/v1/products), falls back to Playwright HTML scraping
   if that's blocked or unavailable.

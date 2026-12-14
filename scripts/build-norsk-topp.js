@@ -39,7 +39,8 @@ const STORES = [
   { key: 'discsor', kind: 'woo', base: 'https://discsor.no' },
   { key: 'discshopen', kind: 'woo', base: 'https://discshopen.no' },
   { key: 'frisbeesor', kind: 'woo', base: 'https://www.frisbeesor.no' },
-  { key: 'kvamdgs', kind: 'shopify', base: 'https://kvamdgs.no' },
+  // kvamdgs left Shopify ~2026-12-10. Its own shop sorts by query string,
+  // and its robots.txt disallows /*?*sort= — so no bestseller order from it.
   { key: 'arcticdisc', kind: 'shopify', base: 'https://arcticdisc.no' },
   { key: 'golfdiscer', kind: 'shopify', base: 'https://golfdiscer.no' },
   { key: 'nydisk', kind: 'shopify', base: 'https://nydisk.no' },
