@@ -76,6 +76,7 @@ const PLASTIC_TYPES = {
   },
   'Dynamic Discs': {
     prefix: [
+      'Classic Supreme Orbit',
       'Lucid Air', 'Lucid Ice', 'Lucid X',
       'Fuzion Air', 'Fuzion X',
       'Classic Soft', 'Classic Burst', 'Classic Blend',
@@ -108,6 +109,7 @@ const PLASTIC_TYPES = {
   },
   'Westside Discs': {
     prefix: [
+      'VIP-X',
       'VIP X Moonshine', 'VIP Ice', 'VIP Air', 'VIP Glimmer', 'VIP Moonshine',
       'BT Burst Swan Soft', 'BT Soft', 'BT Medium', 'BT Hard',
       'Magic Super Soft', 'Voodoo Super Soft', 'Stupid Soft',
@@ -225,7 +227,7 @@ const PLASTIC_TYPES = {
     suffix: [],
   },
   'Clash Discs': {
-    prefix: ['Base Blend', 'Tone', 'Premium', 'Salt', 'Popcorn', 'Hardy', 'Softy'],
+    prefix: ['Special Blend', 'Planty', 'Base Blend', 'Tone', 'Premium', 'Salt', 'Popcorn', 'Hardy', 'Softy'],
     suffix: [],
   },
   'Thought Space Athletics': {
@@ -264,7 +266,7 @@ const PLASTIC_TYPES = {
     suffix: [],
   },
   'Finish Line Discs': {
-    prefix: ['Forged'],
+    prefix: ['Composite', 'Radiant', 'Forged'],
     suffix: [],
   },
 };
