@@ -83,13 +83,13 @@
       "plastic": "Duo",
       "edition": "Limited Edition",
       "firstSeenMs": 1797137124336,
-      "price": 348,
+      "price": 398,
       "stores": [
         {
           "store": "frisbeebutikken",
           "storeName": "Frisbeebutikken",
-          "price": 348,
-          "url": "https://frisbeebutikken.no/products/halo-champion-moondust-thunderbird-henna-blomroos"
+          "price": 398,
+          "url": "https://frisbeebutikken.no/products/duo-thunderbird-limited-edition"
         }
       ]
     },
@@ -132,6 +132,25 @@
       ]
     },
     {
+      "discId": "axiom-tempo",
+      "name": "Tempo",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Proton",
+      "edition": null,
+      "firstSeenMs": 1797050772264,
+      "price": 360,
+      "stores": [
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 360,
+          "url": "https://nydisk.no/products/axiom-proton-tempo-watermelon-edition-1"
+        }
+      ]
+    },
+    {
       "discId": "dynamic-felon",
       "name": "Felon",
       "brand": "Dynamic Discs",
@@ -166,6 +185,25 @@
           "storeName": "Frisbeebutikken",
           "price": 288,
           "url": "https://frisbeebutikken.no/products/plasma-crave2"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-dimension",
+      "name": "Dimension",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1797050689923,
+      "price": 288,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 288,
+          "url": "https://frisbeebutikken.no/products/fission-dimension"
         }
       ]
     },
@@ -222,12 +260,12 @@
       "plastic": "Fission",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 297,
+      "price": 298,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 297,
+          "price": 298,
           "url": "https://www.discexpress.se/products/reactor-fission-plc"
         }
       ]
@@ -260,12 +298,12 @@
       "plastic": "Fission",
       "edition": null,
       "firstSeenMs": 1796791737297,
-      "price": 297,
+      "price": 298,
       "stores": [
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 297,
+          "price": 298,
           "url": "https://www.discexpress.se/products/mayhem-fission-plc"
         }
       ]
@@ -290,6 +328,6 @@
       ]
     }
   ],
-  "frozen": false,
-  "generated": "2026-12-13T04:56:32.624Z"
+  "frozen": true,
+  "generated": "2026-12-14T05:01:11.184Z"
 }

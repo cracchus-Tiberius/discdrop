@@ -1,10 +1,32 @@
 {
-  "generated": "2026-12-13T04:56:32.140Z",
+  "generated": "2026-12-14T05:01:10.697Z",
   "summary": {
-    "priceChanges24h": 2,
+    "priceChanges24h": 1,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
-  "timeline": [],
-  "totalDrops": 0
+  "timeline": [
+    {
+      "discId": "mvp-particle",
+      "store": "frisbeebutikken",
+      "storeName": "Frisbeebutikken",
+      "plastic": "Particle Proton",
+      "oldPrice": 301,
+      "newPrice": 278,
+      "pct": -8,
+      "date": "2026-12-12",
+      "bucket": "last-week",
+      "url": "https://frisbeebutikken.no/products/particle-proton-paradox-mvp-circuit-challenge-2026",
+      "history": [
+        302,
+        302,
+        301,
+        301,
+        278,
+        278,
+        278
+      ]
+    }
+  ],
+  "totalDrops": 1
 }
