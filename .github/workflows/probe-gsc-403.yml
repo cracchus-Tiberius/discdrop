@@ -1,0 +1,33 @@
+name: Probe discdrop.net 403 (temporary)
+
+# Google Search Console (2026-12-11) lists 719 pages as "Blokkert på grunn av
+# tilgang forbudt (403)". Nothing in functions/ answers 403, so this asks
+# what discdrop.net answers per page type and per user agent. Branch-only.
+on:
+  push:
+    branches: [probe/gsc-403]
+
+jobs:
+  probe:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Probe
+        run: |
+          BROWSER='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36'
+          GBOT='Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+          GBOT_SP='Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)'
+          curl -s -A "$BROWSER" -m 20 https://discdrop.net/sitemap.xml > /tmp/sm
+          echo "sitemap: $(grep -c '<loc>' /tmp/sm) urls"
+          grep -oE '<loc>[^<]+</loc>' /tmp/sm | sed 's/<[^>]*>//g' > /tmp/urls
+          for pat in '/disc/' '/brand/' '/nytt/' '/prisfall' '/bag/' '/butikk' '/sammenlign' ; do grep -c "$pat" /tmp/urls | sed "s|^|  $pat: |"; done
+          SAMPLE=$( (echo https://discdrop.net/; grep '/disc/' /tmp/urls | shuf -n 4 --random-source=/tmp/sm; grep '/brand/' /tmp/urls | head -1; grep '/nytt/' /tmp/urls | head -1; grep -vE '/disc/|/brand/|/nytt/' /tmp/urls | head -4; echo https://discdrop.net/disc/discraft-buzzz; echo https://www.discdrop.net/disc/discraft-buzzz/; echo https://discdrop.net/api/bag/generate; echo https://discdrop.net/_next/static/does-not-exist.js) )
+          for u in $SAMPLE; do
+            for ua in BROWSER GBOT GBOT_SP; do
+              r=$(curl -s -o /dev/null -A "${!ua}" -m 20 -w "%{http_code} %{redirect_url}" -D /tmp/h "$u")
+              mit=$(grep -iE '^(cf-mitigated|server|cf-cache-status)' /tmp/h | tr -d '\r' | tr '\n' ' ')
+              printf '%-8s %s  %s  [%s]\n' "$ua" "$r" "$u" "$mit"
+            done
+          done
+          echo "=== body of a GBOT request to a disc page"
+          curl -s -A "$GBOT" -m 20 "$(grep '/disc/' /tmp/urls | head -1)" | head -c 600; echo
