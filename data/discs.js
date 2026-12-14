@@ -834,6 +834,15 @@ export const discs = [
   { id:"finish-line-daytona", name:"Daytona", brand:"Finish Line Discs", type:"distance", flight:{speed:12,glide:4,turn:0,fade:3}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
   { id:"clash-butter", name:"Butter", brand:"Clash Discs", type:"putter", flight:{speed:2,glide:3,turn:0,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-01T00:00:00.000Z" },
 
+  // Added 2026-12-14 by scripts/catalog-scout.js (approved in a report PR).
+  { id:"westside-pine", name:"Pine", brand:"Westside Discs", type:"midrange", flight:{speed:5,glide:4,turn:0,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+  { id:"finish-line-interval", name:"Interval", brand:"Finish Line Discs", type:"distance", flight:{speed:12,glide:5,turn:-1,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+  { id:"finish-line-torque", name:"Torque", brand:"Finish Line Discs", type:"fairway", flight:{speed:8,glide:4,turn:0,fade:2.5}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+  { id:"clash-berry", name:"Berry", brand:"Clash Discs", type:"midrange", flight:{speed:5,glide:5,turn:-1,fade:1}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+  { id:"finish-line-era", name:"Era", brand:"Finish Line Discs", type:"fairway", flight:{speed:10,glide:5,turn:-1,fade:1.5}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+  { id:"finish-line-rally", name:"Rally", brand:"Finish Line Discs", type:"fairway", flight:{speed:8,glide:5,turn:-1,fade:2}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+  { id:"dynamic-sockibomb-slammer", name:"Sockibomb Slammer", brand:"Dynamic Discs", type:"putter", flight:{speed:3,glide:1,turn:0.5,fade:4}, image:"", tags:[], catalogAddedAt:"2026-12-14T00:00:00.000Z" },
+
   ]
 
   // Hot Drops — curated list for the Hot Drops section
