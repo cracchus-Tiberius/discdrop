@@ -11,6 +11,16 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
+      - name: Probe Aceshop page sizes
+        run: |
+          UA='DiscDrop/1.0 (+https://discdrop.net)'
+          for q in 'per_page=100&page=1&orderby=id&order=asc' 'per_page=100&page=1' 'per_page=50&page=1&orderby=id&order=asc' 'per_page=20&page=1&orderby=id&order=asc' 'per_page=10&page=1' ; do
+            u="https://aceshop.no/wp-json/wc/store/v1/products?$q"
+            code=$(curl -s -A "$UA" -m 60 -o /tmp/b -D /tmp/h -w "%{http_code} %{content_type} %{size_download}B %{time_total}s" "$u")
+            echo "=== $q -> $code  total=$(grep -i '^x-wp-total:' /tmp/h | tr -d '\r' | cut -d' ' -f2)"
+            head -c 300 /tmp/b | tr '\n' ' '; echo
+            grep -oiE '<title>[^<]*</title>|fatal error|memory|critical error|kritisk feil|503|504' /tmp/b | sort | uniq -c | head -5
+          done
       - name: Probe Aceshop
         run: |
           ID='DiscDrop/1.0 (+https://discdrop.net)'
