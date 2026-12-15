@@ -6,6 +6,274 @@
   "endDate": "2026-12-20",
   "signals": [
     {
+      "discId": "dynamic-sockibomb-slammer",
+      "name": "Sockibomb Slammer",
+      "brand": "Dynamic Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Classic Supreme Orbit",
+      "edition": "Sockibomb",
+      "firstSeenMs": 1797310320999,
+      "price": 235,
+      "stores": [
+        {
+          "store": "rocketdiscs",
+          "storeName": "Rocketdiscs",
+          "price": 250,
+          "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 235,
+          "url": "https://ugglansdiscgolf.se/products/first-run-sockibomb-slammer"
+        }
+      ]
+    },
+    {
+      "discId": "clash-berry",
+      "name": "Berry",
+      "brand": "Clash Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Planty",
+      "edition": null,
+      "firstSeenMs": 1797310207029,
+      "price": 257,
+      "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 305,
+          "url": "https://www.starframe.no/products/planty-berry"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 269,
+          "url": "https://www.discexpress.se/products/berry-steady-copy"
+        },
+        {
+          "store": "discace",
+          "storeName": "Discace of Sweden",
+          "price": 257,
+          "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
+        }
+      ]
+    },
+    {
+      "discId": "finish-line-era",
+      "name": "Era",
+      "brand": "Finish Line Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Composite",
+      "edition": null,
+      "firstSeenMs": 1797309664125,
+      "price": 244,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/composite-era/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 309,
+          "url": "https://www.starframe.no/products/composite-era-drew-gibson"
+        }
+      ]
+    },
+    {
+      "discId": "finish-line-rally",
+      "name": "Rally",
+      "brand": "Finish Line Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Forged",
+      "edition": "First Run",
+      "firstSeenMs": 1797309664125,
+      "price": 244,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/forged-rally-first-run/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 309,
+          "url": "https://www.starframe.no/products/radiant-raly"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 294,
+          "url": "https://nydisk.no/products/finish-line-forged-rally"
+        }
+      ]
+    },
+    {
+      "discId": "finish-line-interval",
+      "name": "Interval",
+      "brand": "Finish Line Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Forged",
+      "edition": null,
+      "firstSeenMs": 1797309664125,
+      "price": 244,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/forged-interval/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 309,
+          "url": "https://www.starframe.no/products/radiant-intervl"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 364,
+          "url": "https://nydisk.no/products/finish-line-signature-radiant-interval"
+        }
+      ]
+    },
+    {
+      "discId": "finish-line-torque",
+      "name": "Torque",
+      "brand": "Finish Line Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "Forged",
+      "edition": "First Run",
+      "firstSeenMs": 1797309664125,
+      "price": 244,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/forged-torque-first-run/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 249,
+          "url": "https://www.starframe.no/products/composte-torque"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 294,
+          "url": "https://nydisk.no/products/finish-line-composite-torque"
+        }
+      ]
+    },
+    {
+      "discId": "westside-pine",
+      "name": "Pine",
+      "brand": "Westside Discs",
+      "image": "",
+      "type": "new-disc",
+      "plastic": "VIP-X",
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 221,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 294,
+          "url": "https://wearediscgolf.no/produkt/vip-x-orbit-pine-lucas-oberholtzer-hess-2026/"
+        },
+        {
+          "store": "nydisk",
+          "storeName": "NyDisk",
+          "price": 274,
+          "url": "https://nydisk.no/products/westside-discs-tournament-pine"
+        },
+        {
+          "store": "discexpress",
+          "storeName": "Discexpress",
+          "price": 221,
+          "url": "https://www.discexpress.se/products/pine-tournament"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-hex",
+      "name": "Hex",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Eclipse Electron",
+      "edition": "2026",
+      "firstSeenMs": 1797310190763,
+      "price": 268,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 268,
+          "url": "https://frisbeebutikken.no/products/eclipse-electron-hex"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-cyclone",
+      "name": "Cyclone",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 304,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/special-blend-cyclone-worlds-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-passion",
+      "name": "Passion",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": null,
+      "edition": "Paige Pierce",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-passion-paige-pierce-2026/"
+        },
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 328,
+          "url": "https://frisbeebutikken.no/products/special-blend-passion-paige-pierce-2"
+        }
+      ]
+    },
+    {
       "discId": "innova-gator",
       "name": "Gator",
       "brand": "Innova",
@@ -63,21 +331,286 @@
       ]
     },
     {
-      "discId": "discraft-captains-raptor",
-      "name": "Captain's Raptor",
+      "discId": "discraft-zone-ss",
+      "name": "Zone SS",
       "brand": "Discraft",
       "image": "",
-      "type": "new-release",
-      "plastic": "Z",
-      "edition": "Confetti",
-      "firstSeenMs": 1797234372571,
-      "price": 364,
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "Holyn Handley",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
       "stores": [
         {
-          "store": "kvamdgs",
-          "storeName": "Kvam DGS",
-          "price": 364,
-          "url": "https://kvamdgs.no/z-confetti-captains-raptor"
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-zone-ss-holyn-handley-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-proxy",
+      "name": "Proxy",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Proton Soft",
+      "edition": "OTB Open",
+      "firstSeenMs": 1797309664125,
+      "price": 294,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 294,
+          "url": "https://wearediscgolf.no/produkt/proton-soft-proxy-otb-open/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-kratos",
+      "name": "Kratos",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "Paul McBeth",
+      "firstSeenMs": 1797309664125,
+      "price": 283,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 294,
+          "url": "https://wearediscgolf.no/produkt/special-blend-kratos-paul-mcbeth-first-run/"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 283,
+          "url": "https://ugglansdiscgolf.se/products/special-blend-kratos"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-buzzz-ss",
+      "name": "Buzzz SS",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-buzzz-ss-ezra-robinson-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-cicada",
+      "name": "Cicada",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-cicada-missy-gannon-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-cigarra",
+      "name": "Cigarra",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "Anthony Barela",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-cigarra-anthony-barela-2026-v2/"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-impulse",
+      "name": "Impulse",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Neutron",
+      "edition": null,
+      "firstSeenMs": 1797309664125,
+      "price": 254,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 254,
+          "url": "https://wearediscgolf.no/produkt/neutron-impulse-white-rim/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-scorch",
+      "name": "Scorch",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-scorch-valerie-mandujano-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-force",
+      "name": "Force",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-force-luke-taylor-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-nuke",
+      "name": "Nuke",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-nuke-ezra-aderhold-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-heat",
+      "name": "Heat",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-heat-hanna-huynh-2026/"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-insanity",
+      "name": "Insanity",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1797309664125,
+      "price": 274,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 274,
+          "url": "https://wearediscgolf.no/produkt/fission-insanity-new-stamp/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-raptor",
+      "name": "Raptor",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 304,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 304,
+          "url": "https://wearediscgolf.no/produkt/special-blend-raptor-daniel-davidsson/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 339,
+          "url": "https://www.starframe.no/products/special-blend-raptor-daniel-davidsson-2026"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-sled",
+      "name": "Sled",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": null,
+      "edition": "2026",
+      "firstSeenMs": 1797309664125,
+      "price": 324,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-ultra-sled-detroit-26/"
+        },
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 349,
+          "url": "https://www.starframe.no/products/special-blend-sled-worlds-limited-edition"
         }
       ]
     },
@@ -87,16 +620,28 @@
       "brand": "Discraft",
       "image": "",
       "type": "new-at-store",
-      "plastic": "Z",
+      "plastic": null,
       "edition": "Paul McBeth",
       "firstSeenMs": 1797234372571,
-      "price": 344,
+      "price": 264,
       "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 324,
+          "url": "https://wearediscgolf.no/produkt/special-blend-luna-paul-mcbeth-2026/"
+        },
         {
           "store": "kvamdgs",
           "storeName": "Kvam DGS",
           "price": 344,
           "url": "https://kvamdgs.no/z-confetti-luna-paul-mcbeth-gmc-2025"
+        },
+        {
+          "store": "ugglans",
+          "storeName": "Ugglans Discgolf",
+          "price": 264,
+          "url": "https://ugglansdiscgolf.se/products/jawbreaker-luna-paul-mcbeth"
         }
       ]
     },
@@ -213,8 +758,27 @@
           "url": "https://kvamdgs.no/z-confetti-predator-ezra-robinson-turku-open"
         }
       ]
+    },
+    {
+      "discId": "discraft-captains-raptor",
+      "name": "Captain's Raptor",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Z",
+      "edition": "Confetti",
+      "firstSeenMs": 1797234372571,
+      "price": 364,
+      "stores": [
+        {
+          "store": "kvamdgs",
+          "storeName": "Kvam DGS",
+          "price": 364,
+          "url": "https://kvamdgs.no/z-confetti-captains-raptor"
+        }
+      ]
     }
   ],
   "frozen": false,
-  "generated": "2026-12-14T08:04:40.040Z"
+  "generated": "2026-12-15T05:00:12.835Z"
 }

@@ -1,11 +1,32 @@
 {
-  "generated": "2026-12-14T08:04:39.715Z",
+  "generated": "2026-12-15T05:00:12.304Z",
   "summary": {
-    "priceChanges24h": 1,
-    "newDiscs24h": 0,
+    "priceChanges24h": 3,
+    "newDiscs24h": 7,
     "storesChecked": 19
   },
   "timeline": [
+    {
+      "discId": "mvp-cypher",
+      "store": "frisbeebutikken",
+      "storeName": "Frisbeebutikken",
+      "plastic": "Proton",
+      "oldPrice": 344,
+      "newPrice": 278,
+      "pct": -19,
+      "date": "2026-12-12",
+      "bucket": "last-week",
+      "url": "https://frisbeebutikken.no/products/proton-cypher-mvp-circuit-challenge-2026",
+      "history": [
+        344,
+        344,
+        344,
+        278,
+        278,
+        278,
+        278
+      ]
+    },
     {
       "discId": "mvp-particle",
       "store": "frisbeebutikken",
@@ -19,14 +40,14 @@
       "url": "https://frisbeebutikken.no/products/particle-proton-paradox-mvp-circuit-challenge-2026",
       "history": [
         302,
-        302,
         301,
         301,
+        278,
         278,
         278,
         278
       ]
     }
   ],
-  "totalDrops": 1
+  "totalDrops": 2
 }
