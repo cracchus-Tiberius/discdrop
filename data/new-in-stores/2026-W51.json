@@ -14,18 +14,18 @@
       "plastic": "Classic Supreme Orbit",
       "edition": "Sockibomb",
       "firstSeenMs": 1797310320999,
-      "price": 235,
+      "price": 236,
       "stores": [
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 250,
+          "price": 251,
           "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer"
         },
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 235,
+          "price": 236,
           "url": "https://ugglansdiscgolf.se/products/first-run-sockibomb-slammer"
         }
       ]
@@ -39,7 +39,7 @@
       "plastic": "Planty",
       "edition": null,
       "firstSeenMs": 1797310207029,
-      "price": 257,
+      "price": 258,
       "stores": [
         {
           "store": "starframe",
@@ -50,13 +50,13 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 269,
+          "price": 270,
           "url": "https://www.discexpress.se/products/berry-steady-copy"
         },
         {
           "store": "discace",
           "storeName": "Discace of Sweden",
-          "price": 257,
+          "price": 258,
           "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
         }
       ]
@@ -188,7 +188,7 @@
       "plastic": "VIP-X",
       "edition": "2026",
       "firstSeenMs": 1797309664125,
-      "price": 221,
+      "price": 222,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -205,8 +205,46 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 221,
+          "price": 222,
           "url": "https://www.discexpress.se/products/pine-tournament"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-rhythm",
+      "name": "Rhythm",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Eclipse",
+      "edition": null,
+      "firstSeenMs": 1797396342648,
+      "price": 299,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 299,
+          "url": "https://www.krokholdgs.no/products/eclipse-glow-rhythm"
+        }
+      ]
+    },
+    {
+      "discId": "axiom-fireball",
+      "name": "Fireball",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Eclipse",
+      "edition": null,
+      "firstSeenMs": 1797396342648,
+      "price": 299,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 299,
+          "url": "https://www.krokholdgs.no/products/eclipse-glow-fireball"
         }
       ]
     },
@@ -327,6 +365,25 @@
           "storeName": "Kvam DGS",
           "price": 364,
           "url": "https://kvamdgs.no/z-jawbreaker-captains-thrasher-missy-gannon"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-photon",
+      "name": "Photon",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1797396342648,
+      "price": 279,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 279,
+          "url": "https://www.krokholdgs.no/products/fission-photon"
         }
       ]
     },
@@ -780,5 +837,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-15T05:00:12.835Z"
+  "generated": "2026-12-16T04:56:00.842Z"
 }
