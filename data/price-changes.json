@@ -1,11 +1,53 @@
 {
-  "generated": "2026-12-16T04:56:00.512Z",
+  "generated": "2026-12-17T04:53:40.873Z",
   "summary": {
-    "priceChanges24h": 2,
+    "priceChanges24h": 3,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
   "timeline": [
+    {
+      "discId": "innova-firefly",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "DX",
+      "oldPrice": 178,
+      "newPrice": 164,
+      "pct": -8,
+      "date": "2026-12-17",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/firefly-dx",
+      "history": [
+        178,
+        178,
+        178,
+        178,
+        178,
+        178,
+        164
+      ]
+    },
+    {
+      "discId": "latitude-brave",
+      "store": "krokhol",
+      "storeName": "Krokhol Disc Golf Shop",
+      "plastic": "Grand",
+      "oldPrice": 258,
+      "newPrice": 239,
+      "pct": -7,
+      "date": "2026-12-17",
+      "bucket": "today",
+      "url": "https://www.krokholdgs.no/products/grand-brave---nordic-female-open-2025",
+      "history": [
+        258,
+        258,
+        258,
+        258,
+        258,
+        258,
+        239
+      ]
+    },
     {
       "discId": "discraft-joy",
       "store": "krokhol",
@@ -15,7 +57,7 @@
       "newPrice": 239,
       "pct": -7,
       "date": "2026-12-16",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.krokholdgs.no/products/esp-joy-paige-pierce-prototype",
       "history": [
         258,
@@ -23,7 +65,7 @@
         258,
         258,
         258,
-        258,
+        239,
         239
       ]
     },
@@ -40,7 +82,7 @@
       "url": "https://frisbeebutikken.no/products/proton-cypher-mvp-circuit-challenge-2026",
       "history": [
         344,
-        344,
+        278,
         278,
         278,
         278,
@@ -61,7 +103,7 @@
       "url": "https://frisbeebutikken.no/products/particle-proton-paradox-mvp-circuit-challenge-2026",
       "history": [
         301,
-        301,
+        278,
         278,
         278,
         278,
@@ -70,5 +112,5 @@
       ]
     }
   ],
-  "totalDrops": 3
+  "totalDrops": 5
 }

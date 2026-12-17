@@ -14,18 +14,18 @@
       "plastic": "Classic Supreme Orbit",
       "edition": "Sockibomb",
       "firstSeenMs": 1797310320999,
-      "price": 236,
+      "price": 235,
       "stores": [
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 251,
+          "price": 250,
           "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer"
         },
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 236,
+          "price": 235,
           "url": "https://ugglansdiscgolf.se/products/first-run-sockibomb-slammer"
         }
       ]
@@ -39,7 +39,7 @@
       "plastic": "Planty",
       "edition": null,
       "firstSeenMs": 1797310207029,
-      "price": 258,
+      "price": 257,
       "stores": [
         {
           "store": "starframe",
@@ -50,13 +50,13 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 270,
+          "price": 269,
           "url": "https://www.discexpress.se/products/berry-steady-copy"
         },
         {
           "store": "discace",
           "storeName": "Discace of Sweden",
-          "price": 258,
+          "price": 257,
           "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
         }
       ]
@@ -188,7 +188,7 @@
       "plastic": "VIP-X",
       "edition": "2026",
       "firstSeenMs": 1797309664125,
-      "price": 222,
+      "price": 221,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -205,7 +205,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 222,
+          "price": 221,
           "url": "https://www.discexpress.se/products/pine-tournament"
         }
       ]
@@ -369,6 +369,25 @@
       ]
     },
     {
+      "discId": "axiom-hex",
+      "name": "Hex",
+      "brand": "Axiom",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1797482648683,
+      "price": 279,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 279,
+          "url": "https://www.krokholdgs.no/products/fission-hex-plc"
+        }
+      ]
+    },
+    {
       "discId": "mvp-photon",
       "name": "Photon",
       "brand": "MVP",
@@ -434,7 +453,7 @@
       "plastic": null,
       "edition": "Paul McBeth",
       "firstSeenMs": 1797309664125,
-      "price": 283,
+      "price": 282,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -445,7 +464,7 @@
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 283,
+          "price": 282,
           "url": "https://ugglansdiscgolf.se/products/special-blend-kratos"
         }
       ]
@@ -680,7 +699,7 @@
       "plastic": null,
       "edition": "Paul McBeth",
       "firstSeenMs": 1797234372571,
-      "price": 264,
+      "price": 263,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -697,7 +716,7 @@
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 264,
+          "price": 263,
           "url": "https://ugglansdiscgolf.se/products/jawbreaker-luna-paul-mcbeth"
         }
       ]
@@ -837,5 +856,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-16T04:56:00.842Z"
+  "generated": "2026-12-17T04:53:41.153Z"
 }
