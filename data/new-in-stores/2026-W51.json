@@ -14,18 +14,18 @@
       "plastic": "Classic Supreme Orbit",
       "edition": "Sockibomb",
       "firstSeenMs": 1797310320999,
-      "price": 235,
+      "price": 234,
       "stores": [
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 250,
+          "price": 249,
           "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer"
         },
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 235,
+          "price": 234,
           "url": "https://ugglansdiscgolf.se/products/first-run-sockibomb-slammer"
         }
       ]
@@ -36,11 +36,17 @@
       "brand": "Clash Discs",
       "image": "",
       "type": "new-disc",
-      "plastic": "Planty",
+      "plastic": "Special Blend",
       "edition": null,
       "firstSeenMs": 1797310207029,
       "price": 257,
       "stores": [
+        {
+          "store": "discace",
+          "storeName": "Discace of Sweden",
+          "price": 257,
+          "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
+        },
         {
           "store": "starframe",
           "storeName": "Starframe",
@@ -50,14 +56,8 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 269,
+          "price": 268,
           "url": "https://www.discexpress.se/products/berry-steady-copy"
-        },
-        {
-          "store": "discace",
-          "storeName": "Discace of Sweden",
-          "price": 257,
-          "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
         }
       ]
     },
@@ -207,6 +207,63 @@
           "storeName": "Discexpress",
           "price": 221,
           "url": "https://www.discexpress.se/products/pine-tournament"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-zone-os",
+      "name": "Zone OS",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": "ESP",
+      "edition": null,
+      "firstSeenMs": 1797569085220,
+      "price": 249,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 249,
+          "url": "https://www.krokholdgs.no/products/esp-zone-os"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-cigarra",
+      "name": "Cigarra",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Big Z",
+      "edition": "Limited Edition",
+      "firstSeenMs": 1797569085220,
+      "price": 309,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 309,
+          "url": "https://www.krokholdgs.no/products/big-z-colorshift-cigarra-limited-edition-dawn-of-the-barela"
+        }
+      ]
+    },
+    {
+      "discId": "innova-fox",
+      "name": "Fox",
+      "brand": "Innova",
+      "image": "",
+      "type": "new-release",
+      "plastic": "Halo Champion Proto Glow",
+      "edition": "2026",
+      "firstSeenMs": 1797568516535,
+      "price": 374,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 374,
+          "url": "https://wearediscgolf.no/produkt/halo-champion-proto-glow-fox-emily-weatherman-2026/"
         }
       ]
     },
@@ -369,6 +426,101 @@
       ]
     },
     {
+      "discId": "discraft-zone",
+      "name": "Zone",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Titanium",
+      "edition": null,
+      "firstSeenMs": 1797569085220,
+      "price": 249,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 249,
+          "url": "https://www.krokholdgs.no/products/titanium-zone"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-ares",
+      "name": "Ares",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Big Z",
+      "edition": "Limited Edition",
+      "firstSeenMs": 1797569085220,
+      "price": 309,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 309,
+          "url": "https://www.krokholdgs.no/products/big-z-colorshift-ares-limited-edition-night-of-the-mcbeast"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-zone-os",
+      "name": "Zone OS",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Z",
+      "edition": null,
+      "firstSeenMs": 1797569085220,
+      "price": 239,
+      "stores": [
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 239,
+          "url": "https://www.krokholdgs.no/products/z-line-zone-os"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-buzzz-os",
+      "name": "Buzzz OS",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "ESP",
+      "edition": "Paige Pierce",
+      "firstSeenMs": 1797568516535,
+      "price": 254,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 254,
+          "url": "https://wearediscgolf.no/produkt/esp-buzzz-os-paige-pierce/"
+        }
+      ]
+    },
+    {
+      "discId": "discraft-nuke-os",
+      "name": "Nuke OS",
+      "brand": "Discraft",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Z",
+      "edition": null,
+      "firstSeenMs": 1797568516535,
+      "price": 244,
+      "stores": [
+        {
+          "store": "wearediscgolf",
+          "storeName": "We Are Disc Golf",
+          "price": 244,
+          "url": "https://wearediscgolf.no/produkt/z-nuke-os/"
+        }
+      ]
+    },
+    {
       "discId": "axiom-hex",
       "name": "Hex",
       "brand": "Axiom",
@@ -453,7 +605,7 @@
       "plastic": null,
       "edition": "Paul McBeth",
       "firstSeenMs": 1797309664125,
-      "price": 282,
+      "price": 281,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -464,7 +616,7 @@
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 282,
+          "price": 281,
           "url": "https://ugglansdiscgolf.se/products/special-blend-kratos"
         }
       ]
@@ -699,7 +851,7 @@
       "plastic": null,
       "edition": "Paul McBeth",
       "firstSeenMs": 1797234372571,
-      "price": 263,
+      "price": 262,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -716,7 +868,7 @@
         {
           "store": "ugglans",
           "storeName": "Ugglans Discgolf",
-          "price": 263,
+          "price": 262,
           "url": "https://ugglansdiscgolf.se/products/jawbreaker-luna-paul-mcbeth"
         }
       ]
@@ -856,5 +1008,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-17T04:53:41.153Z"
+  "generated": "2026-12-18T04:54:38.303Z"
 }

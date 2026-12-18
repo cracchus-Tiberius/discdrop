@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-17T04:53:40.873Z",
+  "generated": "2026-12-18T04:54:37.978Z",
   "summary": {
-    "priceChanges24h": 3,
+    "priceChanges24h": 0,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
@@ -15,7 +15,7 @@
       "newPrice": 164,
       "pct": -8,
       "date": "2026-12-17",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/firefly-dx",
       "history": [
         178,
@@ -23,7 +23,7 @@
         178,
         178,
         178,
-        178,
+        164,
         164
       ]
     },
@@ -36,7 +36,7 @@
       "newPrice": 239,
       "pct": -7,
       "date": "2026-12-17",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.krokholdgs.no/products/grand-brave---nordic-female-open-2025",
       "history": [
         258,
@@ -44,7 +44,7 @@
         258,
         258,
         258,
-        258,
+        239,
         239
       ]
     },
@@ -57,60 +57,39 @@
       "newPrice": 239,
       "pct": -7,
       "date": "2026-12-16",
-      "bucket": "yesterday",
+      "bucket": "earlier-this-week",
       "url": "https://www.krokholdgs.no/products/esp-joy-paige-pierce-prototype",
       "history": [
         258,
         258,
         258,
         258,
-        258,
+        239,
         239,
         239
       ]
     },
     {
-      "discId": "mvp-cypher",
+      "discId": "prodigy-a5",
       "store": "frisbeebutikken",
       "storeName": "Frisbeebutikken",
-      "plastic": "Proton",
-      "oldPrice": 344,
-      "newPrice": 278,
-      "pct": -19,
-      "date": "2026-12-12",
+      "plastic": "300",
+      "oldPrice": 234,
+      "newPrice": 218,
+      "pct": -7,
+      "date": "2026-12-13",
       "bucket": "last-week",
-      "url": "https://frisbeebutikken.no/products/proton-cypher-mvp-circuit-challenge-2026",
+      "url": "https://frisbeebutikken.no/products/300-a5-ultra-soft",
       "history": [
-        344,
-        278,
-        278,
-        278,
-        278,
-        278,
-        278
-      ]
-    },
-    {
-      "discId": "mvp-particle",
-      "store": "frisbeebutikken",
-      "storeName": "Frisbeebutikken",
-      "plastic": "Particle Proton",
-      "oldPrice": 301,
-      "newPrice": 278,
-      "pct": -8,
-      "date": "2026-12-12",
-      "bucket": "last-week",
-      "url": "https://frisbeebutikken.no/products/particle-proton-paradox-mvp-circuit-challenge-2026",
-      "history": [
-        301,
-        278,
-        278,
-        278,
-        278,
-        278,
-        278
+        234,
+        218,
+        234,
+        218,
+        218,
+        218,
+        218
       ]
     }
   ],
-  "totalDrops": 5
+  "totalDrops": 4
 }
