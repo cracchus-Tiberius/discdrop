@@ -21,7 +21,6 @@
 const { runAsScript } = require('./lib/mystore.js');
 
 const CATEGORY_URL = 'https://frisbeebutikken.no/categories/golfdisker';
-const SORTED_URL = `${CATEGORY_URL}/sort-by/1/`;
 
 runAsScript({
   key: 'frisbeebutikken',
@@ -30,15 +29,14 @@ runAsScript({
   categoryUrl: CATEGORY_URL,
   shipping: 45,
   freeShippingOver: 699,
-  // ~100 products per page, and every page — page 1 included — asks for an
-  // explicit sort (/sort-by/1/, the same one Starframe's pagination uses).
-  // The bare category URL's default order is not stable between requests:
-  // fetched one page at a time, products slid across page boundaries, some
-  // were seen twice and others never. From 2026-11-01 to 11-28 the store's
-  // matched listings swung between 305 and 399 (Starframe, same platform
-  // and same lib but sorted, sat at 696-698 every day); the ones that went
-  // missing were in stock and came back the next day, and unmatched products
-  // dropped in proportion, so whole stretches of the catalogue were skipped
-  // at random rather than one category or one page failing.
-  pageUrl: (page) => (page <= 1 ? SORTED_URL : `${SORTED_URL}?page=${page}`),
+  // ~100 products per page, in the store's DEFAULT order — no /sort-by/N/.
+  // That order shifts now and then while we page through it; mystore.js
+  // notices (a product on two pages of one pass) and paginates again until a
+  // pass reads cleanly. A fixed sort looks steadier but is worse: every
+  // /sort-by/N/ here overlaps its own pages, the same products hidden on every
+  // pass, so a re-read cannot get them back. /sort-by/1/ was pinned
+  // 2026-11-28 and kept ~440 of ~475 products every day until 2026-12-01
+  // (CLAUDE.md, Scraper). This part of the site was NOT changed by the 2026
+  // rebuild — still plain <a href="?&page=N"> links.
+  pageUrl: (page) => (page <= 1 ? CATEGORY_URL : `${CATEGORY_URL}?&page=${page}`),
 });
