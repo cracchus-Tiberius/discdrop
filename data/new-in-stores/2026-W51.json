@@ -19,7 +19,7 @@
         {
           "store": "rocketdiscs",
           "storeName": "Rocketdiscs",
-          "price": 249,
+          "price": 247,
           "url": "https://rocketdiscs.com/dynamic-discs-sockibomb-slammer"
         },
         {
@@ -36,17 +36,11 @@
       "brand": "Clash Discs",
       "image": "",
       "type": "new-disc",
-      "plastic": "Special Blend",
+      "plastic": "Planty",
       "edition": null,
       "firstSeenMs": 1797310207029,
-      "price": 257,
+      "price": 255,
       "stores": [
-        {
-          "store": "discace",
-          "storeName": "Discace of Sweden",
-          "price": 257,
-          "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
-        },
         {
           "store": "starframe",
           "storeName": "Starframe",
@@ -56,8 +50,14 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 268,
+          "price": 267,
           "url": "https://www.discexpress.se/products/berry-steady-copy"
+        },
+        {
+          "store": "discace",
+          "storeName": "Discace of Sweden",
+          "price": 255,
+          "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
         }
       ]
     },
@@ -188,7 +188,7 @@
       "plastic": "VIP-X",
       "edition": "2026",
       "firstSeenMs": 1797309664125,
-      "price": 221,
+      "price": 220,
       "stores": [
         {
           "store": "wearediscgolf",
@@ -205,7 +205,7 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 221,
+          "price": 220,
           "url": "https://www.discexpress.se/products/pine-tournament"
         }
       ]
@@ -276,8 +276,14 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1797396342648,
-      "price": 299,
+      "price": 298,
       "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 298,
+          "url": "https://frisbeebutikken.no/products/eclipse-rhythm"
+        },
         {
           "store": "krokhol",
           "storeName": "Krokhol Disc Golf Shop",
@@ -295,8 +301,14 @@
       "plastic": "Eclipse",
       "edition": null,
       "firstSeenMs": 1797396342648,
-      "price": 299,
+      "price": 298,
       "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 298,
+          "url": "https://frisbeebutikken.no/products/eclipse-fireball"
+        },
         {
           "store": "krokhol",
           "storeName": "Krokhol Disc Golf Shop",
@@ -706,13 +718,19 @@
       "plastic": null,
       "edition": "2026",
       "firstSeenMs": 1797309664125,
-      "price": 324,
+      "price": 194,
       "stores": [
         {
           "store": "wearediscgolf",
           "storeName": "We Are Disc Golf",
           "price": 324,
           "url": "https://wearediscgolf.no/produkt/special-blend-scorch-valerie-mandujano-2026/"
+        },
+        {
+          "store": "krokhol",
+          "storeName": "Krokhol Disc Golf Shop",
+          "price": 194,
+          "url": "https://www.krokholdgs.no/products/jawbreaker-lightweight-scorch"
         }
       ]
     },
@@ -1008,5 +1026,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-18T04:54:38.303Z"
+  "generated": "2026-12-19T04:52:12.225Z"
 }

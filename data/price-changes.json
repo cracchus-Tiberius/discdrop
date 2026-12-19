@@ -1,30 +1,324 @@
 {
-  "generated": "2026-12-18T04:54:37.978Z",
+  "generated": "2026-12-19T04:52:11.844Z",
   "summary": {
-    "priceChanges24h": 0,
+    "priceChanges24h": 15,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
   "timeline": [
+    {
+      "discId": "kastaplast-sten",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "K4",
+      "oldPrice": 202,
+      "newPrice": 173,
+      "pct": -14,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/sten-k4",
+      "history": [
+        202,
+        202,
+        202,
+        203,
+        202,
+        202,
+        173
+      ]
+    },
+    {
+      "discId": "latitude-saint",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Retro",
+      "oldPrice": 145,
+      "newPrice": 125,
+      "pct": -14,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/saint-retro-line",
+      "history": [
+        145,
+        145,
+        145,
+        145,
+        145,
+        145,
+        125
+      ]
+    },
+    {
+      "discId": "axiom-coalesce",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Ethos",
+      "oldPrice": 268,
+      "newPrice": 230,
+      "pct": -14,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/coalesce-ethos",
+      "history": [
+        268,
+        268,
+        268,
+        268,
+        268,
+        268,
+        230
+      ]
+    },
+    {
+      "discId": "latitude-jade",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Gold",
+      "oldPrice": 221,
+      "newPrice": 192,
+      "pct": -13,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/jade-gold-line",
+      "history": [
+        221,
+        221,
+        221,
+        222,
+        221,
+        221,
+        192
+      ]
+    },
+    {
+      "discId": "discmania-enigma",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Neo",
+      "oldPrice": 230,
+      "newPrice": 201,
+      "pct": -13,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/evolution-neo-enigma",
+      "history": [
+        231,
+        231,
+        231,
+        232,
+        231,
+        230,
+        201
+      ]
+    },
+    {
+      "discId": "discraft-hallux",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": null,
+      "oldPrice": 262,
+      "newPrice": 230,
+      "pct": -12,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype",
+      "history": [
+        263,
+        263,
+        264,
+        264,
+        263,
+        262,
+        230
+      ]
+    },
+    {
+      "discId": "latitude-sinus",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Zero Medium",
+      "oldPrice": 173,
+      "newPrice": 154,
+      "pct": -11,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
+      "history": [
+        174,
+        174,
+        174,
+        174,
+        173,
+        173,
+        154
+      ]
+    },
+    {
+      "discId": "discmania-rockstar",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Active",
+      "oldPrice": 183,
+      "newPrice": 163,
+      "pct": -11,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/rockstar-premium-active",
+      "history": [
+        183,
+        183,
+        183,
+        184,
+        183,
+        183,
+        163
+      ]
+    },
+    {
+      "discId": "discraft-wasp",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z",
+      "oldPrice": 232,
+      "newPrice": 211,
+      "pct": -9,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/wasp-z-line",
+      "history": [
+        232,
+        232,
+        232,
+        232,
+        232,
+        232,
+        211
+      ]
+    },
+    {
+      "discId": "discraft-predator",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Big Z",
+      "oldPrice": 232,
+      "newPrice": 211,
+      "pct": -9,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/predator-big-z",
+      "history": [
+        232,
+        232,
+        232,
+        232,
+        232,
+        232,
+        211
+      ]
+    },
+    {
+      "discId": "mvp-ion",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Electron Soft",
+      "oldPrice": 198,
+      "newPrice": 182,
+      "pct": -8,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/ion-electron-soft",
+      "history": [
+        198,
+        198,
+        198,
+        198,
+        198,
+        198,
+        182
+      ]
+    },
+    {
+      "discId": "mvp-entropy",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Electron",
+      "oldPrice": 195,
+      "newPrice": 182,
+      "pct": -7,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/entropy-electron-medium",
+      "history": [
+        195,
+        195,
+        196,
+        196,
+        196,
+        195,
+        182
+      ]
+    },
+    {
+      "discId": "discraft-crank",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z Lite",
+      "oldPrice": 228,
+      "newPrice": 211,
+      "pct": -7,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/crank-z-lite",
+      "history": [
+        228,
+        228,
+        228,
+        228,
+        228,
+        228,
+        211
+      ]
+    },
+    {
+      "discId": "mvp-engine",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Neutron",
+      "oldPrice": 213,
+      "newPrice": 201,
+      "pct": -6,
+      "date": "2026-12-19",
+      "bucket": "today",
+      "url": "https://www.discexpress.se/products/engine-neutron",
+      "history": [
+        213,
+        213,
+        213,
+        213,
+        213,
+        213,
+        201
+      ]
+    },
     {
       "discId": "innova-firefly",
       "store": "discexpress",
       "storeName": "Discexpress",
       "plastic": "DX",
       "oldPrice": 178,
-      "newPrice": 164,
+      "newPrice": 163,
       "pct": -8,
       "date": "2026-12-17",
-      "bucket": "yesterday",
+      "bucket": "earlier-this-week",
       "url": "https://www.discexpress.se/products/firefly-dx",
       "history": [
         178,
         178,
         178,
         178,
-        178,
         164,
-        164
+        164,
+        163
       ]
     },
     {
@@ -36,14 +330,14 @@
       "newPrice": 239,
       "pct": -7,
       "date": "2026-12-17",
-      "bucket": "yesterday",
+      "bucket": "earlier-this-week",
       "url": "https://www.krokholdgs.no/products/grand-brave---nordic-female-open-2025",
       "history": [
         258,
         258,
         258,
         258,
-        258,
+        239,
         239,
         239
       ]
@@ -63,33 +357,12 @@
         258,
         258,
         258,
-        258,
+        239,
         239,
         239,
         239
       ]
-    },
-    {
-      "discId": "prodigy-a5",
-      "store": "frisbeebutikken",
-      "storeName": "Frisbeebutikken",
-      "plastic": "300",
-      "oldPrice": 234,
-      "newPrice": 218,
-      "pct": -7,
-      "date": "2026-12-13",
-      "bucket": "last-week",
-      "url": "https://frisbeebutikken.no/products/300-a5-ultra-soft",
-      "history": [
-        234,
-        218,
-        234,
-        218,
-        218,
-        218,
-        218
-      ]
     }
   ],
-  "totalDrops": 4
+  "totalDrops": 17
 }
