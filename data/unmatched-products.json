@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T04:51:56.910Z",
+  "lastUpdated": "2026-12-20T04:53:53.674Z",
   "products": [
     {
       "store": "discsport",
@@ -2190,13 +2190,6 @@
       "rawName": "K1 ÄLVA GLOW",
       "price": 219,
       "url": "https://aceshop.no/product/k1-alva-glow/",
-      "inStock": true
-    },
-    {
-      "store": "aceshop",
-      "rawName": "SIGR Loke",
-      "price": 699,
-      "url": "https://aceshop.no/product/sigr-loke/",
       "inStock": true
     },
     {
@@ -5323,16 +5316,16 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "MVP Lunar Module - Kurvlys",
-      "price": 179,
-      "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
+      "rawName": "NEO Function",
+      "price": 219,
+      "url": "https://frisbeebutikken.no/products/neo-function",
       "inStock": true
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "NEO Function",
+      "rawName": "K1 Grind Älva",
       "price": 219,
-      "url": "https://frisbeebutikken.no/products/neo-function",
+      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
       "inStock": true
     },
     {
@@ -5365,13 +5358,6 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "K1 Grind Älva",
-      "price": 219,
-      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "Ultrium Amulet",
       "price": 181,
       "url": "https://frisbeebutikken.no/products/ultrium-amulet",
@@ -5389,6 +5375,13 @@
       "rawName": "Z Jawbreaker Captain\\&#039;s Caliber - First Run",
       "price": 289,
       "url": "https://frisbeebutikken.no/products/z-jawbreaker-captains-caliber-first-run",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "MVP Lunar Module - Kurvlys",
+      "price": 179,
+      "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
       "inStock": true
     },
     {
@@ -6773,7 +6766,7 @@
     {
       "store": "discexpress",
       "rawName": "HYZR Premium Impact Screen 3x2m - Disc Golf Simulatorduk",
-      "price": 4103,
+      "price": 4102,
       "url": "https://www.discexpress.se/products/hyzr-premium-impact-screen-3x2m-disc-golf-simulatorduk",
       "inStock": false
     },
@@ -8623,7 +8616,7 @@
       "rawName": "Latitude 64 Quick Dry Towel",
       "price": 122,
       "url": "https://www.discexpress.se/products/copy-of-quick-dry-towel-l64",
-      "inStock": true
+      "inStock": false
     },
     {
       "store": "discexpress",

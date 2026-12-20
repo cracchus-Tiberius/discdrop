@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-19T04:52:11.844Z",
+  "generated": "2026-12-20T04:54:09.748Z",
   "summary": {
-    "priceChanges24h": 15,
+    "priceChanges24h": 2,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
@@ -15,15 +15,15 @@
       "newPrice": 173,
       "pct": -14,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/sten-k4",
       "history": [
-        202,
         202,
         202,
         203,
         202,
         202,
+        173,
         173
       ]
     },
@@ -36,7 +36,7 @@
       "newPrice": 125,
       "pct": -14,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/saint-retro-line",
       "history": [
         145,
@@ -44,7 +44,7 @@
         145,
         145,
         145,
-        145,
+        125,
         125
       ]
     },
@@ -57,7 +57,7 @@
       "newPrice": 230,
       "pct": -14,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/coalesce-ethos",
       "history": [
         268,
@@ -65,7 +65,7 @@
         268,
         268,
         268,
-        268,
+        230,
         230
       ]
     },
@@ -78,15 +78,15 @@
       "newPrice": 192,
       "pct": -13,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/jade-gold-line",
       "history": [
-        221,
         221,
         221,
         222,
         221,
         221,
+        192,
         192
       ]
     },
@@ -99,15 +99,15 @@
       "newPrice": 201,
       "pct": -13,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/evolution-neo-enigma",
       "history": [
-        231,
         231,
         231,
         232,
         231,
         230,
+        201,
         201
       ]
     },
@@ -120,15 +120,15 @@
       "newPrice": 230,
       "pct": -12,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype",
       "history": [
-        263,
         263,
         264,
         264,
         263,
         262,
+        230,
         230
       ]
     },
@@ -141,15 +141,15 @@
       "newPrice": 154,
       "pct": -11,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
       "history": [
         174,
         174,
         174,
-        174,
         173,
         173,
+        154,
         154
       ]
     },
@@ -162,15 +162,15 @@
       "newPrice": 163,
       "pct": -11,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/rockstar-premium-active",
       "history": [
-        183,
         183,
         183,
         184,
         183,
         183,
+        163,
         163
       ]
     },
@@ -183,7 +183,7 @@
       "newPrice": 211,
       "pct": -9,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/wasp-z-line",
       "history": [
         232,
@@ -191,7 +191,7 @@
         232,
         232,
         232,
-        232,
+        211,
         211
       ]
     },
@@ -204,7 +204,7 @@
       "newPrice": 211,
       "pct": -9,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/predator-big-z",
       "history": [
         232,
@@ -212,7 +212,7 @@
         232,
         232,
         232,
-        232,
+        211,
         211
       ]
     },
@@ -225,7 +225,7 @@
       "newPrice": 182,
       "pct": -8,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/ion-electron-soft",
       "history": [
         198,
@@ -233,7 +233,7 @@
         198,
         198,
         198,
-        198,
+        182,
         182
       ]
     },
@@ -246,15 +246,15 @@
       "newPrice": 182,
       "pct": -7,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/entropy-electron-medium",
       "history": [
         195,
-        195,
         196,
         196,
         196,
         195,
+        182,
         182
       ]
     },
@@ -267,7 +267,7 @@
       "newPrice": 211,
       "pct": -7,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/crank-z-lite",
       "history": [
         228,
@@ -275,7 +275,7 @@
         228,
         228,
         228,
-        228,
+        211,
         211
       ]
     },
@@ -288,7 +288,7 @@
       "newPrice": 201,
       "pct": -6,
       "date": "2026-12-19",
-      "bucket": "today",
+      "bucket": "yesterday",
       "url": "https://www.discexpress.se/products/engine-neutron",
       "history": [
         213,
@@ -296,7 +296,7 @@
         213,
         213,
         213,
-        213,
+        201,
         201
       ]
     },
@@ -315,9 +315,9 @@
         178,
         178,
         178,
-        178,
         164,
         164,
+        163,
         163
       ]
     },
@@ -336,7 +336,7 @@
         258,
         258,
         258,
-        258,
+        239,
         239,
         239,
         239
@@ -356,13 +356,34 @@
       "history": [
         258,
         258,
-        258,
+        239,
         239,
         239,
         239,
         239
       ]
+    },
+    {
+      "discId": "prodigy-a5",
+      "store": "frisbeebutikken",
+      "storeName": "Frisbeebutikken",
+      "plastic": "300",
+      "oldPrice": 234,
+      "newPrice": 218,
+      "pct": -7,
+      "date": "2026-12-15",
+      "bucket": "earlier-this-week",
+      "url": "https://frisbeebutikken.no/products/300-a5-ultra-soft",
+      "history": [
+        234,
+        218,
+        218,
+        218,
+        218,
+        218,
+        218
+      ]
     }
   ],
-  "totalDrops": 17
+  "totalDrops": 18
 }
