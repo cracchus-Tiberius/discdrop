@@ -39,7 +39,7 @@
       "plastic": "Planty",
       "edition": null,
       "firstSeenMs": 1797310207029,
-      "price": 255,
+      "price": 256,
       "stores": [
         {
           "store": "starframe",
@@ -50,13 +50,13 @@
         {
           "store": "discexpress",
           "storeName": "Discexpress",
-          "price": 267,
+          "price": 268,
           "url": "https://www.discexpress.se/products/berry-steady-copy"
         },
         {
           "store": "discace",
           "storeName": "Discace of Sweden",
-          "price": 255,
+          "price": 256,
           "url": "https://discaceofsweden.com/produkt/clash-discs-steady-berry-special-blend/"
         }
       ]
@@ -371,12 +371,6 @@
           "storeName": "We Are Disc Golf",
           "price": 324,
           "url": "https://wearediscgolf.no/produkt/special-blend-passion-paige-pierce-2026/"
-        },
-        {
-          "store": "frisbeebutikken",
-          "storeName": "Frisbeebutikken",
-          "price": 328,
-          "url": "https://frisbeebutikken.no/products/special-blend-passion-paige-pierce-2"
         }
       ]
     },
@@ -1025,6 +1019,6 @@
       ]
     }
   ],
-  "frozen": false,
-  "generated": "2026-12-20T04:54:10.203Z"
+  "frozen": true,
+  "generated": "2026-12-21T04:55:32.616Z"
 }

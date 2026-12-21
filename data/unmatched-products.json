@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T04:53:53.674Z",
+  "lastUpdated": "2026-12-21T04:55:12.254Z",
   "products": [
     {
       "store": "discsport",
@@ -2386,6 +2386,13 @@
       "rawName": "GYROPALOZA 2026",
       "price": 1249,
       "url": "https://aceshop.no/product/gyropaloza-2026/",
+      "inStock": true
+    },
+    {
+      "store": "arcticdisc",
+      "rawName": "Sigr flaske 500 ml",
+      "price": 229,
+      "url": "https://arcticdisc.no/products/sigr-flaske",
       "inStock": true
     },
     {
@@ -5309,9 +5316,16 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "Lux Vapor Function - Special Edition",
-      "price": 229,
-      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
+      "rawName": "K1 Grind Älva",
+      "price": 219,
+      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "MVP Lunar Module - Kurvlys",
+      "price": 179,
+      "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
       "inStock": true
     },
     {
@@ -5319,13 +5333,6 @@
       "rawName": "NEO Function",
       "price": 219,
       "url": "https://frisbeebutikken.no/products/neo-function",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "K1 Grind Älva",
-      "price": 219,
-      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
       "inStock": true
     },
     {
@@ -5358,30 +5365,9 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "Ultrium Amulet",
-      "price": 181,
-      "url": "https://frisbeebutikken.no/products/ultrium-amulet",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Ultrium Pyramid",
-      "price": 181,
-      "url": "https://frisbeebutikken.no/products/ultrium-pyramid",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Z Jawbreaker Captain\\&#039;s Caliber - First Run",
-      "price": 289,
-      "url": "https://frisbeebutikken.no/products/z-jawbreaker-captains-caliber-first-run",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "MVP Lunar Module - Kurvlys",
-      "price": 179,
-      "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
+      "rawName": "Lux Vapor Function - Special Edition",
+      "price": 229,
+      "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
       "inStock": true
     },
     {
@@ -6759,14 +6745,14 @@
     {
       "store": "discexpress",
       "rawName": "HYZR One + Swing Camera - Simulatorpaket",
-      "price": 24249,
+      "price": 24251,
       "url": "https://www.discexpress.se/products/hyzr-one-swing-camera-simulatorpaket",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "HYZR Premium Impact Screen 3x2m - Disc Golf Simulatorduk",
-      "price": 4102,
+      "price": 4103,
       "url": "https://www.discexpress.se/products/hyzr-premium-impact-screen-3x2m-disc-golf-simulatorduk",
       "inStock": false
     },
@@ -6864,7 +6850,7 @@
     {
       "store": "discexpress",
       "rawName": "MVP Lunar Module 18-pack",
-      "price": 3110,
+      "price": 3111,
       "url": "https://www.discexpress.se/products/mvp-lunar-module-18-pack",
       "inStock": false
     },
@@ -6948,7 +6934,7 @@
     {
       "store": "discexpress",
       "rawName": "Discgolf julkalender 2026 - 24 Discar",
-      "price": 2818,
+      "price": 2819,
       "url": "https://www.discexpress.se/products/discgolf-julkalender-2026-24-discar",
       "inStock": false
     },
@@ -7158,7 +7144,7 @@
     {
       "store": "discexpress",
       "rawName": "Discmania - Tour Bag",
-      "price": 1894,
+      "price": 1895,
       "url": "https://www.discexpress.se/products/discmania-tour-bag",
       "inStock": true
     },
@@ -7333,14 +7319,14 @@
     {
       "store": "discexpress",
       "rawName": "Buzzz SuperColor - Dark Star Orchestra Terrapin",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/buzzz-supercolor-dark-star-orchestra-terrapin",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Buzzz SuperColor - Dark Star Ochestra Beetle",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/buzzz-supercolor-dark-star-ochestra-beetle",
       "inStock": true
     },
@@ -7634,7 +7620,7 @@
     {
       "store": "discexpress",
       "rawName": "Älva K1 - Moomin Group (Moomin)",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/alva-k1-grind-copy",
       "inStock": true
     },
@@ -7900,7 +7886,7 @@
     {
       "store": "discexpress",
       "rawName": "GRIPeq MB-PX1 - Paul McBeth",
-      "price": 3781,
+      "price": 3782,
       "url": "https://www.discexpress.se/products/grip-eq-mb-px1",
       "inStock": true
     },
@@ -7998,7 +7984,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Compact Disc Golf Cart",
-      "price": 2273,
+      "price": 2274,
       "url": "https://www.discexpress.se/products/zuca-compact-disc-golf-cart",
       "inStock": false
     },
@@ -8033,7 +8019,7 @@
     {
       "store": "discexpress",
       "rawName": "Disc Doctor 2.0 Repair Tool",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/copy-of-disc-doctor-2-0-repair-tool",
       "inStock": false
     },
@@ -12345,7 +12331,7 @@
     {
       "store": "ugglans",
       "rawName": "Discmania Tour Bag",
-      "price": 1894,
+      "price": 1895,
       "url": "https://ugglansdiscgolf.se/products/discmania-tour-bag",
       "inStock": true
     },
@@ -12443,7 +12429,7 @@
     {
       "store": "ugglans",
       "rawName": "Luxury E5 Backpack",
-      "price": 1894,
+      "price": 1895,
       "url": "https://ugglansdiscgolf.se/products/luxury-e5-backpack",
       "inStock": true
     },
@@ -12506,7 +12492,7 @@
     {
       "store": "ugglans",
       "rawName": "K1 Älva - Moomin Group",
-      "price": 226,
+      "price": 227,
       "url": "https://ugglansdiscgolf.se/products/k1-alva-moomin-group",
       "inStock": false
     },
@@ -12562,7 +12548,7 @@
     {
       "store": "ugglans",
       "rawName": "SIGR Balder",
-      "price": 2273,
+      "price": 2274,
       "url": "https://ugglansdiscgolf.se/products/sigr-balder",
       "inStock": false
     },
@@ -12653,7 +12639,7 @@
     {
       "store": "ugglans",
       "rawName": "Prodigy Backpack 1",
-      "price": 1041,
+      "price": 1042,
       "url": "https://ugglansdiscgolf.se/products/prodigy-bp1",
       "inStock": true
     },
@@ -12765,7 +12751,7 @@
     {
       "store": "discace",
       "rawName": "Evolvent Discs Readiness Apex-80",
-      "price": 226,
+      "price": 227,
       "url": "https://discaceofsweden.com/produkt/evolvent-discs-readiness-apex-80/",
       "inStock": true
     },

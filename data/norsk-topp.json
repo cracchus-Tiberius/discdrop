@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T04:53:53.674Z",
+  "generated": "2026-12-21T04:55:12.254Z",
   "method": "Bestseller orders published by the stores, tied to the catalogue through scraped product URLs; equal weight per store; on at least 2 stores. See scripts/lib/norsk-topp.js.",
   "storesCounted": [
     "wearediscgolf",
@@ -24,7 +24,7 @@
     },
     "aceshop": {
       "products": 60,
-      "discs": 38
+      "discs": 39
     },
     "discsor": {
       "products": 60,
@@ -79,12 +79,12 @@
     {
       "rank": 1,
       "discId": "discmania-fd",
-      "score": 8.683,
+      "score": 8.667,
       "stores": 11,
       "prevRank": 1,
       "ranks": {
         "wearediscgolf": 2,
-        "aceshop": 38,
+        "aceshop": 39,
         "discsor": 17,
         "frisbeesor": 4,
         "arcticdisc": 4,
@@ -99,12 +99,12 @@
     {
       "rank": 2,
       "discId": "latitude-grace",
-      "score": 7.633,
+      "score": 7.667,
       "stores": 9,
       "prevRank": 2,
       "ranks": {
         "wearediscgolf": 25,
-        "aceshop": 16,
+        "aceshop": 14,
         "discsor": 9,
         "frisbeesor": 20,
         "arcticdisc": 5,
@@ -117,12 +117,12 @@
     {
       "rank": 3,
       "discId": "discraft-buzzz",
-      "score": 7.533,
+      "score": 7.517,
       "stores": 10,
       "prevRank": 3,
       "ranks": {
         "wearediscgolf": 14,
-        "aceshop": 11,
+        "aceshop": 12,
         "discsor": 2,
         "discshopen": 45,
         "frisbeesor": 13,
@@ -188,12 +188,12 @@
     {
       "rank": 7,
       "discId": "discmania-md3",
-      "score": 5.833,
+      "score": 5.817,
       "stores": 8,
       "prevRank": 7,
       "ranks": {
         "wearediscgolf": 21,
-        "aceshop": 34,
+        "aceshop": 35,
         "frisbeesor": 6,
         "golfdiscer": 4,
         "discgolfdynasty": 11,
@@ -204,8 +204,26 @@
     },
     {
       "rank": 8,
+      "discId": "innova-destroyer",
+      "score": 5.767,
+      "stores": 9,
+      "prevRank": 12,
+      "ranks": {
+        "wearediscgolf": 19,
+        "aceshop": 9,
+        "discsor": 40,
+        "arcticdisc": 39,
+        "nydisk": 12,
+        "discgolfdynasty": 25,
+        "discexpress": 32,
+        "ugglans": 9,
+        "krokhol": 18
+      }
+    },
+    {
+      "rank": 9,
       "discId": "innova-wraith",
-      "score": 5.55,
+      "score": 5.517,
       "stores": 9,
       "prevRank": 8,
       "ranks": {
@@ -214,14 +232,14 @@
         "frisbeesor": 19,
         "arcticdisc": 40,
         "nydisk": 31,
-        "discgolfdynasty": 35,
+        "discgolfdynasty": 36,
         "ugglans": 23,
-        "starframe": 33,
+        "starframe": 34,
         "krokhol": 9
       }
     },
     {
-      "rank": 9,
+      "rank": 10,
       "discId": "discmania-dd3",
       "score": 5.433,
       "stores": 7,
@@ -237,14 +255,14 @@
       }
     },
     {
-      "rank": 10,
+      "rank": 11,
       "discId": "latitude-river",
-      "score": 5.35,
+      "score": 5.3,
       "stores": 8,
       "prevRank": 10,
       "ranks": {
         "wearediscgolf": 29,
-        "aceshop": 21,
+        "aceshop": 24,
         "discsor": 12,
         "discgolfdynasty": 26,
         "discexpress": 31,
@@ -254,7 +272,7 @@
       }
     },
     {
-      "rank": 11,
+      "rank": 12,
       "discId": "innova-teebird",
       "score": 5.083,
       "stores": 8,
@@ -271,30 +289,13 @@
       }
     },
     {
-      "rank": 12,
-      "discId": "innova-destroyer",
-      "score": 4.9,
-      "stores": 8,
-      "prevRank": 12,
-      "ranks": {
-        "wearediscgolf": 19,
-        "discsor": 40,
-        "arcticdisc": 39,
-        "nydisk": 12,
-        "discgolfdynasty": 25,
-        "discexpress": 32,
-        "ugglans": 9,
-        "krokhol": 18
-      }
-    },
-    {
       "rank": 13,
       "discId": "axiom-crave",
-      "score": 4.75,
+      "score": 4.733,
       "stores": 9,
       "prevRank": 13,
       "ranks": {
-        "aceshop": 35,
+        "aceshop": 36,
         "discsor": 16,
         "discshopen": 28,
         "arcticdisc": 34,
@@ -323,12 +324,12 @@
     {
       "rank": 15,
       "discId": "innova-leopard",
-      "score": 4.533,
+      "score": 4.5,
       "stores": 8,
       "prevRank": 15,
       "ranks": {
         "wearediscgolf": 20,
-        "aceshop": 26,
+        "aceshop": 28,
         "discsor": 39,
         "frisbeesor": 7,
         "discgolfdynasty": 10,
