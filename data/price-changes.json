@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T04:55:32.123Z",
+  "generated": "2026-12-22T04:58:27.511Z",
   "summary": {
     "priceChanges24h": 0,
     "newDiscs24h": 0,
@@ -18,10 +18,10 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/sten-k4",
       "history": [
-        202,
         203,
         202,
         202,
+        173,
         173,
         173,
         173
@@ -42,7 +42,7 @@
         145,
         145,
         145,
-        145,
+        125,
         125,
         125,
         125
@@ -63,7 +63,7 @@
         268,
         268,
         268,
-        268,
+        230,
         230,
         230,
         230
@@ -81,10 +81,10 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/jade-gold-line",
       "history": [
-        221,
         222,
         221,
         221,
+        192,
         192,
         192,
         192
@@ -102,10 +102,10 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/evolution-neo-enigma",
       "history": [
-        231,
         232,
         231,
         230,
+        201,
         201,
         201,
         201
@@ -124,9 +124,9 @@
       "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype",
       "history": [
         264,
-        264,
         263,
         262,
+        230,
         230,
         230,
         230
@@ -145,9 +145,9 @@
       "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
       "history": [
         174,
-        174,
         173,
         173,
+        154,
         154,
         154,
         154
@@ -165,10 +165,10 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/rockstar-premium-active",
       "history": [
-        183,
         184,
         183,
         183,
+        163,
         163,
         163,
         163
@@ -189,7 +189,7 @@
         232,
         232,
         232,
-        232,
+        211,
         211,
         211,
         211
@@ -210,7 +210,7 @@
         232,
         232,
         232,
-        232,
+        211,
         211,
         211,
         211
@@ -231,7 +231,7 @@
         198,
         198,
         198,
-        198,
+        182,
         182,
         182,
         182
@@ -251,8 +251,8 @@
       "history": [
         196,
         196,
-        196,
         195,
+        182,
         182,
         182,
         182
@@ -273,7 +273,7 @@
         228,
         228,
         228,
-        228,
+        211,
         211,
         211,
         211
@@ -294,7 +294,7 @@
         213,
         213,
         213,
-        213,
+        201,
         201,
         201,
         201
@@ -313,9 +313,9 @@
       "url": "https://www.discexpress.se/products/firefly-dx",
       "history": [
         178,
-        178,
         164,
         164,
+        163,
         163,
         163,
         163
@@ -334,27 +334,6 @@
       "url": "https://www.krokholdgs.no/products/grand-brave---nordic-female-open-2025",
       "history": [
         258,
-        258,
-        239,
-        239,
-        239,
-        239,
-        239
-      ]
-    },
-    {
-      "discId": "discraft-joy",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "ESP",
-      "oldPrice": 258,
-      "newPrice": 239,
-      "pct": -7,
-      "date": "2026-12-16",
-      "bucket": "last-week",
-      "url": "https://www.krokholdgs.no/products/esp-joy-paige-pierce-prototype",
-      "history": [
-        258,
         239,
         239,
         239,
@@ -364,5 +343,5 @@
       ]
     }
   ],
-  "totalDrops": 17
+  "totalDrops": 16
 }
