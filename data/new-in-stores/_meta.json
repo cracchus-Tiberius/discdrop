@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-22T04:58:28.005Z",
+  "generated": "2026-12-23T04:52:20.945Z",
   "currentIsoWeek": "2026-W52",
   "summary": {
-    "totalSignals": 63,
+    "totalSignals": 67,
     "newDiscs": 7,
-    "newReleases": 14,
-    "newAtStore": 42,
-    "weeksIncluded": 2,
+    "newReleases": 13,
+    "newAtStore": 47,
+    "weeksIncluded": 3,
     "quarantinedStores": [],
     "suppressedMassResetEvents": [
       {
@@ -47,7 +47,7 @@
       {
         "store": "starframe",
         "date": "2026-08-19",
-        "count": 571
+        "count": 569
       },
       {
         "store": "hyzershop",
@@ -70,6 +70,11 @@
         "count": 212
       },
       {
+        "store": "frisbeebutikken",
+        "date": "2026-08-04",
+        "count": 194
+      },
+      {
         "store": "discsor",
         "date": "2026-08-22",
         "count": 184
@@ -82,12 +87,7 @@
       {
         "store": "arcticdisc",
         "date": "2026-07-24",
-        "count": 136
-      },
-      {
-        "store": "frisbeebutikken",
-        "date": "2026-08-04",
-        "count": 132
+        "count": 134
       },
       {
         "store": "golfdiscer",
@@ -138,6 +138,14 @@
     "suppressedWeeklyCapEvents": []
   },
   "weeks": [
+    {
+      "isoWeek": "2026-W52",
+      "year": 2026,
+      "weekNumber": 52,
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-27",
+      "frozen": false
+    },
     {
       "isoWeek": "2026-W51",
       "year": 2026,

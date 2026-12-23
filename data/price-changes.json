@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-22T04:58:27.511Z",
+  "generated": "2026-12-23T04:52:20.617Z",
   "summary": {
-    "priceChanges24h": 0,
+    "priceChanges24h": 1,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
@@ -12,19 +12,40 @@
       "storeName": "Discexpress",
       "plastic": "K4",
       "oldPrice": 202,
-      "newPrice": 173,
-      "pct": -14,
+      "newPrice": 172,
+      "pct": -15,
       "date": "2026-12-19",
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/sten-k4",
       "history": [
-        203,
         202,
         202,
         173,
         173,
         173,
-        173
+        173,
+        172
+      ]
+    },
+    {
+      "discId": "axiom-coalesce",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Ethos",
+      "oldPrice": 268,
+      "newPrice": 229,
+      "pct": -15,
+      "date": "2026-12-19",
+      "bucket": "last-week",
+      "url": "https://www.discexpress.se/products/coalesce-ethos",
+      "history": [
+        268,
+        268,
+        230,
+        230,
+        230,
+        230,
+        229
       ]
     },
     {
@@ -41,32 +62,11 @@
       "history": [
         145,
         145,
-        145,
+        125,
         125,
         125,
         125,
         125
-      ]
-    },
-    {
-      "discId": "axiom-coalesce",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Ethos",
-      "oldPrice": 268,
-      "newPrice": 230,
-      "pct": -14,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/coalesce-ethos",
-      "history": [
-        268,
-        268,
-        268,
-        230,
-        230,
-        230,
-        230
       ]
     },
     {
@@ -75,19 +75,19 @@
       "storeName": "Discexpress",
       "plastic": "Gold",
       "oldPrice": 221,
-      "newPrice": 192,
-      "pct": -13,
+      "newPrice": 191,
+      "pct": -14,
       "date": "2026-12-19",
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/jade-gold-line",
       "history": [
-        222,
         221,
         221,
         192,
         192,
         192,
-        192
+        192,
+        191
       ]
     },
     {
@@ -102,9 +102,9 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/evolution-neo-enigma",
       "history": [
-        232,
         231,
         230,
+        201,
         201,
         201,
         201,
@@ -117,19 +117,19 @@
       "storeName": "Discexpress",
       "plastic": null,
       "oldPrice": 262,
-      "newPrice": 230,
-      "pct": -12,
+      "newPrice": 229,
+      "pct": -13,
       "date": "2026-12-19",
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype",
       "history": [
-        264,
         263,
         262,
         230,
         230,
         230,
-        230
+        230,
+        229
       ]
     },
     {
@@ -138,19 +138,19 @@
       "storeName": "Discexpress",
       "plastic": "Zero Medium",
       "oldPrice": 173,
-      "newPrice": 154,
-      "pct": -11,
+      "newPrice": 153,
+      "pct": -12,
       "date": "2026-12-19",
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
       "history": [
-        174,
         173,
         173,
         154,
         154,
         154,
-        154
+        154,
+        153
       ]
     },
     {
@@ -165,9 +165,9 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/rockstar-premium-active",
       "history": [
-        184,
         183,
         183,
+        163,
         163,
         163,
         163,
@@ -180,7 +180,7 @@
       "storeName": "Discexpress",
       "plastic": "Z",
       "oldPrice": 232,
-      "newPrice": 211,
+      "newPrice": 210,
       "pct": -9,
       "date": "2026-12-19",
       "bucket": "last-week",
@@ -188,11 +188,11 @@
       "history": [
         232,
         232,
-        232,
         211,
         211,
         211,
-        211
+        211,
+        210
       ]
     },
     {
@@ -201,7 +201,7 @@
       "storeName": "Discexpress",
       "plastic": "Big Z",
       "oldPrice": 232,
-      "newPrice": 211,
+      "newPrice": 210,
       "pct": -9,
       "date": "2026-12-19",
       "bucket": "last-week",
@@ -209,11 +209,11 @@
       "history": [
         232,
         232,
-        232,
         211,
         211,
         211,
-        211
+        211,
+        210
       ]
     },
     {
@@ -230,11 +230,32 @@
       "history": [
         198,
         198,
-        198,
+        182,
         182,
         182,
         182,
         182
+      ]
+    },
+    {
+      "discId": "discraft-crank",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "Z Lite",
+      "oldPrice": 228,
+      "newPrice": 210,
+      "pct": -8,
+      "date": "2026-12-19",
+      "bucket": "last-week",
+      "url": "https://www.discexpress.se/products/crank-z-lite",
+      "history": [
+        228,
+        228,
+        211,
+        211,
+        211,
+        211,
+        210
       ]
     },
     {
@@ -250,33 +271,12 @@
       "url": "https://www.discexpress.se/products/entropy-electron-medium",
       "history": [
         196,
-        196,
         195,
         182,
         182,
         182,
+        182,
         182
-      ]
-    },
-    {
-      "discId": "discraft-crank",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z Lite",
-      "oldPrice": 228,
-      "newPrice": 211,
-      "pct": -7,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/crank-z-lite",
-      "history": [
-        228,
-        228,
-        228,
-        211,
-        211,
-        211,
-        211
       ]
     },
     {
@@ -293,55 +293,13 @@
       "history": [
         213,
         213,
-        213,
+        201,
         201,
         201,
         201,
         201
       ]
-    },
-    {
-      "discId": "innova-firefly",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "DX",
-      "oldPrice": 178,
-      "newPrice": 163,
-      "pct": -8,
-      "date": "2026-12-17",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/firefly-dx",
-      "history": [
-        178,
-        164,
-        164,
-        163,
-        163,
-        163,
-        163
-      ]
-    },
-    {
-      "discId": "latitude-brave",
-      "store": "krokhol",
-      "storeName": "Krokhol Disc Golf Shop",
-      "plastic": "Grand",
-      "oldPrice": 258,
-      "newPrice": 239,
-      "pct": -7,
-      "date": "2026-12-17",
-      "bucket": "last-week",
-      "url": "https://www.krokholdgs.no/products/grand-brave---nordic-female-open-2025",
-      "history": [
-        258,
-        239,
-        239,
-        239,
-        239,
-        239,
-        239
-      ]
     }
   ],
-  "totalDrops": 16
+  "totalDrops": 14
 }
