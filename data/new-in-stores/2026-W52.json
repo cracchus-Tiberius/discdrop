@@ -6,6 +6,25 @@
   "endDate": "2026-12-27",
   "signals": [
     {
+      "discId": "discmania-md4",
+      "name": "MD4",
+      "brand": "Discmania",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "S-Line",
+      "edition": null,
+      "firstSeenMs": 1798087339851,
+      "price": 269,
+      "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 269,
+          "url": "https://www.starframe.no/products/s-line--md4"
+        }
+      ]
+    },
+    {
       "discId": "discraft-passion",
       "name": "Passion",
       "brand": "Discraft",
@@ -64,5 +83,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-23T04:52:20.945Z"
+  "generated": "2026-12-24T04:52:44.097Z"
 }

@@ -1,32 +1,11 @@
 {
-  "generated": "2026-12-23T04:52:20.617Z",
+  "generated": "2026-12-24T04:52:43.746Z",
   "summary": {
-    "priceChanges24h": 1,
+    "priceChanges24h": 2,
     "newDiscs24h": 0,
     "storesChecked": 19
   },
   "timeline": [
-    {
-      "discId": "kastaplast-sten",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K4",
-      "oldPrice": 202,
-      "newPrice": 172,
-      "pct": -15,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/sten-k4",
-      "history": [
-        202,
-        202,
-        173,
-        173,
-        173,
-        173,
-        172
-      ]
-    },
     {
       "discId": "axiom-coalesce",
       "store": "discexpress",
@@ -40,12 +19,33 @@
       "url": "https://www.discexpress.se/products/coalesce-ethos",
       "history": [
         268,
-        268,
         230,
         230,
         230,
         230,
+        229,
         229
+      ]
+    },
+    {
+      "discId": "kastaplast-sten",
+      "store": "discexpress",
+      "storeName": "Discexpress",
+      "plastic": "K4",
+      "oldPrice": 202,
+      "newPrice": 173,
+      "pct": -14,
+      "date": "2026-12-19",
+      "bucket": "last-week",
+      "url": "https://www.discexpress.se/products/sten-k4",
+      "history": [
+        202,
+        173,
+        173,
+        173,
+        173,
+        172,
+        173
       ]
     },
     {
@@ -61,7 +61,7 @@
       "url": "https://www.discexpress.se/products/saint-retro-line",
       "history": [
         145,
-        145,
+        125,
         125,
         125,
         125,
@@ -82,11 +82,11 @@
       "url": "https://www.discexpress.se/products/jade-gold-line",
       "history": [
         221,
-        221,
         192,
         192,
         192,
         192,
+        191,
         191
       ]
     },
@@ -102,8 +102,8 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/evolution-neo-enigma",
       "history": [
-        231,
         230,
+        201,
         201,
         201,
         201,
@@ -123,12 +123,12 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype",
       "history": [
-        263,
         262,
         230,
         230,
         230,
         230,
+        229,
         229
       ]
     },
@@ -138,19 +138,19 @@
       "storeName": "Discexpress",
       "plastic": "Zero Medium",
       "oldPrice": 173,
-      "newPrice": 153,
-      "pct": -12,
+      "newPrice": 154,
+      "pct": -11,
       "date": "2026-12-19",
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
       "history": [
         173,
-        173,
         154,
         154,
         154,
         154,
-        153
+        153,
+        154
       ]
     },
     {
@@ -166,7 +166,7 @@
       "url": "https://www.discexpress.se/products/rockstar-premium-active",
       "history": [
         183,
-        183,
+        163,
         163,
         163,
         163,
@@ -187,11 +187,11 @@
       "url": "https://www.discexpress.se/products/wasp-z-line",
       "history": [
         232,
-        232,
         211,
         211,
         211,
         211,
+        210,
         210
       ]
     },
@@ -208,11 +208,11 @@
       "url": "https://www.discexpress.se/products/predator-big-z",
       "history": [
         232,
-        232,
         211,
         211,
         211,
         211,
+        210,
         210
       ]
     },
@@ -229,7 +229,7 @@
       "url": "https://www.discexpress.se/products/ion-electron-soft",
       "history": [
         198,
-        198,
+        182,
         182,
         182,
         182,
@@ -250,11 +250,11 @@
       "url": "https://www.discexpress.se/products/crank-z-lite",
       "history": [
         228,
-        228,
         211,
         211,
         211,
         211,
+        210,
         210
       ]
     },
@@ -270,8 +270,8 @@
       "bucket": "last-week",
       "url": "https://www.discexpress.se/products/entropy-electron-medium",
       "history": [
-        196,
         195,
+        182,
         182,
         182,
         182,
@@ -292,7 +292,7 @@
       "url": "https://www.discexpress.se/products/engine-neutron",
       "history": [
         213,
-        213,
+        201,
         201,
         201,
         201,
