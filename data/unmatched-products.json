@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T04:52:27.553Z",
+  "lastUpdated": "2026-12-25T04:52:26.659Z",
   "products": [
     {
       "store": "discsport",
@@ -5302,6 +5302,13 @@
     },
     {
       "store": "frisbeebutikken",
+      "rawName": "BT Soft Swan",
+      "price": 149,
+      "url": "https://frisbeebutikken.no/products/bt-soft-swan32",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
       "rawName": "Lux Vapor Function - Special Edition",
       "price": 229,
       "url": "https://frisbeebutikken.no/products/lux-vapor-function-special-edition",
@@ -5312,6 +5319,13 @@
       "rawName": "MVP Lunar Module - Kurvlys",
       "price": 179,
       "url": "https://frisbeebutikken.no/products/mvp-lunar-module-kurvlys",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "K1 Grind Älva",
+      "price": 219,
+      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
       "inStock": true
     },
     {
@@ -5351,30 +5365,9 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "K1 Grind Älva",
-      "price": 219,
-      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "Z Jawbreaker Captain\\&#039;s Caliber - First Run",
       "price": 289,
       "url": "https://frisbeebutikken.no/products/z-jawbreaker-captains-caliber-first-run",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Ultrium Amulet",
-      "price": 181,
-      "url": "https://frisbeebutikken.no/products/ultrium-amulet",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Ultrium Pyramid",
-      "price": 181,
-      "url": "https://frisbeebutikken.no/products/ultrium-pyramid",
       "inStock": true
     },
     {
@@ -6710,35 +6703,35 @@
     {
       "store": "discexpress",
       "rawName": "MVP Pod",
-      "price": 1087,
+      "price": 1089,
       "url": "https://www.discexpress.se/products/mvp-pod",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "MVP Disc Station Casters (4-pack)",
-      "price": 330,
+      "price": 331,
       "url": "https://www.discexpress.se/products/mvp-disc-station-casters-4-pack",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "MVP Disc Station Add-On Module II",
-      "price": 822,
+      "price": 824,
       "url": "https://www.discexpress.se/products/mvp-disc-station-add-on-module-ii",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "MVP Disc Station VI",
-      "price": 2175,
+      "price": 2180,
       "url": "https://www.discexpress.se/products/mvp-disc-station-vi",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "MVP Disc Station II",
-      "price": 1135,
+      "price": 1137,
       "url": "https://www.discexpress.se/products/mvp-disc-station-ii",
       "inStock": true
     },
@@ -6752,14 +6745,14 @@
     {
       "store": "discexpress",
       "rawName": "HYZR One + Swing Camera - Simulatorpaket",
-      "price": 24213,
+      "price": 24258,
       "url": "https://www.discexpress.se/products/hyzr-one-swing-camera-simulatorpaket",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "HYZR Premium Impact Screen 3x2m - Disc Golf Simulatorduk",
-      "price": 4096,
+      "price": 4104,
       "url": "https://www.discexpress.se/products/hyzr-premium-impact-screen-3x2m-disc-golf-simulatorduk",
       "inStock": true
     },
@@ -6829,7 +6822,7 @@
     {
       "store": "discexpress",
       "rawName": "GRIPeq MB-G3 - Paul McBeth",
-      "price": 1626,
+      "price": 1629,
       "url": "https://www.discexpress.se/products/paul-mcbeth-x-gripeq-mb-g3",
       "inStock": false
     },
@@ -6850,21 +6843,21 @@
     {
       "store": "discexpress",
       "rawName": "MVP Lunar Module 18-pack",
-      "price": 3106,
+      "price": 3111,
       "url": "https://www.discexpress.se/products/mvp-lunar-module-18-pack",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "GameProofer eTAG",
-      "price": 2554,
+      "price": 2559,
       "url": "https://www.discexpress.se/products/gameproofer-etag",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "MVP Lunar Module",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/mvp-lunar-module",
       "inStock": true
     },
@@ -6913,28 +6906,28 @@
     {
       "store": "discexpress",
       "rawName": "Good Boy 300 Firm Fractal",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/good-boy-300-firm-fractal",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "MVP Black Hole Event Horizon Training Net",
-      "price": 1513,
+      "price": 1516,
       "url": "https://www.discexpress.se/products/mvp-black-hole-event-horizon-training-net",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Discgolf Adventskalender – Limited Collector’s Edition (4 Unika Discar)",
-      "price": 945,
+      "price": 947,
       "url": "https://www.discexpress.se/products/discgolf-adventskalender-limited-collector-s-edition-4-unika-discar",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Discgolf julkalender 2026 - 24 Discar",
-      "price": 2814,
+      "price": 2819,
       "url": "https://www.discexpress.se/products/discgolf-julkalender-2026-24-discar",
       "inStock": false
     },
@@ -6976,21 +6969,21 @@
     {
       "store": "discexpress",
       "rawName": "Discraft - Innova - 2026 Worlds Edition - Collector Sets",
-      "price": 529,
+      "price": 530,
       "url": "https://www.discexpress.se/products/discaft-innova-the-2026-worlds-edition-collector-sets",
-      "inStock": true
+      "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Captain's Caliber Z Jawbreaker - First Run",
-      "price": 273,
+      "price": 274,
       "url": "https://www.discexpress.se/products/captains-caliber-z-jawbreaker-first-run",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Captain's Caliber Z Jawbreaker - First Run (Seppo Paju)",
-      "price": 273,
+      "price": 274,
       "url": "https://www.discexpress.se/products/captains-caliber-z-jawbreaker-first-run-seppo-paju",
       "inStock": false
     },
@@ -7018,7 +7011,7 @@
     {
       "store": "discexpress",
       "rawName": "MVP Voyager Lite",
-      "price": 1229,
+      "price": 1231,
       "url": "https://www.discexpress.se/products/mvp-voyager-lite",
       "inStock": true
     },
@@ -7137,28 +7130,28 @@
     {
       "store": "discexpress",
       "rawName": "Range Finder Pro - Avståndsmätare för Discgolf",
-      "price": 1418,
+      "price": 1421,
       "url": "https://www.discexpress.se/products/range-finder-pro-avstandsmatare-for-discgolf",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Discmania - Tour Bag",
-      "price": 1892,
+      "price": 1895,
       "url": "https://www.discexpress.se/products/discmania-tour-bag",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Discmania - Fanatic Sky Backpack 2.0",
-      "price": 945,
+      "price": 947,
       "url": "https://www.discexpress.se/products/discmania-fanatic-sky-backpack-2-0",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Alces Flow",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/alces-flow",
       "inStock": true
     },
@@ -7179,7 +7172,7 @@
     {
       "store": "discexpress",
       "rawName": "M5 500",
-      "price": 207,
+      "price": 208,
       "url": "https://www.discexpress.se/products/m5-500",
       "inStock": false
     },
@@ -7193,7 +7186,7 @@
     {
       "store": "discexpress",
       "rawName": "H6 400 Glow",
-      "price": 207,
+      "price": 208,
       "url": "https://www.discexpress.se/products/h6-400-glow",
       "inStock": true
     },
@@ -7207,7 +7200,7 @@
     {
       "store": "discexpress",
       "rawName": "Hiva 2.0 - Kastaplast Bag",
-      "price": 567,
+      "price": 568,
       "url": "https://www.discexpress.se/products/hiva-2-0-kastaplast-bag",
       "inStock": true
     },
@@ -7263,42 +7256,42 @@
     {
       "store": "discexpress",
       "rawName": "Voyager Pro",
-      "price": 2081,
+      "price": 2085,
       "url": "https://www.discexpress.se/products/voyager-pro",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Voyager - James Conrad Signature Edition",
-      "price": 1883,
+      "price": 1887,
       "url": "https://www.discexpress.se/products/voyager-james-conrad-signature-edition",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Innova - Excursion Pack",
-      "price": 756,
+      "price": 757,
       "url": "https://www.discexpress.se/products/innova-excursion-pack",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Axiom Voyager Lite",
-      "price": 1229,
+      "price": 1231,
       "url": "https://www.discexpress.se/products/axiom-voyager-lite",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "MVP Voyager Lite – Ripstop",
-      "price": 1229,
+      "price": 1231,
       "url": "https://www.discexpress.se/products/mvp-voyager-lite-ripstop",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Innova DisCatcher Traveler Basket",
-      "price": 1410,
+      "price": 1413,
       "url": "https://www.discexpress.se/products/innova-discatcher-traveler-basket",
       "inStock": true
     },
@@ -7319,21 +7312,21 @@
     {
       "store": "discexpress",
       "rawName": "Buzzz SuperColor - Dark Star Orchestra Terrapin",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/buzzz-supercolor-dark-star-orchestra-terrapin",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Buzzz SuperColor - Dark Star Ochestra Beetle",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/buzzz-supercolor-dark-star-ochestra-beetle",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Glide Jawbreaker Z FLX - Around the World",
-      "price": 264,
+      "price": 265,
       "url": "https://www.discexpress.se/products/glide-jawbreaker-z-flx-around-the-world",
       "inStock": true
     },
@@ -7354,7 +7347,7 @@
     {
       "store": "discexpress",
       "rawName": "Safari Pack",
-      "price": 1135,
+      "price": 1137,
       "url": "https://www.discexpress.se/products/safari-ryggsack",
       "inStock": true
     },
@@ -7382,14 +7375,14 @@
     {
       "store": "discexpress",
       "rawName": "Lite Pro - Discmania",
-      "price": 1135,
+      "price": 1137,
       "url": "https://www.discexpress.se/products/lite-pro-discmania",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Vessel Vex Breaker",
-      "price": 264,
+      "price": 265,
       "url": "https://www.discexpress.se/products/vessel-breaker-vex",
       "inStock": true
     },
@@ -7424,7 +7417,7 @@
     {
       "store": "discexpress",
       "rawName": "Regnskydd - Lore 2.0 - Squatch",
-      "price": 331,
+      "price": 332,
       "url": "https://www.discexpress.se/products/regnskydd-lore",
       "inStock": true
     },
@@ -7508,14 +7501,14 @@
     {
       "store": "discexpress",
       "rawName": "Discgolfkalender 2025 - 24 Överraskningar för Discgolfentusiasten",
-      "price": 2837,
+      "price": 2842,
       "url": "https://www.discexpress.se/products/discgolf-adventskalender-2025-24-overraskningar-for-discgolf-entusiasten",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Luxury E5 Backpack",
-      "price": 1883,
+      "price": 1887,
       "url": "https://www.discexpress.se/products/core-pro-e5-backpack",
       "inStock": true
     },
@@ -7585,7 +7578,7 @@
     {
       "store": "discexpress",
       "rawName": "Sigr - Loke",
-      "price": 661,
+      "price": 663,
       "url": "https://www.discexpress.se/products/sigr-loke",
       "inStock": true
     },
@@ -7599,7 +7592,7 @@
     {
       "store": "discexpress",
       "rawName": "Sigr - Odin",
-      "price": 2649,
+      "price": 2654,
       "url": "https://www.discexpress.se/products/sigr-odin",
       "inStock": true
     },
@@ -7620,7 +7613,7 @@
     {
       "store": "discexpress",
       "rawName": "Älva K1 - Moomin Group (Moomin)",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/alva-k1-grind-copy",
       "inStock": true
     },
@@ -7655,14 +7648,14 @@
     {
       "store": "discexpress",
       "rawName": "Innova Tour Towel",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/innova-tour-towel",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Sigr - Balder",
-      "price": 2081,
+      "price": 2085,
       "url": "https://www.discexpress.se/products/sigr-balder",
       "inStock": true
     },
@@ -7697,7 +7690,7 @@
     {
       "store": "discexpress",
       "rawName": "Function Neo (Evolution)",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/function-neo",
       "inStock": false
     },
@@ -7711,7 +7704,7 @@
     {
       "store": "discexpress",
       "rawName": "Framtid",
-      "price": 2365,
+      "price": 2369,
       "url": "https://www.discexpress.se/products/framtid",
       "inStock": false
     },
@@ -7725,14 +7718,14 @@
     {
       "store": "discexpress",
       "rawName": "Älva K1 Glow",
-      "price": 245,
+      "price": 246,
       "url": "https://www.discexpress.se/products/alva-k1-glow",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Upper Park The Rebel 2025",
-      "price": 2829,
+      "price": 2835,
       "url": "https://www.discexpress.se/products/upper-park-the-rebel-2025",
       "inStock": true
     },
@@ -7753,28 +7746,28 @@
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Putt",
-      "price": 3746,
+      "price": 3753,
       "url": "https://www.discexpress.se/products/tech-disc-putt",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Midrange",
-      "price": 3746,
+      "price": 3753,
       "url": "https://www.discexpress.se/products/tech-disc-midrange",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Distance Driver",
-      "price": 3746,
+      "price": 3753,
       "url": "https://www.discexpress.se/products/tech-disc-disctance-driver",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Fairway Driver",
-      "price": 3746,
+      "price": 3753,
       "url": "https://www.discexpress.se/products/tech-disc-fairway-driver",
       "inStock": true
     },
@@ -7795,7 +7788,7 @@
     {
       "store": "discexpress",
       "rawName": "Kasta Set (Start set)",
-      "price": 406,
+      "price": 407,
       "url": "https://www.discexpress.se/products/kasta-set-start-set",
       "inStock": true
     },
@@ -7844,14 +7837,14 @@
     {
       "store": "discexpress",
       "rawName": "Discmania - Fanatic Go backpack",
-      "price": 311,
+      "price": 312,
       "url": "https://www.discexpress.se/products/discmania-fanatic-go-backpack",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Älva K1",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/alva-k1",
       "inStock": true
     },
@@ -7879,28 +7872,28 @@
     {
       "store": "discexpress",
       "rawName": "ZÜCA - Insert Bag, black (Compact Disc Golf)",
-      "price": 638,
+      "price": 639,
       "url": "https://www.discexpress.se/products/zuca-insert-bag-black-compact-disc-golf",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "GRIPeq MB-PX1 - Paul McBeth",
-      "price": 3776,
+      "price": 3783,
       "url": "https://www.discexpress.se/products/grip-eq-mb-px1",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Halo Opto Ice",
-      "price": 207,
+      "price": 208,
       "url": "https://www.discexpress.se/products/halo-opto-ice",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Kasta Set (Moomin)",
-      "price": 567,
+      "price": 568,
       "url": "https://www.discexpress.se/products/kasta-set-moomin-start-set",
       "inStock": true
     },
@@ -7977,21 +7970,21 @@
     {
       "store": "discexpress",
       "rawName": "Rack - All Terrain - Zuca",
-      "price": 390,
+      "price": 391,
       "url": "https://www.discexpress.se/products/rack-all-terrain-zuca",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - Compact Disc Golf Cart",
-      "price": 2270,
+      "price": 2274,
       "url": "https://www.discexpress.se/products/zuca-compact-disc-golf-cart",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "European Birdies - Tripod Stool",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/european-birdies-tripod-stool",
       "inStock": false
     },
@@ -8019,7 +8012,7 @@
     {
       "store": "discexpress",
       "rawName": "Disc Doctor 2.0 Repair Tool",
-      "price": 226,
+      "price": 227,
       "url": "https://www.discexpress.se/products/copy-of-disc-doctor-2-0-repair-tool",
       "inStock": false
     },
@@ -8061,14 +8054,14 @@
     {
       "store": "discexpress",
       "rawName": "Candy Hardy",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/candy-hardy",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Candy Softy",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/candy-softy",
       "inStock": false
     },
@@ -8082,7 +8075,7 @@
     {
       "store": "discexpress",
       "rawName": "European Birdie Waffle Towel",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/european-birdie-towel",
       "inStock": false
     },
@@ -8103,7 +8096,7 @@
     {
       "store": "discexpress",
       "rawName": "Discexpress Flatbill",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/discexpress-flatbill",
       "inStock": false
     },
@@ -8152,7 +8145,7 @@
     {
       "store": "discexpress",
       "rawName": "Innova Park and Fly Seat",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/innova-park-and-fly-seat",
       "inStock": false
     },
@@ -8166,7 +8159,7 @@
     {
       "store": "discexpress",
       "rawName": "Frid 2",
-      "price": 4257,
+      "price": 4265,
       "url": "https://www.discexpress.se/products/frid-european-birdies",
       "inStock": false
     },
@@ -8194,7 +8187,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart",
-      "price": 2128,
+      "price": 2132,
       "url": "https://www.discexpress.se/products/zuca-backpack-cart",
       "inStock": false
     },
@@ -8222,7 +8215,7 @@
     {
       "store": "discexpress",
       "rawName": "Prodigy - Apex XL",
-      "price": 945,
+      "price": 947,
       "url": "https://www.discexpress.se/products/prodigy-apex-xl",
       "inStock": false
     },
@@ -8313,21 +8306,21 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack LG Bag  (Only Insert Bag)",
-      "price": 993,
+      "price": 994,
       "url": "https://www.discexpress.se/products/zuca-trekker-lg-bag",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Bag (Only Insert Bag)",
-      "price": 851,
+      "price": 852,
       "url": "https://www.discexpress.se/products/zuca-trekker-bag",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart Fenders",
-      "price": 425,
+      "price": 426,
       "url": "https://www.discexpress.se/products/zuca-backpack-cart-fenders",
       "inStock": false
     },
@@ -8369,14 +8362,14 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - All-Terrain, Insert Bag and Rack",
-      "price": 3264,
+      "price": 3270,
       "url": "https://www.discexpress.se/products/zuca-all-terrain-covert-insert-bag",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - EZ Cart With Shelf",
-      "price": 1844,
+      "price": 1848,
       "url": "https://www.discexpress.se/products/zuca-ez-cart-with-shelf",
       "inStock": false
     },
@@ -8390,7 +8383,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Saddle Bag Set for All-Terrain",
-      "price": 567,
+      "price": 568,
       "url": "https://www.discexpress.se/products/saddle-bag-set",
       "inStock": false
     },
@@ -8404,7 +8397,7 @@
     {
       "store": "discexpress",
       "rawName": "Disc Jockey Bluetooth Speaker",
-      "price": 1608,
+      "price": 1611,
       "url": "https://www.discexpress.se/products/disc-jockey-bluetooth-speaker",
       "inStock": true
     },
@@ -8425,14 +8418,14 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart LG",
-      "price": 2412,
+      "price": 2417,
       "url": "https://www.discexpress.se/products/backpack-cart-lg",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart and Insert Bag",
-      "price": 2980,
+      "price": 2985,
       "url": "https://www.discexpress.se/products/zuca-all-terrain-backpack-cart-with-insert",
       "inStock": true
     },
@@ -8481,7 +8474,7 @@
     {
       "store": "discexpress",
       "rawName": "Latitude 64 - Swift Bag Hex",
-      "price": 425,
+      "price": 426,
       "url": "https://www.discexpress.se/products/latitude-64-swift-bag",
       "inStock": true
     },
@@ -8495,14 +8488,14 @@
     {
       "store": "discexpress",
       "rawName": "Upper Park The Pinch Pro",
-      "price": 945,
+      "price": 947,
       "url": "https://www.discexpress.se/products/upper-park-the-pinch",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Westside Discs - Refuge Backpack",
-      "price": 472,
+      "price": 473,
       "url": "https://www.discexpress.se/products/refuge-backpack-westside-discs",
       "inStock": false
     },
@@ -8523,21 +8516,21 @@
     {
       "store": "discexpress",
       "rawName": "RIPT Revenge - KnA Games",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/ript-revenge-kna-games",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Prodigy - BP-2 V3",
-      "price": 851,
+      "price": 852,
       "url": "https://www.discexpress.se/products/prodigy-bp-2-v2",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "RIPT Showdown - KnA Games",
-      "price": 169,
+      "price": 170,
       "url": "https://www.discexpress.se/products/ript-showdown-kna-games",
       "inStock": true
     },
@@ -8579,7 +8572,7 @@
     {
       "store": "discexpress",
       "rawName": "FPC 5-Panel",
-      "price": 330,
+      "price": 331,
       "url": "https://www.discexpress.se/products/flying-plate-5-panel",
       "inStock": true
     },
@@ -8670,7 +8663,7 @@
     {
       "store": "discexpress",
       "rawName": "Prodigy - Practice Bag V2 (2020 Model)",
-      "price": 330,
+      "price": 331,
       "url": "https://www.discexpress.se/products/practice-bag-v2",
       "inStock": false
     },
@@ -8712,7 +8705,7 @@
     {
       "store": "discexpress",
       "rawName": "Friction Warm Pair",
-      "price": 396,
+      "price": 397,
       "url": "https://www.discexpress.se/products/friction-warm-pair",
       "inStock": true
     },
@@ -8733,14 +8726,14 @@
     {
       "store": "discexpress",
       "rawName": "Friction Gloves DG Left Hand",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/friction-gloves-left-hand",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Friction Gloves DG Right Hand",
-      "price": 188,
+      "price": 189,
       "url": "https://www.discexpress.se/products/friction-gloves-right-hand",
       "inStock": true
     },
@@ -8754,77 +8747,77 @@
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Luster Max",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/innova-max",
       "inStock": true
     },
@@ -8852,35 +8845,35 @@
     {
       "store": "rocketdiscs",
       "rawName": "Star Fairway Disc",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-fairway-disc",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Star Fairway Disc",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-fairway-disc",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Star Mid Disc 3",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-mid-disc-3",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Star Mid Disc 3",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-mid-disc-3",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Star Mid Disc 3",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-mid-disc-3",
       "inStock": true
     },
@@ -8978,155 +8971,148 @@
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 158,
+      "price": 159,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 158,
+      "price": 159,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 158,
+      "price": 159,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 158,
+      "price": 159,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 158,
+      "price": 159,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Tour Series Galactic Aviar",
-      "price": 211,
+      "price": 212,
       "url": "https://rocketdiscs.com/innova-aviar",
-      "inStock": true
-    },
-    {
-      "store": "rocketdiscs",
-      "rawName": "DX Aviar Classic",
-      "price": 137,
-      "url": "https://rocketdiscs.com/innova-aviar-classic",
       "inStock": true
     },
     {
@@ -9202,308 +9188,308 @@
     {
       "store": "rocketdiscs",
       "rawName": "Z Confetti Captain's Raptor",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-captains-raptor",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Confetti Captain's Raptor",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-captains-raptor",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Confetti Captain's Raptor",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-captains-raptor",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Confetti Captain's Raptor",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-captains-raptor",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Confetti Captain's Raptor",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-captains-raptor",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Confetti Captain's Raptor",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-captains-raptor",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Z Lite GLO Xtreme",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-xtreme",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Jawbreaker Z FLX Glide",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/discraft-glide",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Jawbreaker Z FLX Glide",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/discraft-glide",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Jawbreaker Z FLX Glide",
-      "price": 264,
+      "price": 265,
       "url": "https://rocketdiscs.com/discraft-glide",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Titanium ColorShift Impact",
-      "price": 275,
+      "price": 276,
       "url": "https://rocketdiscs.com/discraft-impact",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Big Z Nebula",
-      "price": 243,
+      "price": 244,
       "url": "https://rocketdiscs.com/discraft-nebula",
       "inStock": true
     },
@@ -9558,13 +9544,6 @@
     },
     {
       "store": "rocketdiscs",
-      "rawName": "K1 Älva",
-      "price": 201,
-      "url": "https://rocketdiscs.com/kastaplast-älva",
-      "inStock": true
-    },
-    {
-      "store": "rocketdiscs",
       "rawName": "K1 Grind Älva",
       "price": 201,
       "url": "https://rocketdiscs.com/kastaplast-älva",
@@ -9595,20 +9574,6 @@
       "store": "rocketdiscs",
       "rawName": "K1 Grind Älva",
       "price": 201,
-      "url": "https://rocketdiscs.com/kastaplast-älva",
-      "inStock": true
-    },
-    {
-      "store": "rocketdiscs",
-      "rawName": "K1 Glow Älva",
-      "price": 254,
-      "url": "https://rocketdiscs.com/kastaplast-älva",
-      "inStock": true
-    },
-    {
-      "store": "rocketdiscs",
-      "rawName": "K1 Glow Älva",
-      "price": 254,
       "url": "https://rocketdiscs.com/kastaplast-älva",
       "inStock": true
     },
@@ -12135,7 +12100,7 @@
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Fasti",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-fasti",
       "inStock": true
     },
@@ -12149,14 +12114,14 @@
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
@@ -12191,42 +12156,42 @@
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
     {
       "store": "rocketdiscs",
       "rawName": "Ultrium Razeri",
-      "price": 190,
+      "price": 191,
       "url": "https://rocketdiscs.com/prodiscus-razeri",
       "inStock": true
     },
@@ -12282,7 +12247,7 @@
     {
       "store": "ugglans",
       "rawName": "Paul McBeth x GRIPeq MB-G3",
-      "price": 2175,
+      "price": 2180,
       "url": "https://ugglansdiscgolf.se/products/paul-mcbeth-x-gripeq-mb-g3",
       "inStock": false
     },
@@ -12296,7 +12261,7 @@
     {
       "store": "ugglans",
       "rawName": "Seppo Paju First Run Z Jawbreaker Captain’s Caliber",
-      "price": 245,
+      "price": 246,
       "url": "https://ugglansdiscgolf.se/products/seppo-paju-first-run-z-jawbreaker-captain-s-caliber",
       "inStock": true
     },
@@ -12310,14 +12275,14 @@
     {
       "store": "ugglans",
       "rawName": "Ugglans Backpack",
-      "price": 425,
+      "price": 426,
       "url": "https://ugglansdiscgolf.se/products/ugglans-backpack",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Ugglans slim shoulderbag",
-      "price": 245,
+      "price": 246,
       "url": "https://ugglansdiscgolf.se/products/ugglans-slim-shoulderbag",
       "inStock": true
     },
@@ -12331,14 +12296,14 @@
     {
       "store": "ugglans",
       "rawName": "Discmania Tour Bag",
-      "price": 1892,
+      "price": 1895,
       "url": "https://ugglansdiscgolf.se/products/discmania-tour-bag",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Discmania Fanatic Sky bag",
-      "price": 945,
+      "price": 947,
       "url": "https://ugglansdiscgolf.se/products/discmania-fanatic-sky-bag",
       "inStock": false
     },
@@ -12366,35 +12331,35 @@
     {
       "store": "ugglans",
       "rawName": "Axiom Premium Starter Kit",
-      "price": 472,
+      "price": 473,
       "url": "https://ugglansdiscgolf.se/products/axiom-premium-starter-kit",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Kastaplast Hiva Messenger Bag 2.0 Mint colour on visible seams",
-      "price": 567,
+      "price": 568,
       "url": "https://ugglansdiscgolf.se/products/kastaplast-hiva-messenger-bag",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Ugglans Doubles - Ultuna 6/9",
-      "price": 662,
+      "price": 664,
       "url": "https://ugglansdiscgolf.se/products/ugglans-doubles-uspastorp-6-9-kopia",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Ugglans Doubles - Bockarp 13/9",
-      "price": 662,
+      "price": 664,
       "url": "https://ugglansdiscgolf.se/products/ugglans-doubles-bockarp-13-9",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Ugglans Doubles - Ymer 20/9",
-      "price": 662,
+      "price": 664,
       "url": "https://ugglansdiscgolf.se/products/ugglans-doubles-ymer-20-9",
       "inStock": true
     },
@@ -12408,56 +12373,56 @@
     {
       "store": "ugglans",
       "rawName": "Kasta Set",
-      "price": 434,
+      "price": 435,
       "url": "https://ugglansdiscgolf.se/products/kasta-set",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "“Around the World” Jawbreaker Z FLX Glide",
-      "price": 264,
+      "price": 265,
       "url": "https://ugglansdiscgolf.se/products/around-the-world-jawbreaker-z-flx-glide",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "2026 Paul Ulibarri Z Confetti Captain’s Raptor",
-      "price": 264,
+      "price": 265,
       "url": "https://ugglansdiscgolf.se/products/2026-paul-ulibarri-z-confetti-captain-s-raptor",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Luxury E5 Backpack",
-      "price": 1892,
+      "price": 1895,
       "url": "https://ugglansdiscgolf.se/products/luxury-e5-backpack",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Streamline Voyager Pro Bag",
-      "price": 2081,
+      "price": 2085,
       "url": "https://ugglansdiscgolf.se/products/streamline-voyager-bag",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Axiom Voyager Pro Bag",
-      "price": 2081,
+      "price": 2085,
       "url": "https://ugglansdiscgolf.se/products/axiom-voyager-bag",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "MVP Voyager Pro",
-      "price": 2081,
+      "price": 2085,
       "url": "https://ugglansdiscgolf.se/products/voyager-pro",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Voyager Lite",
-      "price": 1135,
+      "price": 1137,
       "url": "https://ugglansdiscgolf.se/products/voyager-lite",
       "inStock": false
     },
@@ -12471,14 +12436,14 @@
     {
       "store": "ugglans",
       "rawName": "MVP Beaker Bag",
-      "price": 349,
+      "price": 350,
       "url": "https://ugglansdiscgolf.se/products/mvp-beaker-bag",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Razor Claw Kyle Klein Signature Series Swirl P-Line P4",
-      "price": 207,
+      "price": 208,
       "url": "https://ugglansdiscgolf.se/products/razor-claw-kyle-klein-signature-series-swirl-p-line-p4",
       "inStock": true
     },
@@ -12492,14 +12457,14 @@
     {
       "store": "ugglans",
       "rawName": "K1 Älva - Moomin Group",
-      "price": 226,
+      "price": 227,
       "url": "https://ugglansdiscgolf.se/products/k1-alva-moomin-group",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Magnofly för Framtid & Frid 2",
-      "price": 330,
+      "price": 331,
       "url": "https://ugglansdiscgolf.se/products/magnofly-for-framtid",
       "inStock": true
     },
@@ -12541,28 +12506,28 @@
     {
       "store": "ugglans",
       "rawName": "SIGR Odin",
-      "price": 2649,
+      "price": 2654,
       "url": "https://ugglansdiscgolf.se/products/sigr-odin",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "SIGR Balder",
-      "price": 2270,
+      "price": 2274,
       "url": "https://ugglansdiscgolf.se/products/sigr-balder",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "SIGR Loke",
-      "price": 661,
+      "price": 663,
       "url": "https://ugglansdiscgolf.se/products/sigr-loke",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Prototype Color Glow C-Line P4 x Worlds",
-      "price": 245,
+      "price": 246,
       "url": "https://ugglansdiscgolf.se/products/prototype-color-glow-c-line-p4-x-worlds",
       "inStock": false
     },
@@ -12576,28 +12541,28 @@
     {
       "store": "ugglans",
       "rawName": "Neo Function",
-      "price": 188,
+      "price": 189,
       "url": "https://ugglansdiscgolf.se/products/neo-function",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Alloy Function - Gannon Buhr Player of the year",
-      "price": 273,
+      "price": 274,
       "url": "https://ugglansdiscgolf.se/products/alloy-function-gannon-buhr-player-of-the-year",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Ugglans Sugproppsboll Till Retrievers",
-      "price": 188,
+      "price": 189,
       "url": "https://ugglansdiscgolf.se/products/ugglans-sugproppsboll-till-retrivers",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Framtid",
-      "price": 3406,
+      "price": 3412,
       "url": "https://ugglansdiscgolf.se/products/framtid",
       "inStock": true
     },
@@ -12639,28 +12604,28 @@
     {
       "store": "ugglans",
       "rawName": "Prodigy Backpack 1",
-      "price": 1040,
+      "price": 1042,
       "url": "https://ugglansdiscgolf.se/products/prodigy-bp1",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Prodigy Apex XL",
-      "price": 2356,
+      "price": 2361,
       "url": "https://ugglansdiscgolf.se/products/prodigy-apex-xl",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "K3 Glow Luke Samson tour series Reko X",
-      "price": 188,
+      "price": 189,
       "url": "https://ugglansdiscgolf.se/products/k3-luke-samson-tour-series-reko-x",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "K1 Glow Älva",
-      "price": 245,
+      "price": 246,
       "url": "https://ugglansdiscgolf.se/products/k1-glow-alva",
       "inStock": true
     },
@@ -12681,14 +12646,14 @@
     {
       "store": "ugglans",
       "rawName": "Grip Bx3",
-      "price": 2838,
+      "price": 2843,
       "url": "https://ugglansdiscgolf.se/products/grip-bx3",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Grip AX 6",
-      "price": 3406,
+      "price": 3412,
       "url": "https://ugglansdiscgolf.se/products/grip-ax-6",
       "inStock": true
     },
@@ -12702,7 +12667,7 @@
     {
       "store": "ugglans",
       "rawName": "Ugglans Mössa",
-      "price": 188,
+      "price": 189,
       "url": "https://ugglansdiscgolf.se/products/ugglans-mossa",
       "inStock": true
     },
@@ -12723,7 +12688,7 @@
     {
       "store": "discace",
       "rawName": "Prodigy BP-4 Backpack",
-      "price": 264,
+      "price": 265,
       "url": "https://discaceofsweden.com/produkt/prodigy-bp-4-backpack/",
       "inStock": true
     },
@@ -12751,14 +12716,14 @@
     {
       "store": "discace",
       "rawName": "Evolvent Discs Readiness Apex-80",
-      "price": 226,
+      "price": 227,
       "url": "https://discaceofsweden.com/produkt/evolvent-discs-readiness-apex-80/",
       "inStock": true
     },
     {
       "store": "discace",
       "rawName": "Innova Excursion Pack",
-      "price": 756,
+      "price": 757,
       "url": "https://discaceofsweden.com/produkt/innova-excursion-pack/",
       "inStock": true
     }

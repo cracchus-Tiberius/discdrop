@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T04:52:27.553Z",
+  "generated": "2026-12-25T04:52:26.659Z",
   "method": "Bestseller orders published by the stores, tied to the catalogue through scraped product URLs; equal weight per store; on at least 2 stores. See scripts/lib/norsk-topp.js.",
   "storesCounted": [
     "wearediscgolf",
@@ -187,27 +187,10 @@
     },
     {
       "rank": 7,
-      "discId": "discmania-md3",
-      "score": 5.767,
-      "stores": 8,
-      "prevRank": 8,
-      "ranks": {
-        "wearediscgolf": 21,
-        "aceshop": 35,
-        "frisbeesor": 6,
-        "golfdiscer": 4,
-        "discgolfdynasty": 12,
-        "discexpress": 18,
-        "starframe": 21,
-        "krokhol": 25
-      }
-    },
-    {
-      "rank": 8,
       "discId": "innova-destroyer",
       "score": 5.767,
       "stores": 9,
-      "prevRank": 7,
+      "prevRank": 8,
       "ranks": {
         "wearediscgolf": 19,
         "aceshop": 9,
@@ -218,6 +201,23 @@
         "discexpress": 32,
         "ugglans": 9,
         "krokhol": 18
+      }
+    },
+    {
+      "rank": 8,
+      "discId": "discmania-md3",
+      "score": 5.75,
+      "stores": 8,
+      "prevRank": 7,
+      "ranks": {
+        "wearediscgolf": 21,
+        "aceshop": 35,
+        "frisbeesor": 6,
+        "golfdiscer": 5,
+        "discgolfdynasty": 12,
+        "discexpress": 18,
+        "starframe": 21,
+        "krokhol": 25
       }
     },
     {
@@ -322,14 +322,14 @@
     {
       "rank": 15,
       "discId": "axiom-crave",
-      "score": 4.683,
+      "score": 4.667,
       "stores": 9,
       "prevRank": 15,
       "ranks": {
         "aceshop": 36,
         "discsor": 16,
         "discshopen": 28,
-        "arcticdisc": 34,
+        "arcticdisc": 35,
         "nydisk": 15,
         "discgolfdynasty": 54,
         "ugglans": 25,

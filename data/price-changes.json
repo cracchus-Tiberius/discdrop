@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T04:52:43.746Z",
+  "generated": "2026-12-25T04:52:44.744Z",
   "summary": {
     "priceChanges24h": 2,
     "newDiscs24h": 0,
@@ -7,299 +7,26 @@
   },
   "timeline": [
     {
-      "discId": "axiom-coalesce",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Ethos",
-      "oldPrice": 268,
-      "newPrice": 229,
-      "pct": -15,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/coalesce-ethos",
-      "history": [
-        268,
-        230,
-        230,
-        230,
-        230,
-        229,
-        229
-      ]
-    },
-    {
-      "discId": "kastaplast-sten",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "K4",
-      "oldPrice": 202,
-      "newPrice": 173,
-      "pct": -14,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/sten-k4",
-      "history": [
-        202,
-        173,
-        173,
-        173,
-        173,
-        172,
-        173
-      ]
-    },
-    {
-      "discId": "latitude-saint",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Retro",
-      "oldPrice": 145,
-      "newPrice": 125,
-      "pct": -14,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/saint-retro-line",
-      "history": [
-        145,
-        125,
-        125,
-        125,
-        125,
-        125,
-        125
-      ]
-    },
-    {
-      "discId": "latitude-jade",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Gold",
-      "oldPrice": 221,
-      "newPrice": 191,
-      "pct": -14,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/jade-gold-line",
-      "history": [
-        221,
-        192,
-        192,
-        192,
-        192,
-        191,
-        191
-      ]
-    },
-    {
-      "discId": "discmania-enigma",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Neo",
-      "oldPrice": 230,
-      "newPrice": 201,
-      "pct": -13,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/evolution-neo-enigma",
-      "history": [
-        230,
-        201,
-        201,
-        201,
-        201,
-        201,
-        201
-      ]
-    },
-    {
-      "discId": "discraft-hallux",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": null,
-      "oldPrice": 262,
-      "newPrice": 229,
-      "pct": -13,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/hallux-ricky-wysocki-prototype",
-      "history": [
-        262,
-        230,
-        230,
-        230,
-        230,
-        229,
-        229
-      ]
-    },
-    {
-      "discId": "latitude-sinus",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Zero Medium",
-      "oldPrice": 173,
-      "newPrice": 154,
-      "pct": -11,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/sinus-zero-medium-1",
-      "history": [
-        173,
-        154,
-        154,
-        154,
-        154,
-        153,
-        154
-      ]
-    },
-    {
-      "discId": "discmania-rockstar",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Active",
-      "oldPrice": 183,
-      "newPrice": 163,
-      "pct": -11,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/rockstar-premium-active",
-      "history": [
-        183,
-        163,
-        163,
-        163,
-        163,
-        163,
-        163
-      ]
-    },
-    {
-      "discId": "discraft-wasp",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z",
-      "oldPrice": 232,
-      "newPrice": 210,
-      "pct": -9,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/wasp-z-line",
-      "history": [
-        232,
-        211,
-        211,
-        211,
-        211,
-        210,
-        210
-      ]
-    },
-    {
-      "discId": "discraft-predator",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Big Z",
-      "oldPrice": 232,
-      "newPrice": 210,
-      "pct": -9,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/predator-big-z",
-      "history": [
-        232,
-        211,
-        211,
-        211,
-        211,
-        210,
-        210
-      ]
-    },
-    {
-      "discId": "mvp-ion",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Electron Soft",
-      "oldPrice": 198,
-      "newPrice": 182,
+      "discId": "mvp-particle",
+      "store": "frisbeebutikken",
+      "storeName": "Frisbeebutikken",
+      "plastic": "Particle Proton",
+      "oldPrice": 301,
+      "newPrice": 278,
       "pct": -8,
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/ion-electron-soft",
+      "url": "https://frisbeebutikken.no/products/particle-proton-paradox-mvp-circuit-challenge-2026",
       "history": [
-        198,
-        182,
-        182,
-        182,
-        182,
-        182,
-        182
-      ]
-    },
-    {
-      "discId": "discraft-crank",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Z Lite",
-      "oldPrice": 228,
-      "newPrice": 210,
-      "pct": -8,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/crank-z-lite",
-      "history": [
-        228,
-        211,
-        211,
-        211,
-        211,
-        210,
-        210
-      ]
-    },
-    {
-      "discId": "mvp-entropy",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Electron",
-      "oldPrice": 195,
-      "newPrice": 182,
-      "pct": -7,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/entropy-electron-medium",
-      "history": [
-        195,
-        182,
-        182,
-        182,
-        182,
-        182,
-        182
-      ]
-    },
-    {
-      "discId": "mvp-engine",
-      "store": "discexpress",
-      "storeName": "Discexpress",
-      "plastic": "Neutron",
-      "oldPrice": 213,
-      "newPrice": 201,
-      "pct": -6,
-      "date": "2026-12-19",
-      "bucket": "last-week",
-      "url": "https://www.discexpress.se/products/engine-neutron",
-      "history": [
-        213,
-        201,
-        201,
-        201,
-        201,
-        201,
-        201
+        301,
+        278,
+        278,
+        278,
+        278,
+        300,
+        278
       ]
     }
   ],
-  "totalDrops": 14
+  "totalDrops": 1
 }
