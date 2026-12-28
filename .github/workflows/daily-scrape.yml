@@ -169,6 +169,14 @@ jobs:
         # answering keeps yesterday's file. Never blocks the pipeline — the
         # homepage falls back to data/top-sellers.json while it is empty.
 
+      - name: Build page-dates.json
+        run: pnpm build:page-dates
+        timeout-minutes: 5
+        continue-on-error: true
+        # <lastmod> for the sitemap: moves a disc page's date only when its
+        # price, stock or content really changed. If this fails, the dates
+        # stay as they were — never a reason to hold back fresh prices.
+
       - name: Audit price caps
         run: pnpm audit:price-caps
         continue-on-error: true
