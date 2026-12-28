@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T04:51:38.895Z",
+  "lastUpdated": "2026-12-28T04:55:11.322Z",
   "products": [
     {
       "store": "discsport",
@@ -5372,34 +5372,6 @@
     },
     {
       "store": "frisbeebutikken",
-      "rawName": "K1 Grind Älva",
-      "price": 219,
-      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Ultrium Amulet",
-      "price": 181,
-      "url": "https://frisbeebutikken.no/products/ultrium-amulet",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Ultrium Pyramid",
-      "price": 181,
-      "url": "https://frisbeebutikken.no/products/ultrium-pyramid",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
-      "rawName": "Z Jawbreaker Captain\\&#039;s Caliber - First Run",
-      "price": 289,
-      "url": "https://frisbeebutikken.no/products/z-jawbreaker-captains-caliber-first-run",
-      "inStock": true
-    },
-    {
-      "store": "frisbeebutikken",
       "rawName": "NERF Soft Flight Driver",
       "price": 199,
       "url": "https://frisbeebutikken.no/products/nerf-soft-flight-driver",
@@ -5424,6 +5396,34 @@
       "rawName": "NERF Soft Flight Starter Kit",
       "price": 549,
       "url": "https://frisbeebutikken.no/products/nerf-soft-flight-starter-kit",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "K1 Grind Älva",
+      "price": 219,
+      "url": "https://frisbeebutikken.no/products/k1-grind-alva",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Ultrium Amulet",
+      "price": 181,
+      "url": "https://frisbeebutikken.no/products/ultrium-amulet",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Ultrium Pyramid",
+      "price": 181,
+      "url": "https://frisbeebutikken.no/products/ultrium-pyramid",
+      "inStock": true
+    },
+    {
+      "store": "frisbeebutikken",
+      "rawName": "Z Jawbreaker Captain\\&#039;s Caliber - First Run",
+      "price": 289,
+      "url": "https://frisbeebutikken.no/products/z-jawbreaker-captains-caliber-first-run",
       "inStock": true
     },
     {
@@ -6773,7 +6773,7 @@
     {
       "store": "discexpress",
       "rawName": "MVP Disc Station Add-On Module II",
-      "price": 825,
+      "price": 824,
       "url": "https://www.discexpress.se/products/mvp-disc-station-add-on-module-ii",
       "inStock": true
     },
@@ -6787,7 +6787,7 @@
     {
       "store": "discexpress",
       "rawName": "MVP Disc Station II",
-      "price": 1138,
+      "price": 1137,
       "url": "https://www.discexpress.se/products/mvp-disc-station-ii",
       "inStock": true
     },
@@ -6801,14 +6801,14 @@
     {
       "store": "discexpress",
       "rawName": "HYZR One + Swing Camera - Simulatorpaket",
-      "price": 24279,
+      "price": 24272,
       "url": "https://www.discexpress.se/products/hyzr-one-swing-camera-simulatorpaket",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "HYZR Premium Impact Screen 3x2m - Disc Golf Simulatorduk",
-      "price": 4107,
+      "price": 4106,
       "url": "https://www.discexpress.se/products/hyzr-premium-impact-screen-3x2m-disc-golf-simulatorduk",
       "inStock": true
     },
@@ -6899,14 +6899,14 @@
     {
       "store": "discexpress",
       "rawName": "MVP Lunar Module 18-pack",
-      "price": 3114,
+      "price": 3113,
       "url": "https://www.discexpress.se/products/mvp-lunar-module-18-pack",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "GameProofer eTAG",
-      "price": 2561,
+      "price": 2560,
       "url": "https://www.discexpress.se/products/gameproofer-etag",
       "inStock": true
     },
@@ -6983,7 +6983,7 @@
     {
       "store": "discexpress",
       "rawName": "Discgolf julkalender 2026 - 24 Discar",
-      "price": 2822,
+      "price": 2821,
       "url": "https://www.discexpress.se/products/discgolf-julkalender-2026-24-discar",
       "inStock": false
     },
@@ -7067,7 +7067,7 @@
     {
       "store": "discexpress",
       "rawName": "MVP Voyager Lite",
-      "price": 1233,
+      "price": 1232,
       "url": "https://www.discexpress.se/products/mvp-voyager-lite",
       "inStock": true
     },
@@ -7193,7 +7193,7 @@
     {
       "store": "discexpress",
       "rawName": "Discmania - Tour Bag",
-      "price": 1897,
+      "price": 1896,
       "url": "https://www.discexpress.se/products/discmania-tour-bag",
       "inStock": true
     },
@@ -7333,21 +7333,21 @@
     {
       "store": "discexpress",
       "rawName": "Axiom Voyager Lite",
-      "price": 1233,
+      "price": 1232,
       "url": "https://www.discexpress.se/products/axiom-voyager-lite",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "MVP Voyager Lite – Ripstop",
-      "price": 1233,
+      "price": 1232,
       "url": "https://www.discexpress.se/products/mvp-voyager-lite-ripstop",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Innova DisCatcher Traveler Basket",
-      "price": 1414,
+      "price": 1413,
       "url": "https://www.discexpress.se/products/innova-discatcher-traveler-basket",
       "inStock": true
     },
@@ -7403,7 +7403,7 @@
     {
       "store": "discexpress",
       "rawName": "Safari Pack",
-      "price": 1138,
+      "price": 1137,
       "url": "https://www.discexpress.se/products/safari-ryggsack",
       "inStock": true
     },
@@ -7431,7 +7431,7 @@
     {
       "store": "discexpress",
       "rawName": "Lite Pro - Discmania",
-      "price": 1138,
+      "price": 1137,
       "url": "https://www.discexpress.se/products/lite-pro-discmania",
       "inStock": true
     },
@@ -7557,7 +7557,7 @@
     {
       "store": "discexpress",
       "rawName": "Discgolfkalender 2025 - 24 Överraskningar för Discgolfentusiasten",
-      "price": 2845,
+      "price": 2844,
       "url": "https://www.discexpress.se/products/discgolf-adventskalender-2025-24-overraskningar-for-discgolf-entusiasten",
       "inStock": false
     },
@@ -7648,7 +7648,7 @@
     {
       "store": "discexpress",
       "rawName": "Sigr - Odin",
-      "price": 2656,
+      "price": 2655,
       "url": "https://www.discexpress.se/products/sigr-odin",
       "inStock": true
     },
@@ -7760,7 +7760,7 @@
     {
       "store": "discexpress",
       "rawName": "Framtid",
-      "price": 2371,
+      "price": 2370,
       "url": "https://www.discexpress.se/products/framtid",
       "inStock": false
     },
@@ -7781,7 +7781,7 @@
     {
       "store": "discexpress",
       "rawName": "Upper Park The Rebel 2025",
-      "price": 2837,
+      "price": 2836,
       "url": "https://www.discexpress.se/products/upper-park-the-rebel-2025",
       "inStock": true
     },
@@ -7802,28 +7802,28 @@
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Putt",
-      "price": 3756,
+      "price": 3755,
       "url": "https://www.discexpress.se/products/tech-disc-putt",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Midrange",
-      "price": 3756,
+      "price": 3755,
       "url": "https://www.discexpress.se/products/tech-disc-midrange",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Distance Driver",
-      "price": 3756,
+      "price": 3755,
       "url": "https://www.discexpress.se/products/tech-disc-disctance-driver",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Tech Disc - Fairway Driver",
-      "price": 3756,
+      "price": 3755,
       "url": "https://www.discexpress.se/products/tech-disc-fairway-driver",
       "inStock": true
     },
@@ -7928,14 +7928,14 @@
     {
       "store": "discexpress",
       "rawName": "ZÜCA - Insert Bag, black (Compact Disc Golf)",
-      "price": 640,
+      "price": 639,
       "url": "https://www.discexpress.se/products/zuca-insert-bag-black-compact-disc-golf",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "GRIPeq MB-PX1 - Paul McBeth",
-      "price": 3786,
+      "price": 3785,
       "url": "https://www.discexpress.se/products/grip-eq-mb-px1",
       "inStock": true
     },
@@ -8019,7 +8019,7 @@
     {
       "store": "discexpress",
       "rawName": "Rack - Compact cart - Zuca",
-      "price": 306,
+      "price": 305,
       "url": "https://www.discexpress.se/products/rack-compac-cart-zuca",
       "inStock": false
     },
@@ -8215,14 +8215,14 @@
     {
       "store": "discexpress",
       "rawName": "Frid 2",
-      "price": 4269,
+      "price": 4268,
       "url": "https://www.discexpress.se/products/frid-european-birdies",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Trainer Lite Carry Bag",
-      "price": 379,
+      "price": 378,
       "url": "https://www.discexpress.se/products/trainer-lite-carry-bag",
       "inStock": true
     },
@@ -8243,7 +8243,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart",
-      "price": 2134,
+      "price": 2133,
       "url": "https://www.discexpress.se/products/zuca-backpack-cart",
       "inStock": false
     },
@@ -8418,7 +8418,7 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - All-Terrain, Insert Bag and Rack",
-      "price": 3273,
+      "price": 3272,
       "url": "https://www.discexpress.se/products/zuca-all-terrain-covert-insert-bag",
       "inStock": true
     },
@@ -8474,14 +8474,14 @@
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart LG",
-      "price": 2419,
+      "price": 2418,
       "url": "https://www.discexpress.se/products/backpack-cart-lg",
       "inStock": false
     },
     {
       "store": "discexpress",
       "rawName": "Zuca - Backpack Cart and Insert Bag",
-      "price": 2988,
+      "price": 2987,
       "url": "https://www.discexpress.se/products/zuca-all-terrain-backpack-cart-with-insert",
       "inStock": true
     },
@@ -8558,7 +8558,7 @@
     {
       "store": "discexpress",
       "rawName": "Prodigy Putter Pocket",
-      "price": 379,
+      "price": 378,
       "url": "https://www.discexpress.se/products/prodigy-putter-pocket",
       "inStock": false
     },
@@ -8761,14 +8761,14 @@
     {
       "store": "discexpress",
       "rawName": "Friction Warm Pair",
-      "price": 398,
+      "price": 397,
       "url": "https://www.discexpress.se/products/friction-warm-pair",
       "inStock": true
     },
     {
       "store": "discexpress",
       "rawName": "Friction 3 Ultimate Frisbee Gloves Pair",
-      "price": 379,
+      "price": 378,
       "url": "https://www.discexpress.se/products/friction-3-ultimate-frisbee-gloves",
       "inStock": true
     },
@@ -12338,7 +12338,7 @@
     {
       "store": "ugglans",
       "rawName": "Discmania Tour Bag",
-      "price": 1897,
+      "price": 1896,
       "url": "https://ugglansdiscgolf.se/products/discmania-tour-bag",
       "inStock": true
     },
@@ -12415,7 +12415,7 @@
     {
       "store": "ugglans",
       "rawName": "Kasta Set",
-      "price": 436,
+      "price": 435,
       "url": "https://ugglansdiscgolf.se/products/kasta-set",
       "inStock": true
     },
@@ -12436,7 +12436,7 @@
     {
       "store": "ugglans",
       "rawName": "Luxury E5 Backpack",
-      "price": 1897,
+      "price": 1896,
       "url": "https://ugglansdiscgolf.se/products/luxury-e5-backpack",
       "inStock": true
     },
@@ -12464,7 +12464,7 @@
     {
       "store": "ugglans",
       "rawName": "Voyager Lite",
-      "price": 1138,
+      "price": 1137,
       "url": "https://ugglansdiscgolf.se/products/voyager-lite",
       "inStock": false
     },
@@ -12548,7 +12548,7 @@
     {
       "store": "ugglans",
       "rawName": "SIGR Odin",
-      "price": 2656,
+      "price": 2655,
       "url": "https://ugglansdiscgolf.se/products/sigr-odin",
       "inStock": true
     },
@@ -12604,7 +12604,7 @@
     {
       "store": "ugglans",
       "rawName": "Framtid",
-      "price": 3415,
+      "price": 3414,
       "url": "https://ugglansdiscgolf.se/products/framtid",
       "inStock": true
     },
@@ -12646,14 +12646,14 @@
     {
       "store": "ugglans",
       "rawName": "Prodigy Backpack 1",
-      "price": 1043,
+      "price": 1042,
       "url": "https://ugglansdiscgolf.se/products/prodigy-bp1",
       "inStock": false
     },
     {
       "store": "ugglans",
       "rawName": "Prodigy Apex XL",
-      "price": 2363,
+      "price": 2362,
       "url": "https://ugglansdiscgolf.se/products/prodigy-apex-xl",
       "inStock": true
     },
@@ -12688,14 +12688,14 @@
     {
       "store": "ugglans",
       "rawName": "Grip Bx3",
-      "price": 2846,
+      "price": 2845,
       "url": "https://ugglansdiscgolf.se/products/grip-bx3",
       "inStock": true
     },
     {
       "store": "ugglans",
       "rawName": "Grip AX 6",
-      "price": 3415,
+      "price": 3414,
       "url": "https://ugglansdiscgolf.se/products/grip-ax-6",
       "inStock": true
     },
