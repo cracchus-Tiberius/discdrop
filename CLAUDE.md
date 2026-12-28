@@ -411,16 +411,31 @@ colours and fonts. Never reintroduce lime or a hard offset shadow.
   pays whichever price the JSON-LD publishes for it. Krokhol has
   no "all discs" parent category, so it lists five type categories and de-duplicates
   by product URL.
-- A Mystore listing must be fetched with an explicit sort (/sort-by/1/ on every
-  page, page 1 included). Frisbeebutikken's bare category URL has an unstable
-  default order: paged one request at a time, products slid across page
-  boundaries, some seen twice and others never. Its matched listings swung
-  305-399 a day (2026-11-01 to 11-28) while Starframe — same platform, same
-  lib, but sorted — sat at 696-698. The missing ones were in stock, came back
-  the next day, and unmatched products fell in proportion, which is what
-  random skips look like (a failed page or category would not). The scraper
-  now warns when a page repeats products from an earlier page of the same
-  category; across categories (Krokhol) a repeat is expected and not counted.
+- A Mystore listing can shift order while it is being paginated, and the
+  scrape then loses products with no error. Frisbeebutikken swung between ~305
+  and ~391 matched listings for weeks; the runner log for 2026-11-16 showed
+  why. All five pages came back full (470 rows), but 111 of those rows were
+  products already read on an earlier page, so 359 distinct came through
+  against 472 on 11-15 and 11-23. Each page has a fixed number of slots, so
+  within one pass duplicate rows = products skipped. mystore.js now counts
+  them: a pass with more than SHIFT_TOLERANCE (2) duplicates paginates again
+  and unions the passes, up to MAX_LISTING_PASSES (4). The log line "N already
+  seen on an earlier page" is that signal. Starframe never showed the swing:
+  its page URLs pin /sort-by/1/ and its pages are disjoint. Do NOT copy that to
+  Frisbeebutikken. Probed from a runner 2026-11-23: every /sort-by/1..6/ order
+  there overlaps its own pages, and sort-by/2, /3 and /5 overlap identically on
+  every pass (33, 51, 69 products never shown, most likely tied sort keys under
+  LIMIT/OFFSET), so a second pass cannot recover them. The default order shifted
+  on the first pass (23 skipped) and read cleanly on the next two (474 distinct),
+  which is the case the re-read handles.
+  The sort pin WAS copied once, 2026-11-28 (/sort-by/1/ on every page), and
+  it looked like a fix because the count stopped swinging: 359-369 matched a
+  day instead of 305-399. It was stably wrong. Every run from 11-29 to 11-30
+  logged 31-61 repeats on page 2 or 3 and kept 415-442 of ~475 products, the
+  same ~35 hidden every day, so the matched count sat ~30 below the 387-399
+  of good unsorted days. A steady count is not a complete one: read the
+  repeat line, not the total. Reverted 2026-12-01 to the default order plus
+  the re-read above.
 - Aceshop's WAF 403s the shared USER_AGENT — the Windows Chrome/124.0.0.0
   string, a very common scraper fingerprint. Confirmed 2026-09-05: that exact
   string 403s on both HTML and the JSON API, while Chrome/140, the same version
