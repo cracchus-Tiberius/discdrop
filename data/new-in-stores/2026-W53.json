@@ -1,0 +1,30 @@
+{
+  "isoWeek": "2026-W53",
+  "year": 2026,
+  "weekNumber": 53,
+  "startDate": "2026-12-28",
+  "endDate": "2027-01-03",
+  "signals": [
+    {
+      "discId": "innova-destroyer",
+      "name": "Destroyer",
+      "brand": "Innova",
+      "image": "https://www.innovadiscs.com/wp-content/uploads/2014/11/Innova_ES_Swirled_Star_Destroyer.jpg",
+      "type": "new-at-store",
+      "plastic": "Champion",
+      "edition": "Eveliina Salonen",
+      "firstSeenMs": 1798519577735,
+      "price": 398,
+      "stores": [
+        {
+          "store": "hyzershop",
+          "storeName": "HyzerShop",
+          "price": 398,
+          "url": "https://hyzershop.no/products/destroyer-eveliina-salonen-2x-world-champion"
+        }
+      ]
+    }
+  ],
+  "frozen": false,
+  "generated": "2026-12-29T05:05:08.926Z"
+}

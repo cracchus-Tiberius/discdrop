@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T04:55:11.322Z",
+  "generated": "2026-12-29T05:04:30.757Z",
   "method": "Bestseller orders published by the stores, tied to the catalogue through scraped product URLs; equal weight per store; on at least 2 stores. See scripts/lib/norsk-topp.js.",
   "storesCounted": [
     "wearediscgolf",
@@ -56,7 +56,7 @@
     },
     "discgolfdynasty": {
       "products": 100,
-      "discs": 64
+      "discs": 63
     },
     "discexpress": {
       "products": 99,
@@ -188,7 +188,7 @@
     {
       "rank": 7,
       "discId": "innova-destroyer",
-      "score": 5.767,
+      "score": 5.75,
       "stores": 9,
       "prevRank": 7,
       "ranks": {
@@ -197,7 +197,7 @@
         "discsor": 40,
         "arcticdisc": 39,
         "nydisk": 12,
-        "discgolfdynasty": 25,
+        "discgolfdynasty": 26,
         "discexpress": 32,
         "ugglans": 9,
         "krokhol": 18
@@ -257,14 +257,14 @@
     {
       "rank": 11,
       "discId": "latitude-river",
-      "score": 5.35,
+      "score": 5.383,
       "stores": 8,
       "prevRank": 11,
       "ranks": {
         "wearediscgolf": 30,
         "aceshop": 21,
         "discsor": 12,
-        "discgolfdynasty": 26,
+        "discgolfdynasty": 24,
         "discexpress": 31,
         "ugglans": 8,
         "starframe": 22,
