@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T05:04:30.757Z",
+  "generated": "2026-12-30T04:52:23.032Z",
   "method": "Bestseller orders published by the stores, tied to the catalogue through scraped product URLs; equal weight per store; on at least 2 stores. See scripts/lib/norsk-topp.js.",
   "storesCounted": [
     "wearediscgolf",

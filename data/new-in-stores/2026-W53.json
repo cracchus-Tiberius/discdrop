@@ -6,6 +6,44 @@
   "endDate": "2027-01-03",
   "signals": [
     {
+      "discId": "westside-giant",
+      "name": "Giant",
+      "brand": "Westside Discs",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Tournament",
+      "edition": null,
+      "firstSeenMs": 1798605751832,
+      "price": 259,
+      "stores": [
+        {
+          "store": "starframe",
+          "storeName": "Starframe",
+          "price": 259,
+          "url": "https://www.starframe.no/products/tournament-giant-reborn"
+        }
+      ]
+    },
+    {
+      "discId": "mvp-photon",
+      "name": "Photon",
+      "brand": "MVP",
+      "image": "",
+      "type": "new-at-store",
+      "plastic": "Fission",
+      "edition": null,
+      "firstSeenMs": 1798605743122,
+      "price": 288,
+      "stores": [
+        {
+          "store": "frisbeebutikken",
+          "storeName": "Frisbeebutikken",
+          "price": 288,
+          "url": "https://frisbeebutikken.no/products/fission-photon-elaine-king"
+        }
+      ]
+    },
+    {
       "discId": "innova-destroyer",
       "name": "Destroyer",
       "brand": "Innova",
@@ -26,5 +64,5 @@
     }
   ],
   "frozen": false,
-  "generated": "2026-12-29T05:05:08.926Z"
+  "generated": "2026-12-30T04:53:00.827Z"
 }
