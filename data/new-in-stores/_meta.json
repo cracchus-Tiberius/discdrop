@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-31T04:53:54.020Z",
+  "generated": "2027-01-01T04:51:44.899Z",
   "currentIsoWeek": "2026-W53",
   "summary": {
-    "totalSignals": 31,
+    "totalSignals": 19,
     "newDiscs": 0,
-    "newReleases": 3,
-    "newAtStore": 28,
+    "newReleases": 0,
+    "newAtStore": 19,
     "weeksIncluded": 3,
     "quarantinedStores": [],
     "suppressedMassResetEvents": [
       {
         "store": "rocketdiscs",
         "date": "2026-07-24",
-        "count": 1459
+        "count": 1455
       },
       {
         "store": "discsport",
@@ -27,12 +27,12 @@
       {
         "store": "krokhol",
         "date": "2026-09-04",
-        "count": 942
+        "count": 941
       },
       {
         "store": "wearediscgolf",
         "date": "2026-07-24",
-        "count": 842
+        "count": 840
       },
       {
         "store": "nydisk",
@@ -67,12 +67,12 @@
       {
         "store": "aceshop",
         "date": "2026-07-24",
-        "count": 211
+        "count": 210
       },
       {
         "store": "frisbeebutikken",
         "date": "2026-08-04",
-        "count": 191
+        "count": 185
       },
       {
         "store": "discsor",
@@ -107,12 +107,12 @@
       {
         "store": "rocketdiscs",
         "date": "2026-07-26",
-        "count": 82
+        "count": 81
       },
       {
         "store": "discshopen",
         "date": "2026-07-26",
-        "count": 78
+        "count": 80
       },
       {
         "store": "discsport",
