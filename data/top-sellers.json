@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2027-01-01",
   "sources": [
     "https://infinitediscs.com/top-selling/discs-last-month"
   ],
@@ -14,128 +14,128 @@
     {
       "name": "Wraith",
       "brand": "Innova",
-      "score": 39,
+      "score": 40,
       "catalogId": "innova-wraith"
-    },
-    {
-      "name": "Toro",
-      "brand": "Innova",
-      "score": 37,
-      "catalogId": "innova-toro"
     },
     {
       "name": "Trail",
       "brand": "MVP",
-      "score": 35,
+      "score": 39,
       "catalogId": "mvp-trail"
     },
     {
       "name": "Bokeh",
       "brand": "Axiom",
-      "score": 33,
+      "score": 38,
       "catalogId": "axiom-bokeh-lizotte"
-    },
-    {
-      "name": "Valkyrie",
-      "brand": "Innova",
-      "score": 32,
-      "catalogId": "innova-valkyrie"
-    },
-    {
-      "name": "Glitch",
-      "brand": "MVP",
-      "score": 31,
-      "catalogId": "mvp-glitch"
-    },
-    {
-      "name": "Pixel",
-      "brand": "Axiom",
-      "score": 27,
-      "catalogId": "mvp-pixel"
-    },
-    {
-      "name": "Nuance",
-      "brand": "Thought Space Athletics",
-      "score": 26,
-      "catalogId": "tsa-nuance"
-    },
-    {
-      "name": "Aviar",
-      "brand": "Innova",
-      "score": 25,
-      "catalogId": "innova-aviar"
     },
     {
       "name": "Pure",
       "brand": "Latitude 64",
-      "score": 22,
+      "score": 36,
       "catalogId": "latitude-pure"
     },
     {
-      "name": "Buzzz",
-      "brand": "Discraft",
-      "score": 21,
-      "catalogId": "discraft-buzzz"
-    },
-    {
-      "name": "Steady",
-      "brand": "Discmania",
-      "score": 20,
-      "catalogId": "discmania-steady"
-    },
-    {
-      "name": "Control",
+      "name": "Glitch",
       "brand": "MVP",
-      "score": 18,
-      "catalogId": "mvp-control"
-    },
-    {
-      "name": "DD3",
-      "brand": "Discmania",
-      "score": 17,
-      "catalogId": "discmania-dd3"
-    },
-    {
-      "name": "Maya",
-      "brand": "Infinite Discs",
-      "score": 16,
-      "catalogId": "infinite-maya"
-    },
-    {
-      "name": "Destroyer",
-      "brand": "Innova",
-      "score": 14,
-      "catalogId": "innova-destroyer"
-    },
-    {
-      "name": "DD1",
-      "brand": "Discmania",
-      "score": 9,
-      "catalogId": "discmania-dd1"
+      "score": 33,
+      "catalogId": "mvp-glitch"
     },
     {
       "name": "Essence",
       "brand": "Discmania",
-      "score": 8,
+      "score": 32,
       "catalogId": "discmania-essence"
     },
     {
-      "name": "Fox",
-      "brand": "Innova",
-      "score": 6,
-      "catalogId": "innova-fox"
+      "name": "Pixel",
+      "brand": "Axiom",
+      "score": 25,
+      "catalogId": "mvp-pixel"
     },
     {
-      "name": "Mako3",
+      "name": "Praxis",
+      "brand": "Thought Space Athletics",
+      "score": 24,
+      "catalogId": "tsa-praxis"
+    },
+    {
+      "name": "Aviar",
       "brand": "Innova",
-      "score": 5,
-      "catalogId": "innova-mako3"
+      "score": 22,
+      "catalogId": "innova-aviar"
+    },
+    {
+      "name": "DD3",
+      "brand": "Discmania",
+      "score": 19,
+      "catalogId": "discmania-dd3"
+    },
+    {
+      "name": "DD1",
+      "brand": "Discmania",
+      "score": 18,
+      "catalogId": "discmania-dd1"
+    },
+    {
+      "name": "Crave",
+      "brand": "Axiom",
+      "score": 16,
+      "catalogId": "axiom-crave"
+    },
+    {
+      "name": "Hex",
+      "brand": "Axiom",
+      "score": 15,
+      "catalogId": "axiom-hex"
+    },
+    {
+      "name": "Destroyer",
+      "brand": "Innova",
+      "score": 13,
+      "catalogId": "innova-destroyer"
+    },
+    {
+      "name": "Peak",
+      "brand": "Latitude 64",
+      "score": 12,
+      "catalogId": "latitude-peak"
     },
     {
       "name": "Terminator",
       "brand": "Discraft",
-      "score": 4,
+      "score": 11,
       "catalogId": "discraft-terminator"
+    },
+    {
+      "name": "Buzzz",
+      "brand": "Discraft",
+      "score": 8,
+      "catalogId": "discraft-buzzz"
+    },
+    {
+      "name": "Control",
+      "brand": "MVP",
+      "score": 5,
+      "catalogId": "mvp-control"
+    },
+    {
+      "name": "Wave",
+      "brand": "MVP",
+      "score": 3,
+      "catalogId": "mvp-wave"
+    },
+    {
+      "name": "Diamond",
+      "brand": "Latitude 64",
+      "score": 2,
+      "catalogId": "latitude-diamond"
+    },
+    {
+      "name": "Maya",
+      "brand": "Infinite Discs",
+      "score": 1,
+      "catalogId": "infinite-maya"
     }
   ]
 }
